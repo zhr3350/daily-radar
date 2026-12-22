@@ -3,11 +3,13 @@
 一个可持续扩展的每日数据简报站点：由 GitHub Actions 定时抓取公开数据、提交快照，再自动构建并部署到 GitHub Pages。
 
 - 站点地址：https://zhr3350.github.io/daily-radar/
-- 当前栏目：GitHub 每日热门 AI 项目 Top 5
+- 当前栏目：GitHub 每日热门 AI 项目 Top 5（中英对照 / bilingual）
 - 自动更新：每天 08:00（北京时间，UTC 00:00）
 - 技术栈：React 19 + TypeScript + Vite，纯静态输出，无后端与数据库
 
 ## 当前栏目
+
+站点采用**中英对照**排版：标题、摘要、洞察、图表、方法说明与操作标签均提供中英文；项目定位与核心能力保留仓库 / README 英文原文并加中文导读，避免机器翻译失真。
 
 每期从 GitHub Trending 周榜（综合页 + 7 个语言页）筛选 AI 相关项目，按自定义热度分选出 Top 5，以报告式卡片展示：
 

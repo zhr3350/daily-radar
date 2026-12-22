@@ -6,14 +6,14 @@ export const SCHEDULE = {
 };
 
 export const CATEGORY_META = {
-  coding: { label: "编程智能体", color: "#1f5a4a" },
-  agent: { label: "智能体与自动化", color: "#3d7a67" },
-  infra: { label: "模型与推理基础设施", color: "#b07a2a" },
-  security: { label: "AI 安全", color: "#8f4a3a" },
-  media: { label: "生成式媒体", color: "#6b7f99" },
-  data: { label: "知识与数据", color: "#5d6b58" },
-  app: { label: "AI 应用与效率", color: "#7a6a9a" },
-  other: { label: "其他 AI 项目", color: "#6d7078" },
+  coding: { label: "编程智能体", labelEn: "Coding Agents", color: "#1f5a4a" },
+  agent: { label: "智能体与自动化", labelEn: "Agents & Automation", color: "#3d7a67" },
+  infra: { label: "模型与推理基础设施", labelEn: "Model & Inference Infra", color: "#b07a2a" },
+  security: { label: "AI 安全", labelEn: "AI Security", color: "#8f4a3a" },
+  media: { label: "生成式媒体", labelEn: "Generative Media", color: "#6b7f99" },
+  data: { label: "知识与数据", labelEn: "Knowledge & Data", color: "#5d6b58" },
+  app: { label: "AI 应用与效率", labelEn: "AI Apps & Productivity", color: "#7a6a9a" },
+  other: { label: "其他 AI 项目", labelEn: "Other AI Projects", color: "#6d7078" },
 };
 
 const TRENDING_SOURCES = [
@@ -496,6 +496,7 @@ async function enrichCandidate(item) {
     ...item,
     categoryKey,
     category: categoryLabel,
+    categoryEn: CATEGORY_META[categoryKey].labelEn,
     positioning: item.description || `${categoryLabel}方向的近期热门开源项目`,
     capabilities: extracted.items,
     capabilitiesSource: extracted.source,
@@ -550,7 +551,9 @@ function buildInsights(projects, stats, candidates) {
       kind: "leader",
       tag: "领跑",
       title: `${top.fullName} 本周新增 ${top.weeklyGain.toLocaleString("en-US")} 星`,
+      titleEn: `${top.fullName} added ${top.weeklyGain.toLocaleString("en-US")} stars this week`,
       body: `位列本期热度榜第一，综合热度分 ${top.heatScore}。定位为${top.category}，当前累计 ${top.stars.toLocaleString("en-US")} 星、${top.forks.toLocaleString("en-US")} 次复刻。`,
+      bodyEn: `Ranked #1 by our composite heat score (${top.heatScore}) in ${top.categoryEn}. It now has ${top.stars.toLocaleString("en-US")} stars and ${top.forks.toLocaleString("en-US")} forks.`,
     });
   }
   if (riser) {
@@ -559,16 +562,21 @@ function buildInsights(projects, stats, candidates) {
       kind: "riser",
       tag: "加速",
       title: `${riser.fullName} 周增速约 ${Math.min(riser.growthRate, 999.9)}%`,
+      titleEn: `${riser.fullName} grew about ${Math.min(riser.growthRate, 999.9)}% week over week`,
       body: `以“周增星 ÷ 期初星标”衡量，它在 Top 5 中相对增速最快；本周新增 ${riser.weeklyGain.toLocaleString("en-US")} 星，约为期初存量的 ${Math.min(riser.growthRate, 999.9)}%。`,
+      bodyEn: `Measured as weekly star gain ÷ starting stars, it is the fastest riser in the Top 5, adding ${riser.weeklyGain.toLocaleString("en-US")} stars this week — about ${Math.min(riser.growthRate, 999.9)}% of its starting base.`,
     });
   }
   if (topCategoryEntry) {
+    const topCategoryEn = projects.find((project) => project.category === topCategoryEntry[0])?.categoryEn || "AI projects";
     insights.push({
       index: "03",
       kind: "signal",
       tag: "信号",
       title: `${topCategoryEntry[0]} 占据 Top 5 中的 ${topCategoryEntry[1]} 席`,
+      titleEn: `${topCategoryEn} takes ${topCategoryEntry[1]} of the 5 spots`,
       body: `在本期抓取到的 ${candidates.length} 个 AI 候选中，${stats.topLanguage || "多语言"} 是 Top 5 出现最多的主要语言；${activityLeader ? `近 4 周提交最活跃的是 ${activityLeader.name}（${activityLeader.total.toLocaleString("en-US")} 次）` : "提交活跃度数据见下方趋势图"}。`,
+      bodyEn: `Across ${candidates.length} AI candidates, ${stats.topLanguage || "multiple languages"} is the most common primary language in the Top 5; ${activityLeader ? `${activityLeader.name} was the most active in the last four weeks (${activityLeader.total.toLocaleString("en-US")} commits)` : "see the trend chart below for commit activity"}.`,
     });
   }
   return insights;
@@ -645,6 +653,7 @@ export async function crawlGitHub(now = new Date(), options = {}) {
         ...item,
         categoryKey,
         category: categoryLabel,
+        categoryEn: CATEGORY_META[categoryKey].labelEn,
         positioning: item.description || `${categoryLabel}方向的近期热门开源项目`,
         capabilities: fallbackCapabilities(item, categoryLabel),
         capabilitiesSource: "description",
@@ -690,7 +699,13 @@ export async function crawlGitHub(now = new Date(), options = {}) {
 
   const categoryBarMap = new Map();
   for (const key of Object.keys(CATEGORY_META)) {
-    categoryBarMap.set(CATEGORY_META[key].label, { category: CATEGORY_META[key].label, key, candidates: 0, selected: 0 });
+    categoryBarMap.set(CATEGORY_META[key].label, {
+      category: CATEGORY_META[key].label,
+      categoryEn: CATEGORY_META[key].labelEn,
+      key,
+      candidates: 0,
+      selected: 0,
+    });
   }
   for (const item of candidates) {
     const key = classifyCategory(`${item.fullName} ${item.description}`);
@@ -712,7 +727,9 @@ export async function crawlGitHub(now = new Date(), options = {}) {
     languageCounts.set(key, (languageCounts.get(key) || 0) + 1);
   }
   const topLanguage = [...languageCounts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || "多语言";
-  const topCategory = [...categoryBars].sort((a, b) => b.selected - a.selected || b.candidates - a.candidates)[0]?.category || "AI 项目";
+  const topCategoryBar = [...categoryBars].sort((a, b) => b.selected - a.selected || b.candidates - a.candidates)[0];
+  const topCategory = topCategoryBar?.category || "AI 项目";
+  const topCategoryEn = topCategoryBar?.categoryEn || "AI Projects";
 
   const stats = {
     totalWeeklyGain,
@@ -722,6 +739,7 @@ export async function crawlGitHub(now = new Date(), options = {}) {
     avgAgeDays: ages.length ? Math.round(ages.reduce((sum, value) => sum + value, 0) / ages.length) : null,
     topLanguage,
     topCategory,
+    topCategoryEn,
     fastestRiser: [...projects].sort((a, b) => b.growthRate - a.growthRate)[0]?.fullName || "",
     sourcesFetched: sourceResults.length,
     sourcesTotal: TRENDING_SOURCES.length,

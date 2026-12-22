@@ -545,6 +545,8 @@
     font-size: calc(12px * var(--site-type));
     gap: 4px;
     min-width: 0;
+    white-space: normal;
+    line-height: 1.25;
   }
   .topbar-actions .btn .icon {
     width: 14px;
@@ -563,7 +565,14 @@
     display: none;
   }
   .hero-meta > span {
-    flex: 0 0 auto;
+    flex: 0 1 auto;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .source-badge {
+    white-space: normal;
+    max-width: 100%;
+    line-height: 1.4;
   }
   .kpi-strip {
     grid-template-columns: minmax(0, 1fr);

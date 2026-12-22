@@ -62,23 +62,23 @@ export function formatCompact(value: number): string {
 }
 
 export function triggerLabel(trigger: string): string {
-  if (trigger === "scheduled") return "定时任务";
-  if (trigger === "initial") return "首次抓取";
-  if (trigger === "manual") return "手动更新";
-  return trigger || "未知来源";
+  if (trigger === "scheduled") return "定时任务 / Scheduled";
+  if (trigger === "initial") return "首次抓取 / Initial";
+  if (trigger === "manual") return "手动更新 / Manual";
+  return trigger || "未知来源 / Unknown";
 }
 
 export function runStatusLabel(status: string): string {
-  if (status === "succeeded") return "成功";
-  if (status === "failed") return "失败";
-  if (status === "running") return "进行中";
+  if (status === "succeeded") return "成功 / Succeeded";
+  if (status === "failed") return "失败 / Failed";
+  if (status === "running") return "进行中 / Running";
   return status;
 }
 
 export function capabilitySourceLabel(source: string): string {
-  if (source === "readme") return "摘自 README";
-  if (source === "readme+description") return "摘自 README 与仓库描述";
-  return "摘自仓库描述";
+  if (source === "readme") return "摘自 README 原文 / From README";
+  if (source === "readme+description") return "摘自 README 与描述 / From README & description";
+  return "摘自仓库描述 / From repo description";
 }
 
 function csvCell(value: unknown): string {
@@ -88,23 +88,23 @@ function csvCell(value: unknown): string {
 
 export function buildSnapshotCsv(snapshot: Snapshot): string {
   const header = [
-    "排名",
-    "项目",
-    "GitHub 地址",
-    "主题",
-    "定位",
-    "核心能力",
-    "主要语言",
-    "周增星",
-    "日均增星",
-    "累计星标",
-    "复刻数",
-    "周增速(%)",
-    "项目年龄(天)",
-    "热度分",
+    "排名 Rank",
+    "项目 Project",
+    "GitHub 地址 URL",
+    "主题 Topic",
+    "定位 Positioning",
+    "核心能力 Core capabilities",
+    "主要语言 Language",
+    "周增星 Weekly gain",
+    "日均增星 Avg/day",
+    "累计星标 Stars",
+    "复刻数 Forks",
+    "周增速 Weekly growth (%)",
+    "项目年龄 Age (days)",
+    "热度分 Heat score",
     "Topics",
-    "抓取时间(UTC)",
-    "报告日期(北京时间)",
+    "抓取时间 Fetched at (UTC)",
+    "报告日期 Report date (Beijing)",
   ];
   const lines = [header.map(csvCell).join(",")];
   for (const project of snapshot.projects) {

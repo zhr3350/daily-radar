@@ -20,6 +20,7 @@ export interface Project {
   description: string;
   positioning: string;
   category: string;
+  categoryEn?: string;
   categoryKey: string;
   capabilities: string[];
   capabilitiesSource: string;
@@ -41,6 +42,7 @@ export interface Project {
 
 export interface CategoryBar {
   category: string;
+  categoryEn?: string;
   key: string;
   candidates: number;
   selected: number;
@@ -69,7 +71,7 @@ export interface Snapshot {
       unit?: string;
     };
   };
-  insights: Array<{ index: string; kind: string; tag: string; title: string; body: string }>;
+  insights: Array<{ index: string; kind: string; tag: string; title: string; body: string; titleEn?: string; bodyEn?: string }>;
   stats: {
     totalWeeklyGain: number;
     totalStars: number;
@@ -78,6 +80,7 @@ export interface Snapshot {
     avgAgeDays: number | null;
     topLanguage: string;
     topCategory: string;
+    topCategoryEn?: string;
     fastestRiser: string;
     sourcesFetched: number;
     sourcesTotal: number;
