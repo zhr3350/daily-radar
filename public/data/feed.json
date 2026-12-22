@@ -1,0 +1,761 @@
+{
+  "ok": true,
+  "schedule": {
+    "time": "08:00",
+    "timeZone": "Asia/Shanghai",
+    "utcOffsetMinutes": 480,
+    "label": "每天 08:00（北京时间）",
+    "nextRefreshAt": "2026-12-23T00:00:00.000Z"
+  },
+  "snapshot": {
+    "id": "1924e0ad-3ff5-4d8f-90ab-903bdbbeb101",
+    "fetchedAt": "2026-12-22T02:07:48.509Z",
+    "refreshDate": "2026-12-22",
+    "trigger": "initial",
+    "poolSize": 61,
+    "projects": [
+      {
+        "fullName": "stablyai/orca",
+        "owner": "stablyai",
+        "name": "orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "stars": 202283,
+        "forks": 13117,
+        "weeklyGain": 19593,
+        "builtBy": [
+          "nwparker",
+          "brennanb2025",
+          "AmethystLiang",
+          "Jinwoo-H",
+          "OrcaWin"
+        ],
+        "sources": [
+          "GitHub Trending 周榜（TypeScript）"
+        ],
+        "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+        "heatScore": 96.3,
+        "categoryKey": "coding",
+        "category": "编程智能体",
+        "positioning": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "capabilities": [
+          "Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
+          "Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit.",
+          "Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
+          "Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host."
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "ade",
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot",
+          "claude-code",
+          "codex",
+          "ghostty",
+          "grok-bot",
+          "hermes-agent"
+        ],
+        "createdAt": "2026-03-17T03:28:57.000Z",
+        "ageDays": 280,
+        "archived": false,
+        "growthRate": 10.7,
+        "starsPerDay": 2799,
+        "url": "https://github.com/stablyai/orca",
+        "readmeUrl": "https://github.com/stablyai/orca#readme",
+        "readmeError": "",
+        "rank": 1,
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-04",
+            "total": 1175
+          },
+          {
+            "weekStart": "2026-10-11",
+            "total": 1577
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 1760
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 2588
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 1797
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 1818
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 2644
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 3118
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 3081
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 4272
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 4090
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 983
+          }
+        ]
+      },
+      {
+        "fullName": "mattpocock/skills",
+        "owner": "mattpocock",
+        "name": "skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 354700,
+        "forks": 30033,
+        "weeklyGain": 7815,
+        "builtBy": [
+          "mattpocock",
+          "claude",
+          "gabimoncha",
+          "shuhuNB515"
+        ],
+        "sources": [
+          "GitHub Trending 周榜（综合）",
+          "GitHub Trending 周榜（Shell）"
+        ],
+        "sourceUrl": "https://github.com/trending?since=weekly",
+        "heatScore": 90.3,
+        "categoryKey": "agent",
+        "category": "智能体与自动化",
+        "positioning": "Skills for Real Engineers. Straight from my .agents directory.",
+        "capabilities": [
+          "ask-matt: Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
+          "grill-with-docs: Grilling session that also builds your project's domain model, sharpening terminology and updating GLOSSARY.md and ADRs inline.",
+          "triage: Move issues through a state machine of triage roles.",
+          "improve-codebase-architecture: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one…"
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "mattpocock",
+          "claude",
+          "gabimoncha",
+          "shuhuNB515"
+        ],
+        "createdAt": "2026-02-03T11:15:53.000Z",
+        "ageDays": 322,
+        "archived": false,
+        "growthRate": 2.3,
+        "starsPerDay": 1116.4,
+        "url": "https://github.com/mattpocock/skills",
+        "readmeUrl": "https://github.com/mattpocock/skills#readme",
+        "readmeError": "",
+        "rank": 2,
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-04",
+            "total": 35
+          },
+          {
+            "weekStart": "2026-10-11",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 1
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 7
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 1
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 2
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 6
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 23
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 13
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 15
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 0
+          }
+        ]
+      },
+      {
+        "fullName": "heygen-com/hyperframes",
+        "owner": "heygen-com",
+        "name": "hyperframes",
+        "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "stars": 111606,
+        "forks": 10465,
+        "weeklyGain": 7969,
+        "builtBy": [
+          "miguel-heygen",
+          "claude",
+          "jrusso1020",
+          "vanceingalls",
+          "ukimsanov"
+        ],
+        "sources": [
+          "GitHub Trending 周榜（TypeScript）"
+        ],
+        "sourceUrl": "https://github.com/trending/typescript?since=weekly",
+        "heatScore": 85.5,
+        "categoryKey": "media",
+        "category": "生成式媒体",
+        "positioning": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+        "capabilities": [
+          "Community skills (hyperframes-community-skills, community-maintained, review before use): camera-3d-captions (captions in 3D around a speaker), vox…",
+          "HTML-native: make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirement, no…",
+          "Agent-friendly: agents already write HTML, and the CLI is non-interactive by default.",
+          "Deterministic: same input, same frames, same output. Built for CI, regression tests, and automated rendering."
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html"
+        ],
+        "createdAt": "2026-03-10T01:51:06.000Z",
+        "ageDays": 287,
+        "archived": false,
+        "growthRate": 7.7,
+        "starsPerDay": 1138.4,
+        "url": "https://github.com/heygen-com/hyperframes",
+        "readmeUrl": "https://github.com/heygen-com/hyperframes#readme",
+        "readmeError": "",
+        "rank": 3,
+        "commitWeeks": []
+      },
+      {
+        "fullName": "NousResearch/hermes-agent",
+        "owner": "NousResearch",
+        "name": "hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars": 275231,
+        "forks": 62955,
+        "weeklyGain": 3412,
+        "builtBy": [
+          "teknium1",
+          "kshitijk4poor",
+          "OutThisLife",
+          "c2h5oh",
+          "BearHuddleston"
+        ],
+        "sources": [
+          "GitHub Trending 周榜（综合）",
+          "GitHub Trending 周榜（Python）"
+        ],
+        "sourceUrl": "https://github.com/trending?since=weekly",
+        "heatScore": 82.4,
+        "categoryKey": "agent",
+        "category": "智能体与自动化",
+        "positioning": "The agent that grows with you",
+        "capabilities": [
+          "A real terminal interface：Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming…",
+          "Lives where you do：Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platfor…",
+          "A closed learning loop：Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FT…",
+          "Scheduled automations：Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural languag…"
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent"
+        ],
+        "createdAt": "2025-07-22T22:22:28.000Z",
+        "ageDays": 517,
+        "archived": false,
+        "growthRate": 1.3,
+        "starsPerDay": 487.4,
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "readmeUrl": "https://github.com/NousResearch/hermes-agent#readme",
+        "readmeError": "",
+        "rank": 4,
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-04",
+            "total": 3653
+          },
+          {
+            "weekStart": "2026-10-11",
+            "total": 3369
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 2896
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 2420
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 3591
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 9509
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 2878
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 2685
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 4126
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 5022
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 4611
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 539
+          }
+        ]
+      },
+      {
+        "fullName": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "name": "Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 21948,
+        "forks": 3691,
+        "weeklyGain": 8514,
+        "builtBy": [
+          "PurpleCHOIms",
+          "NetVar1337",
+          "claude",
+          "ChazyTheBest"
+        ],
+        "sources": [
+          "GitHub Trending 周榜（综合）",
+          "GitHub Trending 周榜（Python）"
+        ],
+        "sourceUrl": "https://github.com/trending?since=weekly",
+        "heatScore": 79.7,
+        "categoryKey": "security",
+        "category": "AI 安全",
+        "positioning": "Autonomous Hacking Agent for Red Team",
+        "capabilities": [
+          "Decepticon is a professional autonomous Red Team agent.",
+          "Real kill chains, not checkbox scans.",
+          "Interactive shells, actually.",
+          "Hardened sandbox isolation."
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph"
+        ],
+        "createdAt": "2025-06-06T12:55:02.000Z",
+        "ageDays": 564,
+        "archived": false,
+        "growthRate": 63.4,
+        "starsPerDay": 1216.3,
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "readmeUrl": "https://github.com/BitterSecurity/Decepticon#readme",
+        "readmeError": "",
+        "rank": 5,
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-04",
+            "total": 44
+          },
+          {
+            "weekStart": "2026-10-11",
+            "total": 94
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 163
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 117
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 86
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 63
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 27
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 12
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 54
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 202
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 36
+          }
+        ]
+      }
+    ],
+    "charts": {
+      "categoryBars": [
+        {
+          "category": "智能体与自动化",
+          "key": "agent",
+          "candidates": 14,
+          "selected": 2
+        },
+        {
+          "category": "编程智能体",
+          "key": "coding",
+          "candidates": 12,
+          "selected": 1
+        },
+        {
+          "category": "其他 AI 项目",
+          "key": "other",
+          "candidates": 10,
+          "selected": 0
+        },
+        {
+          "category": "生成式媒体",
+          "key": "media",
+          "candidates": 8,
+          "selected": 1
+        },
+        {
+          "category": "知识与数据",
+          "key": "data",
+          "candidates": 7,
+          "selected": 0
+        },
+        {
+          "category": "模型与推理基础设施",
+          "key": "infra",
+          "candidates": 6,
+          "selected": 0
+        },
+        {
+          "category": "AI 安全",
+          "key": "security",
+          "candidates": 4,
+          "selected": 1
+        }
+      ],
+      "commitTrend": {
+        "weeks": [
+          "10-04",
+          "10-11",
+          "10-18",
+          "10-25",
+          "11-01",
+          "11-08",
+          "11-15",
+          "11-22",
+          "11-29",
+          "12-06",
+          "12-13",
+          "12-20"
+        ],
+        "series": [
+          {
+            "fullName": "stablyai/orca",
+            "shortName": "orca",
+            "values": [
+              1175,
+              1577,
+              1760,
+              2588,
+              1797,
+              1818,
+              2644,
+              3118,
+              3081,
+              4272,
+              4090,
+              983
+            ],
+            "color": "#1f5a4a"
+          },
+          {
+            "fullName": "mattpocock/skills",
+            "shortName": "skills",
+            "values": [
+              35,
+              0,
+              1,
+              7,
+              0,
+              1,
+              2,
+              6,
+              23,
+              13,
+              15,
+              0
+            ],
+            "color": "#b07a2a"
+          },
+          {
+            "fullName": "NousResearch/hermes-agent",
+            "shortName": "hermes-agent",
+            "values": [
+              3653,
+              3369,
+              2896,
+              2420,
+              3591,
+              9509,
+              2878,
+              2685,
+              4126,
+              5022,
+              4611,
+              539
+            ],
+            "color": "#6b7f99"
+          },
+          {
+            "fullName": "BitterSecurity/Decepticon",
+            "shortName": "Decepticon",
+            "values": [
+              44,
+              94,
+              163,
+              117,
+              86,
+              63,
+              27,
+              0,
+              12,
+              54,
+              202,
+              36
+            ],
+            "color": "#8f4a3a"
+          }
+        ],
+        "partialLastWeek": true,
+        "unit": "次提交 / 周"
+      }
+    },
+    "insights": [
+      {
+        "index": "01",
+        "kind": "leader",
+        "tag": "领跑",
+        "title": "stablyai/orca 本周新增 19,593 星",
+        "body": "位列本期热度榜第一，综合热度分 96.3。定位为编程智能体，当前累计 202,283 星、13,117 次复刻。"
+      },
+      {
+        "index": "02",
+        "kind": "riser",
+        "tag": "加速",
+        "title": "BitterSecurity/Decepticon 周增速约 63.4%",
+        "body": "以“周增星 ÷ 期初星标”衡量，它在 Top 5 中相对增速最快；本周新增 8,514 星，约为期初存量的 63.4%。"
+      },
+      {
+        "index": "03",
+        "kind": "signal",
+        "tag": "信号",
+        "title": "智能体与自动化 占据 Top 5 中的 2 席",
+        "body": "在本期抓取到的 61 个 AI 候选中，TypeScript 是 Top 5 出现最多的主要语言；近 4 周提交最活跃的是 NousResearch/hermes-agent（14,298 次）。"
+      }
+    ],
+    "stats": {
+      "totalWeeklyGain": 47303,
+      "totalStars": 965768,
+      "topWeeklyGain": 19593,
+      "topWeeklyGainRepo": "stablyai/orca",
+      "avgAgeDays": 394,
+      "topLanguage": "TypeScript",
+      "topCategory": "智能体与自动化",
+      "fastestRiser": "BitterSecurity/Decepticon",
+      "sourcesFetched": 8,
+      "sourcesTotal": 8
+    },
+    "meta": {
+      "methodVersion": "1.0",
+      "schedule": {
+        "time": "08:00",
+        "timeZone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "label": "每天 08:00（北京时间）",
+        "nextRefreshAt": "2026-12-23T00:00:00.000Z"
+      },
+      "sources": [
+        {
+          "label": "GitHub Trending 周榜（综合）",
+          "url": "https://github.com/trending?since=weekly",
+          "count": 13
+        },
+        {
+          "label": "GitHub Trending 周榜（Python）",
+          "url": "https://github.com/trending/python?since=weekly",
+          "count": 17
+        },
+        {
+          "label": "GitHub Trending 周榜（TypeScript）",
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "count": 19
+        },
+        {
+          "label": "GitHub Trending 周榜（Rust）",
+          "url": "https://github.com/trending/rust?since=weekly",
+          "count": 12
+        },
+        {
+          "label": "GitHub Trending 周榜（Go）",
+          "url": "https://github.com/trending/go?since=weekly",
+          "count": 21
+        },
+        {
+          "label": "GitHub Trending 周榜（Jupyter Notebook）",
+          "url": "https://github.com/trending/jupyter-notebook?since=weekly",
+          "count": 15
+        },
+        {
+          "label": "GitHub Trending 周榜（C++）",
+          "url": "https://github.com/trending/c%2B%2B?since=weekly",
+          "count": 17
+        },
+        {
+          "label": "GitHub Trending 周榜（Shell）",
+          "url": "https://github.com/trending/shell?since=weekly",
+          "count": 13
+        }
+      ],
+      "failures": [
+        {
+          "source": "heygen-com/hyperframes 提交活跃度",
+          "reason": "commit_activity_failed"
+        }
+      ],
+      "candidateCount": 61,
+      "shortlistCount": 5,
+      "scoring": {
+        "formula": "热度分 = 100 × (0.72 × 周增星对数归一化 + 0.20 × 累计星标对数归一化 + 0.08 × 复刻数对数归一化)",
+        "weights": {
+          "weeklyGain": 0.72,
+          "stars": 0.2,
+          "forks": 0.08
+        }
+      },
+      "notes": [
+        "候选来自 GitHub Trending 周榜（综合榜及 7 个语言榜），仅保留标题或描述含 AI 相关关键词的仓库。",
+        "已排除成人内容、教程/清单/面试类仓库及周增星为 0 的项目。",
+        "项目定位取自仓库描述，核心能力优先摘自 README 的功能/亮点章节；未做人工改写。",
+        "提交活跃度来自 GitHub 仓库公开的周提交统计，最后一周可能尚未结束。"
+      ]
+    }
+  },
+  "history": [
+    {
+      "id": "1924e0ad-3ff5-4d8f-90ab-903bdbbeb101",
+      "fetchedAt": "2026-12-22T02:07:48.509Z",
+      "refreshDate": "2026-12-22",
+      "trigger": "initial",
+      "poolSize": 61,
+      "topRepo": "stablyai/orca",
+      "totalWeeklyGain": 47303,
+      "totalStars": 965768
+    }
+  ],
+  "runs": [
+    {
+      "id": "0ceb0267-1aff-45ad-bc1a-c23cc3a5efcf",
+      "startedAt": "2026-12-22T02:07:48.509Z",
+      "finishedAt": "2026-12-22T02:08:09.305Z",
+      "status": "succeeded",
+      "trigger": "initial",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    }
+  ],
+  "autoUpdate": {
+    "enabled": true,
+    "provider": "github-actions",
+    "scheduleLabel": "每天 08:00（北京时间）由 GitHub Actions 自动更新",
+    "repoUrl": "https://github.com/zhr3350/daily-radar",
+    "actionsUrl": "https://github.com/zhr3350/daily-radar/actions/workflows/deploy.yml"
+  }
+}
