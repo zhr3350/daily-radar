@@ -1,5 +1,12 @@
 {
   "ok": true,
+  "autoUpdate": {
+    "enabled": true,
+    "provider": "github-actions",
+    "scheduleLabel": "每天 08:00（北京时间）由 GitHub Actions 自动更新",
+    "repoUrl": "https://github.com/zhr3350/daily-radar",
+    "actionsUrl": "https://github.com/zhr3350/daily-radar/actions/workflows/deploy.yml"
+  },
   "schedule": {
     "time": "08:00",
     "timeZone": "Asia/Shanghai",
@@ -8,10 +15,8 @@
     "nextRefreshAt": "2026-12-23T00:00:00.000Z"
   },
   "snapshot": {
-    "id": "1924e0ad-3ff5-4d8f-90ab-903bdbbeb101",
-    "fetchedAt": "2026-12-22T02:07:48.509Z",
+    "fetchedAt": "2026-12-22T02:38:46.680Z",
     "refreshDate": "2026-12-22",
-    "trigger": "initial",
     "poolSize": 61,
     "projects": [
       {
@@ -20,8 +25,8 @@
         "name": "orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 202283,
-        "forks": 13117,
+        "stars": 202395,
+        "forks": 13123,
         "weeklyGain": 19593,
         "builtBy": [
           "nwparker",
@@ -39,10 +44,10 @@
         "category": "编程智能体",
         "positioning": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "capabilities": [
-          "Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
-          "Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit.",
-          "Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
-          "Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host."
+          "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request.",
+          "It runs on your own Claude Code or Codex.",
+          "Open its work in Orca to review it or step in.",
+          "Overview · Security · Docs →"
         ],
         "capabilitiesSource": "readme",
         "topics": [
@@ -113,7 +118,7 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 983
+            "total": 998
           }
         ]
       },
@@ -123,8 +128,8 @@
         "name": "skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 354700,
-        "forks": 30033,
+        "stars": 354722,
+        "forks": 30036,
         "weeklyGain": 7815,
         "builtBy": [
           "mattpocock",
@@ -220,8 +225,8 @@
         "name": "hyperframes",
         "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stars": 111606,
-        "forks": 10465,
+        "stars": 111612,
+        "forks": 10469,
         "weeklyGain": 7969,
         "builtBy": [
           "miguel-heygen",
@@ -239,10 +244,10 @@
         "category": "生成式媒体",
         "positioning": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "capabilities": [
-          "Community skills (hyperframes-community-skills, community-maintained, review before use): camera-3d-captions (captions in 3D around a speaker), vox…",
           "HTML-native: make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirement, no…",
           "Agent-friendly: agents already write HTML, and the CLI is non-interactive by default.",
-          "Deterministic: same input, same frames, same output. Built for CI, regression tests, and automated rendering."
+          "Deterministic: same input, same frames, same output. Built for CI, regression tests, and automated rendering.",
+          "No build step: an index.html composition plays as-is and can be previewed directly in the browser."
         ],
         "capabilitiesSource": "readme",
         "topics": [
@@ -266,7 +271,56 @@
         "readmeUrl": "https://github.com/heygen-com/hyperframes#readme",
         "readmeError": "",
         "rank": 3,
-        "commitWeeks": []
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-04",
+            "total": 264
+          },
+          {
+            "weekStart": "2026-10-11",
+            "total": 198
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 355
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 553
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 353
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 276
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 555
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 525
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 333
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 496
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 333
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 62
+          }
+        ]
       },
       {
         "fullName": "NousResearch/hermes-agent",
@@ -274,8 +328,8 @@
         "name": "hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars": 275231,
-        "forks": 62955,
+        "stars": 275244,
+        "forks": 62958,
         "weeklyGain": 3412,
         "builtBy": [
           "teknium1",
@@ -368,7 +422,7 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 539
+            "total": 552
           }
         ]
       },
@@ -378,8 +432,8 @@
         "name": "Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 21948,
-        "forks": 3691,
+        "stars": 21966,
+        "forks": 3698,
         "weeklyGain": 8514,
         "builtBy": [
           "PurpleCHOIms",
@@ -397,10 +451,10 @@
         "category": "AI 安全",
         "positioning": "Autonomous Hacking Agent for Red Team",
         "capabilities": [
-          "Decepticon is a professional autonomous Red Team agent.",
           "Real kill chains, not checkbox scans.",
           "Interactive shells, actually.",
-          "Hardened sandbox isolation."
+          "Hardened sandbox isolation.",
+          "Offense serves defense."
         ],
         "capabilitiesSource": "readme",
         "topics": [
@@ -418,7 +472,7 @@
         "createdAt": "2025-06-06T12:55:02.000Z",
         "ageDays": 564,
         "archived": false,
-        "growthRate": 63.4,
+        "growthRate": 63.3,
         "starsPerDay": 1216.3,
         "url": "https://github.com/BitterSecurity/Decepticon",
         "readmeUrl": "https://github.com/BitterSecurity/Decepticon#readme",
@@ -552,7 +606,7 @@
               3081,
               4272,
               4090,
-              983
+              998
             ],
             "color": "#1f5a4a"
           },
@@ -576,6 +630,25 @@
             "color": "#b07a2a"
           },
           {
+            "fullName": "heygen-com/hyperframes",
+            "shortName": "hyperframes",
+            "values": [
+              264,
+              198,
+              355,
+              553,
+              353,
+              276,
+              555,
+              525,
+              333,
+              496,
+              333,
+              62
+            ],
+            "color": "#3d7a67"
+          },
+          {
             "fullName": "NousResearch/hermes-agent",
             "shortName": "hermes-agent",
             "values": [
@@ -590,7 +663,7 @@
               4126,
               5022,
               4611,
-              539
+              552
             ],
             "color": "#6b7f99"
           },
@@ -624,26 +697,26 @@
         "kind": "leader",
         "tag": "领跑",
         "title": "stablyai/orca 本周新增 19,593 星",
-        "body": "位列本期热度榜第一，综合热度分 96.3。定位为编程智能体，当前累计 202,283 星、13,117 次复刻。"
+        "body": "位列本期热度榜第一，综合热度分 96.3。定位为编程智能体，当前累计 202,395 星、13,123 次复刻。"
       },
       {
         "index": "02",
         "kind": "riser",
         "tag": "加速",
-        "title": "BitterSecurity/Decepticon 周增速约 63.4%",
-        "body": "以“周增星 ÷ 期初星标”衡量，它在 Top 5 中相对增速最快；本周新增 8,514 星，约为期初存量的 63.4%。"
+        "title": "BitterSecurity/Decepticon 周增速约 63.3%",
+        "body": "以“周增星 ÷ 期初星标”衡量，它在 Top 5 中相对增速最快；本周新增 8,514 星，约为期初存量的 63.3%。"
       },
       {
         "index": "03",
         "kind": "signal",
         "tag": "信号",
         "title": "智能体与自动化 占据 Top 5 中的 2 席",
-        "body": "在本期抓取到的 61 个 AI 候选中，TypeScript 是 Top 5 出现最多的主要语言；近 4 周提交最活跃的是 NousResearch/hermes-agent（14,298 次）。"
+        "body": "在本期抓取到的 61 个 AI 候选中，TypeScript 是 Top 5 出现最多的主要语言；近 4 周提交最活跃的是 NousResearch/hermes-agent（14,311 次）。"
       }
     ],
     "stats": {
       "totalWeeklyGain": 47303,
-      "totalStars": 965768,
+      "totalStars": 965939,
       "topWeeklyGain": 19593,
       "topWeeklyGainRepo": "stablyai/orca",
       "avgAgeDays": 394,
@@ -704,12 +777,7 @@
           "count": 13
         }
       ],
-      "failures": [
-        {
-          "source": "heygen-com/hyperframes 提交活跃度",
-          "reason": "commit_activity_failed"
-        }
-      ],
+      "failures": [],
       "candidateCount": 61,
       "shortlistCount": 5,
       "scoring": {
@@ -726,9 +794,21 @@
         "项目定位取自仓库描述，核心能力优先摘自 README 的功能/亮点章节；未做人工改写。",
         "提交活跃度来自 GitHub 仓库公开的周提交统计，最后一周可能尚未结束。"
       ]
-    }
+    },
+    "id": "8b2522fb-2f70-435e-b886-148049ab010d",
+    "trigger": "manual"
   },
   "history": [
+    {
+      "id": "8b2522fb-2f70-435e-b886-148049ab010d",
+      "fetchedAt": "2026-12-22T02:38:46.680Z",
+      "refreshDate": "2026-12-22",
+      "trigger": "manual",
+      "poolSize": 61,
+      "topRepo": "stablyai/orca",
+      "totalWeeklyGain": 47303,
+      "totalStars": 965939
+    },
     {
       "id": "1924e0ad-3ff5-4d8f-90ab-903bdbbeb101",
       "fetchedAt": "2026-12-22T02:07:48.509Z",
@@ -742,6 +822,15 @@
   ],
   "runs": [
     {
+      "id": "6c7f0ead-5b0a-4c5a-8f57-91924d0b8d75",
+      "startedAt": "2026-12-22T02:38:46.680Z",
+      "finishedAt": "2026-12-22T02:39:00.623Z",
+      "status": "succeeded",
+      "trigger": "manual",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
+    {
       "id": "0ceb0267-1aff-45ad-bc1a-c23cc3a5efcf",
       "startedAt": "2026-12-22T02:07:48.509Z",
       "finishedAt": "2026-12-22T02:08:09.305Z",
@@ -750,12 +839,5 @@
       "projectCount": 5,
       "message": "已更新 5 个项目"
     }
-  ],
-  "autoUpdate": {
-    "enabled": true,
-    "provider": "github-actions",
-    "scheduleLabel": "每天 08:00（北京时间）由 GitHub Actions 自动更新",
-    "repoUrl": "https://github.com/zhr3350/daily-radar",
-    "actionsUrl": "https://github.com/zhr3350/daily-radar/actions/workflows/deploy.yml"
-  }
+  ]
 }
