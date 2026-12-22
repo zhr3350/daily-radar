@@ -15,7 +15,7 @@
     "nextRefreshAt": "2026-12-23T00:00:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-22T02:38:46.680Z",
+    "fetchedAt": "2026-12-22T02:59:22.080Z",
     "refreshDate": "2026-12-22",
     "poolSize": 61,
     "projects": [
@@ -25,8 +25,8 @@
         "name": "orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 202395,
-        "forks": 13123,
+        "stars": 202473,
+        "forks": 13126,
         "weeklyGain": 19593,
         "builtBy": [
           "nwparker",
@@ -42,6 +42,7 @@
         "heatScore": 96.3,
         "categoryKey": "coding",
         "category": "编程智能体",
+        "categoryEn": "Coding Agents",
         "positioning": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "capabilities": [
           "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request.",
@@ -118,7 +119,7 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 998
+            "total": 1003
           }
         ]
       },
@@ -128,8 +129,8 @@
         "name": "skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 354722,
-        "forks": 30036,
+        "stars": 354741,
+        "forks": 30037,
         "weeklyGain": 7815,
         "builtBy": [
           "mattpocock",
@@ -145,6 +146,7 @@
         "heatScore": 90.3,
         "categoryKey": "agent",
         "category": "智能体与自动化",
+        "categoryEn": "Agents & Automation",
         "positioning": "Skills for Real Engineers. Straight from my .agents directory.",
         "capabilities": [
           "ask-matt: Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
@@ -225,8 +227,8 @@
         "name": "hyperframes",
         "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stars": 111612,
-        "forks": 10469,
+        "stars": 111617,
+        "forks": 10471,
         "weeklyGain": 7969,
         "builtBy": [
           "miguel-heygen",
@@ -242,6 +244,7 @@
         "heatScore": 85.5,
         "categoryKey": "media",
         "category": "生成式媒体",
+        "categoryEn": "Generative Media",
         "positioning": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "capabilities": [
           "HTML-native: make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirement, no…",
@@ -271,56 +274,7 @@
         "readmeUrl": "https://github.com/heygen-com/hyperframes#readme",
         "readmeError": "",
         "rank": 3,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-04",
-            "total": 264
-          },
-          {
-            "weekStart": "2026-10-11",
-            "total": 198
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 355
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 553
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 353
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 276
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 555
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 525
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 333
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 496
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 333
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 62
-          }
-        ]
+        "commitWeeks": []
       },
       {
         "fullName": "NousResearch/hermes-agent",
@@ -328,8 +282,8 @@
         "name": "hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars": 275244,
-        "forks": 62958,
+        "stars": 275248,
+        "forks": 62959,
         "weeklyGain": 3412,
         "builtBy": [
           "teknium1",
@@ -346,6 +300,7 @@
         "heatScore": 82.4,
         "categoryKey": "agent",
         "category": "智能体与自动化",
+        "categoryEn": "Agents & Automation",
         "positioning": "The agent that grows with you",
         "capabilities": [
           "A real terminal interface：Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming…",
@@ -402,27 +357,27 @@
           },
           {
             "weekStart": "2026-11-15",
-            "total": 2878
+            "total": 2921
           },
           {
             "weekStart": "2026-11-22",
-            "total": 2685
+            "total": 2728
           },
           {
             "weekStart": "2026-11-29",
-            "total": 4126
+            "total": 4168
           },
           {
             "weekStart": "2026-12-06",
-            "total": 5022
+            "total": 5056
           },
           {
             "weekStart": "2026-12-13",
-            "total": 4611
+            "total": 4634
           },
           {
             "weekStart": "2026-12-20",
-            "total": 552
+            "total": 608
           }
         ]
       },
@@ -432,8 +387,8 @@
         "name": "Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 21966,
-        "forks": 3698,
+        "stars": 21979,
+        "forks": 3702,
         "weeklyGain": 8514,
         "builtBy": [
           "PurpleCHOIms",
@@ -449,6 +404,7 @@
         "heatScore": 79.7,
         "categoryKey": "security",
         "category": "AI 安全",
+        "categoryEn": "AI Security",
         "positioning": "Autonomous Hacking Agent for Red Team",
         "capabilities": [
           "Real kill chains, not checkbox scans.",
@@ -472,7 +428,7 @@
         "createdAt": "2025-06-06T12:55:02.000Z",
         "ageDays": 564,
         "archived": false,
-        "growthRate": 63.3,
+        "growthRate": 63.2,
         "starsPerDay": 1216.3,
         "url": "https://github.com/BitterSecurity/Decepticon",
         "readmeUrl": "https://github.com/BitterSecurity/Decepticon#readme",
@@ -534,42 +490,49 @@
       "categoryBars": [
         {
           "category": "智能体与自动化",
+          "categoryEn": "Agents & Automation",
           "key": "agent",
           "candidates": 14,
           "selected": 2
         },
         {
           "category": "编程智能体",
+          "categoryEn": "Coding Agents",
           "key": "coding",
           "candidates": 12,
           "selected": 1
         },
         {
           "category": "其他 AI 项目",
+          "categoryEn": "Other AI Projects",
           "key": "other",
           "candidates": 10,
           "selected": 0
         },
         {
           "category": "生成式媒体",
+          "categoryEn": "Generative Media",
           "key": "media",
           "candidates": 8,
           "selected": 1
         },
         {
           "category": "知识与数据",
+          "categoryEn": "Knowledge & Data",
           "key": "data",
           "candidates": 7,
           "selected": 0
         },
         {
           "category": "模型与推理基础设施",
+          "categoryEn": "Model & Inference Infra",
           "key": "infra",
           "candidates": 6,
           "selected": 0
         },
         {
           "category": "AI 安全",
+          "categoryEn": "AI Security",
           "key": "security",
           "candidates": 4,
           "selected": 1
@@ -606,7 +569,7 @@
               3081,
               4272,
               4090,
-              998
+              1003
             ],
             "color": "#1f5a4a"
           },
@@ -630,25 +593,6 @@
             "color": "#b07a2a"
           },
           {
-            "fullName": "heygen-com/hyperframes",
-            "shortName": "hyperframes",
-            "values": [
-              264,
-              198,
-              355,
-              553,
-              353,
-              276,
-              555,
-              525,
-              333,
-              496,
-              333,
-              62
-            ],
-            "color": "#3d7a67"
-          },
-          {
             "fullName": "NousResearch/hermes-agent",
             "shortName": "hermes-agent",
             "values": [
@@ -658,12 +602,12 @@
               2420,
               3591,
               9509,
-              2878,
-              2685,
-              4126,
-              5022,
-              4611,
-              552
+              2921,
+              2728,
+              4168,
+              5056,
+              4634,
+              608
             ],
             "color": "#6b7f99"
           },
@@ -697,31 +641,38 @@
         "kind": "leader",
         "tag": "领跑",
         "title": "stablyai/orca 本周新增 19,593 星",
-        "body": "位列本期热度榜第一，综合热度分 96.3。定位为编程智能体，当前累计 202,395 星、13,123 次复刻。"
+        "titleEn": "stablyai/orca added 19,593 stars this week",
+        "body": "位列本期热度榜第一，综合热度分 96.3。定位为编程智能体，当前累计 202,473 星、13,126 次复刻。",
+        "bodyEn": "Ranked #1 by our composite heat score (96.3) in Coding Agents. It now has 202,473 stars and 13,126 forks."
       },
       {
         "index": "02",
         "kind": "riser",
         "tag": "加速",
-        "title": "BitterSecurity/Decepticon 周增速约 63.3%",
-        "body": "以“周增星 ÷ 期初星标”衡量，它在 Top 5 中相对增速最快；本周新增 8,514 星，约为期初存量的 63.3%。"
+        "title": "BitterSecurity/Decepticon 周增速约 63.2%",
+        "titleEn": "BitterSecurity/Decepticon grew about 63.2% week over week",
+        "body": "以“周增星 ÷ 期初星标”衡量，它在 Top 5 中相对增速最快；本周新增 8,514 星，约为期初存量的 63.2%。",
+        "bodyEn": "Measured as weekly star gain ÷ starting stars, it is the fastest riser in the Top 5, adding 8,514 stars this week — about 63.2% of its starting base."
       },
       {
         "index": "03",
         "kind": "signal",
         "tag": "信号",
         "title": "智能体与自动化 占据 Top 5 中的 2 席",
-        "body": "在本期抓取到的 61 个 AI 候选中，TypeScript 是 Top 5 出现最多的主要语言；近 4 周提交最活跃的是 NousResearch/hermes-agent（14,311 次）。"
+        "titleEn": "Agents & Automation takes 2 of the 5 spots",
+        "body": "在本期抓取到的 61 个 AI 候选中，TypeScript 是 Top 5 出现最多的主要语言；近 4 周提交最活跃的是 NousResearch/hermes-agent（14,466 次）。",
+        "bodyEn": "Across 61 AI candidates, TypeScript is the most common primary language in the Top 5; NousResearch/hermes-agent was the most active in the last four weeks (14,466 commits)."
       }
     ],
     "stats": {
       "totalWeeklyGain": 47303,
-      "totalStars": 965939,
+      "totalStars": 966058,
       "topWeeklyGain": 19593,
       "topWeeklyGainRepo": "stablyai/orca",
       "avgAgeDays": 394,
       "topLanguage": "TypeScript",
       "topCategory": "智能体与自动化",
+      "topCategoryEn": "Agents & Automation",
       "fastestRiser": "BitterSecurity/Decepticon",
       "sourcesFetched": 8,
       "sourcesTotal": 8
@@ -777,7 +728,12 @@
           "count": 13
         }
       ],
-      "failures": [],
+      "failures": [
+        {
+          "source": "heygen-com/hyperframes 提交活跃度",
+          "reason": "commit_activity_failed"
+        }
+      ],
       "candidateCount": 61,
       "shortlistCount": 5,
       "scoring": {
@@ -795,10 +751,20 @@
         "提交活跃度来自 GitHub 仓库公开的周提交统计，最后一周可能尚未结束。"
       ]
     },
-    "id": "8b2522fb-2f70-435e-b886-148049ab010d",
+    "id": "2c5cd5ba-a7c0-4d0e-9ab0-6a835a9614ee",
     "trigger": "manual"
   },
   "history": [
+    {
+      "id": "2c5cd5ba-a7c0-4d0e-9ab0-6a835a9614ee",
+      "fetchedAt": "2026-12-22T02:59:22.080Z",
+      "refreshDate": "2026-12-22",
+      "trigger": "manual",
+      "poolSize": 61,
+      "topRepo": "stablyai/orca",
+      "totalWeeklyGain": 47303,
+      "totalStars": 966058
+    },
     {
       "id": "8b2522fb-2f70-435e-b886-148049ab010d",
       "fetchedAt": "2026-12-22T02:38:46.680Z",
@@ -821,6 +787,15 @@
     }
   ],
   "runs": [
+    {
+      "id": "96e0e125-e093-460b-9330-34d212ac400f",
+      "startedAt": "2026-12-22T02:59:22.080Z",
+      "finishedAt": "2026-12-22T02:59:36.869Z",
+      "status": "succeeded",
+      "trigger": "manual",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
     {
       "id": "6c7f0ead-5b0a-4c5a-8f57-91924d0b8d75",
       "startedAt": "2026-12-22T02:38:46.680Z",
