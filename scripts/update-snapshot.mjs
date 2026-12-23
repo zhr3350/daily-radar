@@ -92,12 +92,15 @@ async function main() {
       projectCount: snapshot.projects.length,
       message: `已更新 ${snapshot.projects.length} 个项目`,
     };
+    const dedupedHistory = [historyItem, ...history].filter(
+      (item, index, list) => item.refreshDate && list.findIndex((entry) => entry.refreshDate === item.refreshDate) === index,
+    );
     const feed = {
       ok: true,
       autoUpdate: AUTO_UPDATE,
       schedule: computeSchedule(new Date()),
       snapshot,
-      history: [historyItem, ...history.filter((item) => item.refreshDate !== historyItem.refreshDate)].slice(0, 14),
+      history: dedupedHistory.slice(0, 14),
       runs: [runItem, ...runs.filter((item) => item.id !== runItem.id)].slice(0, 10),
     };
     await writeFeed(feed);

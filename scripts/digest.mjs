@@ -273,9 +273,8 @@ export async function crawlGitHub(now = new Date()) {
     if (!isInterestingProject(item, { allowZeroGain: true, minStars: 50 })) continue;
     if (!item.description) continue;
     let categoryKey = classifyTheme(`${item.fullName} ${item.description}`, "");
-    if (item.hint && (categoryKey === "other" || categoryKey === "ai")) {
-      const paperLike = item.hint !== "paper" || /paper|arxiv|research|science|论文|学术/i.test(`${item.fullName} ${item.description}`);
-      if (paperLike) categoryKey = item.hint;
+    if (item.hint && (categoryKey === "other" || (categoryKey === "ai" && ["books", "curiosity"].includes(item.hint)))) {
+      categoryKey = item.hint;
     }
     const createdMs = item.createdAt ? Date.parse(item.createdAt) : Number.NaN;
     const ageDays = Number.isFinite(createdMs) ? Math.max(1, Math.round((now.getTime() - createdMs) / 86_400_000)) : 365;

@@ -38,15 +38,15 @@ const CATEGORY_RULES = [
   },
   {
     key: "books",
-    re: /\b(books?|ebook|e-book|epub|reading|reader|library|literature|novel|book manuscript|z-library|kindle)\b|书籍|书稿|阅读|电子书/i,
+    re: /\b(books?|ebook|e-book|epub|reading|reader|literature|novel|book manuscript|z-library|kindle)\b|书籍|书稿|阅读|电子书/i,
   },
   {
     key: "paper",
-    re: /\b(papers?|arxiv|preprint|research paper|scientific research|science|journal|thesis|academic|literature review|grant proposal)\b|论文|学术|研究/i,
+    re: /\b(papers?|preprint|research paper|scientific research|science|journal|thesis|academic|literature review|grant proposal)\b|论文|学术|研究/i,
   },
   {
     key: "curiosity",
-    re: /\b(fun|funny|trivia|quiz|toy|novelty|prank|desktop dance|ascii flames|snow app|wallpaper|meme|fortune|horoscope|weird|mcdonald|basketball|curiosit)\b|趣闻|整活|好玩|语文课/i,
+    re: /\b(trivia|quiz|toy|novelty|prank|desktop dance|ascii flames|snow app|wallpaper|meme|fortune|horoscope|weird|mcdonald|basketball|curiosit)\b|趣闻|整活|好玩|语文课/i,
   },
   {
     key: "tool",
