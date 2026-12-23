@@ -509,10 +509,46 @@
   line-height: 1.5;
 }
 
+.tag-ai,
 .tag-coding,
 .tag-agent {
   background: var(--site-green-soft);
   color: var(--site-accent);
+}
+
+.tag-creative {
+  background: #e6f1ee;
+  color: #235c4d;
+}
+
+.tag-game {
+  background: #efecf6;
+  color: #544374;
+}
+
+.tag-hardware {
+  background: var(--site-gold-soft);
+  color: #7c4e12;
+}
+
+.tag-paper {
+  background: #eaf0f5;
+  color: #35566f;
+}
+
+.tag-books {
+  background: #edf1e8;
+  color: #465a3f;
+}
+
+.tag-curiosity {
+  background: #f6e8e4;
+  color: #7f3427;
+}
+
+.tag-tool {
+  background: #e8eff2;
+  color: #3d5866;
 }
 
 .tag-media {

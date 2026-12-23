@@ -27,7 +27,10 @@ export interface Project {
   language: string;
   stars: number;
   forks: number;
+  dailyGain: number;
   weeklyGain: number;
+  rankingGain?: number;
+  gainSource?: string;
   starsPerDay: number;
   growthRate: number;
   ageDays: number | null;
@@ -61,6 +64,7 @@ export interface Snapshot {
   refreshDate: string;
   trigger: string;
   poolSize: number;
+  gainMode?: string;
   projects: Project[];
   charts: {
     categoryBars: CategoryBar[];
@@ -73,6 +77,13 @@ export interface Snapshot {
   };
   insights: Array<{ index: string; kind: string; tag: string; title: string; body: string; titleEn?: string; bodyEn?: string }>;
   stats: {
+    gainMode?: string;
+    totalGain?: number;
+    topGain?: number;
+    topRepo?: string;
+    totalDailyGain?: number;
+    topDailyGain?: number;
+    themeCount?: number;
     totalWeeklyGain: number;
     totalStars: number;
     topWeeklyGain: number;
@@ -92,7 +103,10 @@ export interface Snapshot {
     failures?: Array<{ source: string; reason: string }>;
     candidateCount?: number;
     shortlistCount?: number;
-    scoring?: { formula: string; weights: { weeklyGain: number; stars: number; forks: number } };
+    scoring?: {
+      formula: string;
+      weights: { primary?: number; weekly?: number; weeklyGain?: number; stars: number; forks: number };
+    };
     notes?: string[];
   };
 }
@@ -104,6 +118,8 @@ export interface HistoryItem {
   trigger: string;
   poolSize: number;
   topRepo: string;
+  totalGain?: number;
+  gainMode?: string;
   totalWeeklyGain: number;
   totalStars: number;
 }

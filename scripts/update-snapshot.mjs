@@ -1,7 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { crawlGitHub, computeSchedule, formatRefreshDate } from "./crawler.mjs";
+import { computeSchedule, formatRefreshDate } from "./crawler.mjs";
+import { crawlGitHub } from "./digest.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FEED_PATH = path.join(ROOT, "public", "data", "feed.json");
@@ -58,10 +59,10 @@ async function main() {
   try {
     const snapshot = await crawlGitHub(now);
     const seriesCount = snapshot.charts?.commitTrend?.series?.length || 0;
-    const degraded = snapshot.stats.sourcesFetched < 5 || seriesCount < 3;
+    const degraded = snapshot.gainMode !== "daily" || seriesCount < 3;
     if (existing?.snapshot && degraded) {
       const error = new Error(
-        `抓取质量不足（榜单源 ${snapshot.stats.sourcesFetched}/${snapshot.stats.sourcesTotal}，提交趋势 ${seriesCount} 条），已保留上一份快照`,
+        `抓取质量不足（模式 ${snapshot.gainMode}，提交趋势 ${seriesCount} 条，来源 ${snapshot.stats.sourcesFetched}/${snapshot.stats.sourcesTotal}），已保留上一份快照`,
       );
       error.code = "degraded_crawl";
       throw error;
@@ -75,7 +76,9 @@ async function main() {
       refreshDate: snapshot.refreshDate,
       trigger: TRIGGER,
       poolSize: snapshot.poolSize,
-      topRepo: snapshot.stats.topWeeklyGainRepo,
+      topRepo: snapshot.stats.topRepo || snapshot.stats.topWeeklyGainRepo,
+      totalGain: snapshot.stats.totalGain,
+      gainMode: snapshot.stats.gainMode,
       totalWeeklyGain: snapshot.stats.totalWeeklyGain,
       totalStars: snapshot.stats.totalStars,
     };
@@ -93,7 +96,7 @@ async function main() {
       autoUpdate: AUTO_UPDATE,
       schedule: computeSchedule(new Date()),
       snapshot,
-      history: [historyItem, ...history.filter((item) => item.id !== historyItem.id)].slice(0, 14),
+      history: [historyItem, ...history.filter((item) => item.refreshDate !== historyItem.refreshDate)].slice(0, 14),
       runs: [runItem, ...runs.filter((item) => item.id !== runItem.id)].slice(0, 10),
     };
     await writeFeed(feed);
@@ -106,8 +109,8 @@ async function main() {
       "## Daily Radar snapshot",
       "",
       `- 日期：${formatRefreshDate(new Date())}（北京时间）`,
-      `- 候选池：${snapshot.poolSize} 个 AI 项目`,
-      `- Top 1：${top?.fullName || "—"}（周增星 ${top?.weeklyGain || 0}）`,
+      `- 候选池：${snapshot.poolSize} 个开源项目（${snapshot.stats.themeCount} 个主题入选）`,
+      `- Top 1：${top?.fullName || "—"}（${top?.category || ""}，热度分 ${top?.heatScore ?? 0}）`,
       `- 数据源成功：${snapshot.stats.sourcesFetched}/${snapshot.stats.sourcesTotal}`,
       `- 未取到的补充数据：${snapshot.meta.failures?.length || 0} 项`,
     ]);

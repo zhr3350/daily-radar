@@ -40,6 +40,7 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           UPDATE_TRIGGER: ${{ github.event_name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run update:snapshot
 
       - name: Commit updated snapshot

@@ -29,6 +29,15 @@ const TOC_ITEMS = [
 const SERIES_COLORS = ["#1a1d24", "#1f5a4a", "#b07a2a", "#5c7a99", "#8f4a3a"];
 
 const CATEGORY_EN: Record<string, string> = {
+  ai: "AI Tools & Agents",
+  creative: "AI-Generated & Creative Web",
+  game: "Games & Interactive",
+  hardware: "Hardware & Gadgets",
+  paper: "Papers & Research",
+  books: "Books & Reading",
+  curiosity: "Curiosities & Community",
+  tool: "Handy Tools & Apps",
+  other: "Other Open Source",
   coding: "Coding Agents",
   agent: "Agents & Automation",
   infra: "Model & Inference Infra",
@@ -36,7 +45,6 @@ const CATEGORY_EN: Record<string, string> = {
   media: "Generative Media",
   data: "Knowledge & Data",
   app: "AI Apps & Productivity",
-  other: "Other AI Projects",
 };
 
 function Bi({ zh, en, block = false }: { zh: ReactNode; en: ReactNode; block?: boolean }) {
@@ -95,6 +103,21 @@ function insightEn(insight: Snapshot["insights"][number], snapshot: Snapshot): {
     return {
       title: `${riser.fullName} grew about ${rate}% week over week`,
       body: `Measured as weekly star gain ÷ starting stars, it is the fastest riser in the Top 5, adding ${formatNumber(riser.weeklyGain)} stars this week — about ${rate}% of its starting base.`,
+    };
+  }
+  if (insight.kind === "fresh") {
+    const fresh = projects[1] || top;
+    const snippet = fresh.positioning.length > 110 ? `${fresh.positioning.slice(0, 107).trimEnd()}…` : fresh.positioning;
+    return {
+      title: `${fresh.fullName}: today's pick in ${categoryEnOf(fresh)}`,
+      body: `${snippet} Averaging about ${fresh.starsPerDay} stars/day since creation.`,
+    };
+  }
+  if (insight.kind === "mix") {
+    const themes = [...new Set(projects.map((project) => project.category))];
+    return {
+      title: `Five picks across ${themes.length} themes`,
+      body: `Selected for theme diversity from ${snapshot.poolSize} trending and curated candidates: ${themes.join(", ")}.`,
     };
   }
   const topCategoryCount = projects.filter((project) => project.category === stats.topCategory).length;
@@ -254,10 +277,10 @@ function Hero({
         </span>
       </div>
       <h1 id="report-title">
-        <span className="nowrap">GitHub 上最热的</span> <span className="nowrap">5 个 AI 项目</span>{" "}
-        <span className="hero-em nowrap">— 今天谁在加速。</span>
+        <span className="nowrap">GitHub 上值得看的</span> <span className="nowrap">5 个开源项目</span>{" "}
+        <span className="hero-em nowrap">— 今天看什么。</span>
         <span className="hero-en" lang="en">
-          The five hottest AI projects on GitHub — and who is accelerating.
+          Five open-source projects worth a look on GitHub — what to explore today.
         </span>
       </h1>
       <div className="hero-meta">
@@ -265,7 +288,7 @@ function Hero({
           <strong>{isStatic && !autoUpdateEnabled ? "静态报告 / Static report" : "自动采集 / Auto-collected"}</strong> · 每日雷达 / Daily Radar
         </span>
         <span className="meta-sep" aria-hidden="true">·</span>
-        <span>数据源 / Source: GitHub Trending 周榜 / weekly</span>
+        <span>数据源 / Source: GitHub Trending 日榜 + 精选主题 / daily trending + curated themes</span>
         <span className="meta-sep" aria-hidden="true">·</span>
         <span>
           {snapshot ? `最近抓取 / Last fetched: ${formatDateTime(snapshot.fetchedAt)}（北京时间 / Beijing）` : "尚无更新记录 / No snapshot yet"}
@@ -285,20 +308,20 @@ function KpiStrip({ snapshot }: { snapshot: Snapshot }) {
     <div className="kpi-strip" role="list" aria-label="本期关键指标">
       <div className="kpi-cell" role="listitem">
         <span className="kpi-label">
-          <Bi zh="TOP 周增星" en="Top weekly gain" block />
+          <Bi zh="TOP 增星" en="Top star gain" block />
         </span>
-        <strong className="kpi-value">{formatNumber(stats.topWeeklyGain)}</strong>
+        <strong className="kpi-value">{formatNumber(stats.topGain ?? stats.topWeeklyGain)}</strong>
         <span className="kpi-delta">
-          <span aria-hidden="true">▲</span> {stats.topWeeklyGainRepo}
+          <span aria-hidden="true">▲</span> {stats.topRepo || stats.topWeeklyGainRepo}
         </span>
       </div>
       <div className="kpi-cell" role="listitem">
         <span className="kpi-label">
-          <Bi zh="TOP 5 合计周增星" en="Top 5 combined weekly gain" block />
+          <Bi zh="TOP 5 合计增星" en="Top 5 combined star gain" block />
         </span>
-        <strong className="kpi-value">{formatWan(stats.totalWeeklyGain)}</strong>
+        <strong className="kpi-value">{formatWan(stats.totalGain ?? stats.totalWeeklyGain)}</strong>
         <span className="kpi-delta">
-          <span aria-hidden="true">▲</span> {snapshot.poolSize} 个 AI 候选 / candidates
+          <span aria-hidden="true">▲</span> {snapshot.poolSize} 个候选 / candidates
         </span>
       </div>
       <div className="kpi-cell" role="listitem">
@@ -385,15 +408,15 @@ function ProjectCard({ project }: { project: Project }) {
       <dl className="project-metrics">
         <div>
           <dt>
-            <Bi zh="周增星" en="Weekly" block />
+            <Bi zh="日增星" en="Daily" block />
           </dt>
-          <dd className="metric-accent">+{formatNumber(project.weeklyGain)}</dd>
+          <dd className="metric-accent">{project.dailyGain > 0 ? `+${formatNumber(project.dailyGain)}` : "—"}</dd>
         </div>
         <div>
           <dt>
-            <Bi zh="日均增星" en="Avg/day" block />
+            <Bi zh="周增星" en="Weekly" block />
           </dt>
-          <dd>{formatNumber(project.starsPerDay)}</dd>
+          <dd>{project.weeklyGain > 0 ? `+${formatNumber(project.weeklyGain)}` : "—"}</dd>
         </div>
         <div>
           <dt>
@@ -419,8 +442,8 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         <div className="project-foot-row">
           <span className="project-age">
-            {project.ageDays !== null ? `创建于约 ${formatNumber(project.ageDays)} 天前 / Created ~${formatNumber(project.ageDays)} days ago` : "创建时间未获取 / Created date N/A"} ·
-            周增速 / weekly growth {Math.min(project.growthRate, 999.9)}%
+            {project.ageDays !== null ? `创建约 ${formatNumber(project.ageDays)} 天 / Created ~${formatNumber(project.ageDays)} days ago` : "创建时间未获取 / Created date N/A"} ·
+            自创建日均 / avg {formatNumber(project.starsPerDay)} 星/day
           </span>
           <a className="text-link" href={project.url} target="_blank" rel="noopener noreferrer">
             <Bi zh="查看 GitHub 仓库" en="View on GitHub" /> <ArrowUpRight />
@@ -684,7 +707,11 @@ function CommitTrendChart({ snapshot }: { snapshot: Snapshot }) {
 function MethodologySection({ snapshot }: { snapshot: Snapshot }) {
   const failures = snapshot.meta.failures || [];
   const sources = snapshot.meta.sources || [];
-  const weights = snapshot.meta.scoring?.weights || { weeklyGain: 0.72, stars: 0.2, forks: 0.08 };
+  const weights = snapshot.meta.scoring?.weights || { primary: 0.6, weekly: 0.15, stars: 0.17, forks: 0.08 };
+  const wPrimary = weights.primary ?? weights.weeklyGain ?? 0.6;
+  const wWeekly = weights.weekly ?? 0.15;
+  const wStars = weights.stars ?? 0.17;
+  const wForks = weights.forks ?? 0.08;
   return (
     <section id="methodology" className="report-section" aria-labelledby="methodology-title">
       <SectionKicker num="05">
@@ -694,10 +721,10 @@ function MethodologySection({ snapshot }: { snapshot: Snapshot }) {
         <Bi zh="热度是怎么算出来的" en="How the heat score is calculated" block />
       </h2>
       <p className="section-intro">
-        本站不使用 GitHub 官方排名，也不做人工改写。每一步都是可复核的自动规则，抓取失败会如实记录，而不是补造项目。
+        本站不使用 GitHub 官方排名，也不做人工改写。每天从日榜找“正在升温”的项目，再用精选主题查询补充游戏、硬件、论文、书籍与趣闻；每一步都是可复核的自动规则，抓取失败会如实记录。
         <span className="bi-en" lang="en">
           {" "}
-          / We do not use an official GitHub ranking or rewrite projects by hand. Every step is an auditable rule, and failed fetches are logged rather than filled with invented projects.
+          / We do not use an official GitHub ranking or rewrite projects by hand. Each day we find what is heating up on the daily charts, then use curated topic searches to add games, hardware, papers, books and curiosities. Every step is an auditable rule, and failed fetches are logged.
         </span>
       </p>
 
@@ -705,21 +732,21 @@ function MethodologySection({ snapshot }: { snapshot: Snapshot }) {
         <div className="method-step">
           <span className="mono method-num">STEP 01</span>
           <h3>
-            <Bi zh="抓取周榜" en="Fetch weekly charts" block />
+            <Bi zh="抓取日榜与周榜" en="Fetch daily & weekly charts" block />
           </h3>
-          <p>读取 GitHub Trending 周榜综合页与 Python、TypeScript、Rust、Go、Jupyter Notebook、C++、Shell 语言页，合并去重。</p>
+          <p>读取 GitHub Trending 日榜与周榜（综合 + Python、TypeScript、Rust、Go、Jupyter Notebook、C++、Shell），日榜决定当日热度，周榜补充周增星。</p>
           <p className="en-copy" lang="en">
-            Reads the overall GitHub Trending weekly page plus Python, TypeScript, Rust, Go, Jupyter Notebook, C++ and Shell pages, then merges and deduplicates repos.
+            Reads GitHub Trending daily and weekly pages (overall plus Python, TypeScript, Rust, Go, Jupyter Notebook, C++ and Shell). Daily charts drive today's momentum; weekly charts add weekly gain.
           </p>
         </div>
         <div className="method-step">
           <span className="mono method-num">STEP 02</span>
           <h3>
-            <Bi zh="筛选 AI 项目" en="Filter AI projects" block />
+            <Bi zh="精选主题查询" en="Curated topic searches" block />
           </h3>
-          <p>保留名称或描述含 AI 关键词的仓库；排除成人内容、教程、清单、面试题类仓库，并要求周增星大于 0、累计星标不少于 300。</p>
+          <p>用 GitHub Search 补充 AI 生成、游戏、硬件、论文、书籍、趣闻等主题的近期高星项目；排除成人内容、刷量推广、盗版工具与归档仓库。</p>
           <p className="en-copy" lang="en">
-            Keeps repos whose name or description mentions AI; excludes adult content, tutorials, lists and interview repos; requires weekly gain &gt; 0 and at least 300 total stars.
+            Uses GitHub Search to add recent, high-star projects in AI-generated work, games, hardware, papers, books and fun topics; excludes adult content, engagement spam, piracy tools and archived repos.
           </p>
         </div>
         <div className="method-step">
@@ -728,22 +755,22 @@ function MethodologySection({ snapshot }: { snapshot: Snapshot }) {
             <Bi zh="计算热度分" en="Score the heat" block />
           </h3>
           <p>
-            对候选池内的周增星、累计星标、复刻数分别做对数归一化，再按 {Math.round(weights.weeklyGain * 100)}% / {Math.round(weights.stars * 100)}% /{" "}
-            {Math.round(weights.forks * 100)}% 加权合成 0–100 分。
+            对候选池内的增星速度（日榜实际日增星，或精选项目的创建以来日均星标）、周增星、累计星标、复刻数分别做对数归一化，再按{" "}
+            {Math.round(wPrimary * 100)}% / {Math.round(wWeekly * 100)}% / {Math.round(wStars * 100)}% / {Math.round(wForks * 100)}% 加权合成 0–100 分。
           </p>
           <p className="en-copy" lang="en">
-            Log-normalizes weekly gain, total stars and forks within the candidate pool, then combines them at {Math.round(weights.weeklyGain * 100)}% /{" "}
-            {Math.round(weights.stars * 100)}% / {Math.round(weights.forks * 100)}% into a 0–100 score.
+            Log-normalizes star momentum (actual daily gain on the daily chart, or average stars/day since creation for curated picks), weekly gain, total stars and forks, then combines them at{" "}
+            {Math.round(wPrimary * 100)}% / {Math.round(wWeekly * 100)}% / {Math.round(wStars * 100)}% / {Math.round(wForks * 100)}% into a 0–100 score.
           </p>
         </div>
         <div className="method-step">
           <span className="mono method-num">STEP 04</span>
           <h3>
-            <Bi zh="补齐定位与能力" en="Add positioning & capabilities" block />
+            <Bi zh="主题多样性选品与补全" en="Diverse selection & enrichment" block />
           </h3>
-          <p>读取仓库页面的创建时间、主题标签，再从 README 的功能 / 亮点章节提取核心能力；最后抓取近 12 周公开提交统计绘制趋势。</p>
+          <p>先取热度分第 1 名，再按日期轮换主题顺序挑选不同方向的项目，尽量让 5 张卡片覆盖 5 个主题；随后读取 README 提取核心能力，并抓取近 12 周提交统计绘制趋势。</p>
           <p className="en-copy" lang="en">
-            Reads creation dates and topics from repo pages, extracts core capabilities from README feature/highlight sections, and uses public weekly commit counts for the last 12 weeks to draw the trend chart.
+            Takes the top project by heat score, then rotates through themes by date to pick different directions, aiming for five picks across five themes. It then extracts capabilities from the README and fetches 12 weeks of public commit counts for the trend chart.
           </p>
         </div>
       </div>
@@ -753,20 +780,20 @@ function MethodologySection({ snapshot }: { snapshot: Snapshot }) {
           <Bi zh="热度分公式" en="Heat score formula" />
         </span>
         <p className="formula-text">
-          热度分 / Heat = 100 × ( 0.72 × 周增星归一化 / weekly gain + 0.20 × 累计星标归一化 / total stars + 0.08 × 复刻数归一化 / forks )
+          热度分 / Heat = 100 × ( 0.60 × 增星归一化 / gain + 0.15 × 周增星归一化 / weekly + 0.17 × 累计星标归一化 / stars + 0.08 × 复刻数归一化 / forks )
         </p>
         <p className="formula-note">
-          “周增速”另按 周增星 ÷（累计星标 − 周增星）计算，用来观察相对体量的增长弹性；它与热度分是两个不同指标。
+          未进入周榜的精选项目，周增星按“日均星标 × 7”估算参与打分，但页面展示时仍标为“—”，不虚构实际周增星。
           <span className="en-copy" lang="en">
-            “Weekly growth” is calculated separately as weekly gain ÷ (total stars − weekly gain) to show growth relative to the existing base. It is not the same metric as the heat score.
+            For curated projects not on the weekly chart, weekly gain is estimated as average stars/day × 7 for scoring only; the card still shows “—” rather than inventing an actual weekly gain.
           </span>
         </p>
       </div>
 
       <div className="method-status">
         <p>
-          <strong>本期抓取 / This issue:</strong> {snapshot.stats.sourcesFetched}/{snapshot.stats.sourcesTotal} 个榜单源成功 / chart sources succeeded，筛出 /{" "}
-          {snapshot.poolSize} 个 AI 候选 / AI candidates，取热度分前 5 名 / top 5 by heat score.
+          <strong>本期抓取 / This issue:</strong> {snapshot.stats.sourcesFetched}/{snapshot.stats.sourcesTotal} 个数据源成功 / sources succeeded，收集 /{" "}
+          {snapshot.poolSize} 个候选 / candidates，覆盖 {snapshot.stats.themeCount ?? "—"} 个入选主题 / selected themes，按热度与主题多样性选出 5 个 / five picks by heat and theme diversity.
           {failures.length > 0
             ? ` 有 ${failures.length} 项补充数据未取到 / supplementary items unavailable: ${failures.map((item) => item.source).join("、")}。`
             : " 所有补充数据均已取到 / all supplementary data was fetched."}
@@ -825,7 +852,8 @@ function HistorySection({ feed }: { feed: FeedResponse }) {
                   <div className="history-main">
                     <strong>{item.topRepo || "—"}</strong>
                     <span>
-                      周增星合计 / Combined weekly gain {formatNumber(item.totalWeeklyGain)} · 候选 / candidates {item.poolSize}
+                      {(item.gainMode || "weekly") === "daily" ? "增星合计 / Combined gain" : "周增星合计 / Combined weekly gain"}{" "}
+                      {formatNumber(item.totalGain ?? item.totalWeeklyGain)} · 候选 / candidates {item.poolSize}
                     </span>
                   </div>
                 </li>
@@ -903,9 +931,21 @@ function SourcesSection({
                 <span className="sr-only">（在新窗口打开 / opens in new tab）</span>
               </a>
               <span>
-                周榜综合页与 7 个语言页，提供累计星标、复刻数与本周新增星标。
+                日榜与周榜（综合 + 7 个语言页），提供累计星标、复刻数、当日新增与本周新增星标。
                 <span className="en-copy" lang="en">
-                  Overall weekly page plus seven language pages, providing total stars, forks and stars gained this week.
+                  Daily and weekly charts (overall plus seven language pages), providing total stars, forks, daily gain and weekly gain.
+                </span>
+              </span>
+            </li>
+            <li>
+              <a href="https://github.com/search" target="_blank" rel="noopener noreferrer">
+                <Bi zh="GitHub Search 精选主题" en="GitHub Search curated topics" /> <ArrowUpRight />
+                <span className="sr-only">（在新窗口打开 / opens in new tab）</span>
+              </a>
+              <span>
+                按 AI 生成、游戏、硬件、论文、书籍、趣闻等主题检索近期高星项目，补充日榜之外的有趣发现。
+                <span className="en-copy" lang="en">
+                  Searches recent high-star projects by topics such as AI-generated work, games, hardware, papers, books and fun, adding interesting finds beyond the daily charts.
                 </span>
               </span>
             </li>
@@ -1149,14 +1189,18 @@ function ReportView({
                 <span className="dropcap" aria-hidden="true">
                   截
                 </span>
-                至 {formatDate(snapshot.fetchedAt)}，我们从 GitHub Trending 周榜中筛出 {snapshot.poolSize} 个 AI 相关项目。本期 Top 5 合计本周新增{" "}
-                {formatNumber(stats.totalWeeklyGain)} 星，{stats.topWeeklyGainRepo} 以 {formatNumber(stats.topWeeklyGain)} 星领跑；
-                {stats.topCategory} 拿下 {topCategoryCount?.[1] ?? 0}/5 席。
+                至 {formatDate(snapshot.fetchedAt)}，我们从 GitHub Trending 日榜与精选主题查询中收集了 {snapshot.poolSize} 个开源项目。本期 Top 5 覆盖{" "}
+                {stats.themeCount ?? new Set(snapshot.projects.map((project) => project.category)).size} 个主题，合计增星{" "}
+                {formatNumber(stats.totalGain ?? stats.totalWeeklyGain)}，{stats.topRepo || stats.topWeeklyGainRepo} 以{" "}
+                {formatNumber(stats.topGain ?? stats.topWeeklyGain)} 的热度增量领跑；入选方向包括{" "}
+                {[...new Set(snapshot.projects.map((project) => project.category))].join("、")}。
               </p>
               <p className="bi-en" lang="en">
-                Through {formatDate(snapshot.fetchedAt)}, we screened {snapshot.poolSize} AI-related projects from GitHub Trending weekly charts. The Top 5 added{" "}
-                {formatNumber(stats.totalWeeklyGain)} stars this week, led by {stats.topWeeklyGainRepo} with {formatNumber(stats.topWeeklyGain)};{" "}
-                {stats.topCategoryEn || "AI Projects"} took {topCategoryCount?.[1] ?? 0} of the 5 spots.
+                Through {formatDate(snapshot.fetchedAt)}, we collected {snapshot.poolSize} open-source projects from GitHub Trending daily charts and curated topic
+                searches. This issue's Top 5 span {stats.themeCount ?? new Set(snapshot.projects.map((project) => project.category)).size} themes and add up to{" "}
+                {formatNumber(stats.totalGain ?? stats.totalWeeklyGain)} stars in momentum, led by {stats.topRepo || stats.topWeeklyGainRepo} with{" "}
+                {formatNumber(stats.topGain ?? stats.topWeeklyGain)}. The mix includes{" "}
+                {[...new Set(snapshot.projects.map((project) => categoryEnOf(project)))].join(", ")}.
               </p>
             </div>
 
@@ -1191,14 +1235,20 @@ function ReportView({
                 <BiBlock
                   zh={
                     <>
-                      <strong>{topProject?.fullName}</strong> 本周新增 {formatNumber(topProject?.weeklyGain ?? 0)} 星，累计星标{" "}
-                      {formatNumber(topProject?.stars ?? 0)}，综合热度分 {topProject?.heatScore}。
+                      <strong>{topProject?.fullName}</strong>{" "}
+                      {(topProject?.dailyGain ?? 0) > 0
+                        ? `今日新增 ${formatNumber(topProject?.dailyGain ?? 0)} 星`
+                        : `自创建以来日均约 ${formatNumber(topProject?.starsPerDay ?? 0)} 星`}
+                      ，累计星标 {formatNumber(topProject?.stars ?? 0)}，综合热度分 {topProject?.heatScore}，归类为「{topProject?.category}」。
                     </>
                   }
                   en={
                     <>
-                      <strong>{topProject?.fullName}</strong> added {formatNumber(topProject?.weeklyGain ?? 0)} stars this week, with{" "}
-                      {formatNumber(topProject?.stars ?? 0)} total stars and a heat score of {topProject?.heatScore}.
+                      <strong>{topProject?.fullName}</strong>{" "}
+                      {(topProject?.dailyGain ?? 0) > 0
+                        ? `added ${formatNumber(topProject?.dailyGain ?? 0)} stars today`
+                        : `averages about ${formatNumber(topProject?.starsPerDay ?? 0)} stars/day since creation`}
+                      , with {formatNumber(topProject?.stars ?? 0)} total stars, a heat score of {topProject?.heatScore}, in {topProject ? categoryEnOf(topProject) : "open source"}.
                     </>
                   }
                 />
@@ -1210,14 +1260,16 @@ function ReportView({
                 <BiBlock
                   zh={
                     <>
-                      <strong>{stats.topCategory}</strong> 在 {topCategoryPool} 个候选中占据 Top 5 的 {topCategoryCount?.[1] ?? 0} 席；候选最拥挤的主题是{" "}
+                      本期 5 个项目覆盖 <strong>{stats.themeCount ?? new Set(snapshot.projects.map((project) => project.category)).size} 个主题</strong>：
+                      {[...new Set(snapshot.projects.map((project) => project.category))].join("、")}。候选池共 {snapshot.poolSize} 个，其中最拥挤的是{" "}
                       {snapshot.charts.categoryBars[0]?.category || stats.topCategory}（{snapshot.charts.categoryBars[0]?.candidates || 0} 个）。
                     </>
                   }
                   en={
                     <>
-                      <strong>{stats.topCategoryEn || "AI Projects"}</strong> took {topCategoryCount?.[1] ?? 0} of the Top 5 spots out of {topCategoryPool} candidates; the
-                      most crowded topic in the pool was {snapshot.charts.categoryBars[0]?.categoryEn || CATEGORY_EN[snapshot.charts.categoryBars[0]?.key || "other"]} (
+                      The five picks span <strong>{stats.themeCount ?? new Set(snapshot.projects.map((project) => project.category)).size} themes</strong>:{" "}
+                      {[...new Set(snapshot.projects.map((project) => categoryEnOf(project)))].join(", ")}. The candidate pool has {snapshot.poolSize} projects; the
+                      most crowded theme is {snapshot.charts.categoryBars[0]?.categoryEn || CATEGORY_EN[snapshot.charts.categoryBars[0]?.key || "other"]} (
                       {snapshot.charts.categoryBars[0]?.candidates || 0} candidates).
                     </>
                   }
@@ -1253,15 +1305,15 @@ function ReportView({
             </SectionKicker>
             <div className="section-head-row">
               <h2 id="top5-title" className="section-title">
-                <Bi zh="五个正在升温的 AI 项目" en="Five AI projects heating up right now" block />
+                <Bi zh="今天值得看的五个开源项目" en="Five open-source projects worth a look today" block />
               </h2>
               <span className="section-meta mono">按热度分排序 / Sorted by heat score</span>
             </div>
             <p className="section-intro">
-              每张卡片包含项目定位、核心能力与本周热度数据。定位取自仓库描述，核心能力优先摘自 README 的功能 / 亮点章节。
+              每天先取热度最高的 1 个项目，再按主题轮换挑选 AI 工具、创意网页、游戏、硬件、论文、书籍、趣闻与实用工具等不同方向，尽量让 5 张卡片覆盖 5 个主题。
               <span className="bi-en" lang="en">
                 {" "}
-                / Each card shows positioning, core capabilities and weekly heat data. Positioning comes from the repo description; capabilities are taken from README feature/highlight sections first.
+                / Each day we take the hottest project, then rotate through themes — AI tools, creative web, games, hardware, papers, books, curiosities and handy tools — aiming for five picks across five themes.
               </span>
             </p>
             <div className="project-list">
@@ -1276,13 +1328,13 @@ function ReportView({
               <Bi zh="主题分布" en="Topic Mix" />
             </SectionKicker>
             <h2 id="themes-title" className="section-title">
-              <Bi zh="哪个方向最拥挤？" en="Which topic is most crowded?" block />
+              <Bi zh="今天有哪些方向？" en="Which themes made the cut?" block />
             </h2>
             <p className="section-intro">
-              把本期候选池按主题归类，再对照最终入选的 5 个项目，可以看到热度集中在哪些方向，以及哪些方向候选多但突围少。
+              把本期日榜与精选候选按主题归类，再对照最终入选的 5 个项目，可以看到今天的热度集中在哪些方向，以及哪些有趣方向被选中。
               <span className="bi-en" lang="en">
                 {" "}
-                / Grouping this issue's candidate pool by topic and comparing it with the final Top 5 shows where attention is concentrated — and where many candidates fail to break through.
+                / Grouping daily trending and curated candidates by theme and comparing them with the final five shows where attention is concentrated — and which interesting directions made the cut.
               </span>
             </p>
             <CategoryBarChart snapshot={snapshot} />
@@ -1296,10 +1348,10 @@ function ReportView({
               <Bi zh="谁在持续写代码？" en="Who keeps shipping code?" block />
             </h2>
             <p className="section-intro">
-              周增星说明“被看见”，提交活跃度说明“还在推进”。点击图例可以单独隐藏或显示某个项目的折线。
+              星标说明“被看见”，提交活跃度说明“还在推进”。点击图例可以单独隐藏或显示某个项目的折线。
               <span className="bi-en" lang="en">
                 {" "}
-                / Weekly stars show who is being noticed; commit activity shows who is still shipping. Click a legend item to hide or show a project's line.
+                / Stars show who is being noticed; commit activity shows who is still shipping. Click a legend item to hide or show a project's line.
               </span>
             </p>
             <CommitTrendChart snapshot={snapshot} />
