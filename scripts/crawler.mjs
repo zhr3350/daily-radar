@@ -1,8 +1,8 @@
 export const SCHEDULE = {
-  time: "08:00",
+  time: "08:17",
   timeZone: "Asia/Shanghai",
   utcOffsetMinutes: 480,
-  label: "每天 08:00（北京时间）",
+  label: "每天 08:17（北京时间）",
 };
 
 export const CATEGORY_META = {
@@ -184,12 +184,13 @@ export function formatRefreshDate(now = new Date()) {
 export function computeSchedule(now = new Date()) {
   const offsetMs = SCHEDULE.utcOffsetMinutes * 60_000;
   const local = new Date(now.getTime() + offsetMs);
+  const [hour, minute] = SCHEDULE.time.split(":").map(Number);
   const targetLocalMs = Date.UTC(
     local.getUTCFullYear(),
     local.getUTCMonth(),
     local.getUTCDate(),
-    8,
-    0,
+    hour,
+    minute,
     0,
   );
   let nextUtcMs = targetLocalMs - offsetMs;

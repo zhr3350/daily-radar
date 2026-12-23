@@ -13,7 +13,7 @@ const TRIGGER = process.env.UPDATE_TRIGGER === "schedule" ? "scheduled" : "manua
 const AUTO_UPDATE = {
   enabled: true,
   provider: "github-actions",
-  scheduleLabel: "每天 08:00（北京时间）由 GitHub Actions 自动更新",
+  scheduleLabel: "每天 08:17（北京时间）由 GitHub Actions 自动更新",
   repoUrl: REPO_URL,
   actionsUrl: `${REPO_URL}/actions/workflows/deploy.yml`,
 };

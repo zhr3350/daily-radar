@@ -232,15 +232,15 @@ function Hero({
   const dateLabel = snapshot ? formatDate(snapshot.fetchedAt) : "等待首次抓取";
   const poolLabel = snapshot ? `${snapshot.poolSize} CANDIDATES` : "NO SNAPSHOT YET";
   const updateLabelZh = autoUpdateEnabled
-    ? `${schedule ? schedule.label : "每天 08:00（北京时间）"}由 GitHub Actions 自动更新`
+    ? `${schedule ? schedule.label : "每天 08:17（北京时间）"}由 GitHub Actions 自动更新`
     : isStatic
       ? "每日自动抓取待后端可用后启用"
-      : `${schedule ? schedule.label : "每天 08:00（北京时间）"}自动抓取`;
+      : `${schedule ? schedule.label : "每天 08:17（北京时间）"}自动抓取`;
   const updateLabelEn = autoUpdateEnabled
-    ? "Auto-updated daily at 08:00 (Beijing) by GitHub Actions"
+    ? "Auto-updated daily at 08:17 (Beijing) by GitHub Actions"
     : isStatic
       ? "Daily auto-update is not enabled yet"
-      : "Auto-updated daily at 08:00 (Beijing)";
+      : "Auto-updated daily at 08:17 (Beijing)";
   return (
     <section className="hero" aria-labelledby="report-title">
       <div className="hero-top">
@@ -967,7 +967,7 @@ function SourcesSection({
           </span>
           {autoUpdateEnabled ? (
             <p>
-              GitHub Actions 每天 08:00（北京时间，UTC 00:00）运行抓取脚本，更新 <code>public/data/feed.json</code> 并提交到仓库，随后重新构建并部署到 GitHub Pages；也可以在 Actions 页面手动触发。
+              GitHub Actions 每天 08:17（北京时间，UTC 00:17）运行抓取脚本，更新 <code>public/data/feed.json</code> 并提交到仓库，随后重新构建并部署到 GitHub Pages；也可以在 Actions 页面手动触发。
               下次自动更新：<strong>{formatDateTime(schedule.nextRefreshAt)}</strong>（北京时间）。
               {autoUpdate?.repoUrl ? (
                 <>
@@ -979,23 +979,23 @@ function SourcesSection({
                 </>
               ) : null}
               <span className="en-copy" lang="en">
-                GitHub Actions runs the fetch script daily at 08:00 Beijing time (00:00 UTC), updates and commits public/data/feed.json, then rebuilds and deploys to GitHub Pages. You can also trigger it manually on the Actions page. Next run:{" "}
+                GitHub Actions runs the fetch script daily at 08:17 Beijing time (00:17 UTC), updates and commits public/data/feed.json, then rebuilds and deploys to GitHub Pages. You can also trigger it manually on the Actions page. Next run:{" "}
                 {formatDateTime(schedule.nextRefreshAt)} (Beijing).
               </span>
             </p>
           ) : isStatic ? (
             <p>
-              当前站点以<strong>静态快照</strong>发布，展示最近一次构建时抓取的真实数据，不会自动变化。每日 08:00（北京时间）自动抓取需要数据库与函数后端，当前套餐仅支持静态站点，因此尚未启用；升级并启用后端后可恢复。
+              当前站点以<strong>静态快照</strong>发布，展示最近一次构建时抓取的真实数据，不会自动变化。每日 08:17（北京时间）自动抓取需要数据库与函数后端，当前套餐仅支持静态站点，因此尚未启用；升级并启用后端后可恢复。
               <span className="en-copy" lang="en">
                 This site is published as a static snapshot of the latest build-time fetch and does not change automatically. Daily auto-updates require a database and function backend, which are not enabled on the current plan.
               </span>
             </p>
           ) : (
             <p>
-              Qoder 云端自动化每天 08:00（北京时间）调用本站刷新接口并核对返回的 5 个项目；站内“立即更新”按钮在 20 分钟冷却后可手动触发。
+              Qoder 云端自动化每天 08:17（北京时间）调用本站刷新接口并核对返回的 5 个项目；站内“立即更新”按钮在 20 分钟冷却后可手动触发。
               下次自动更新：<strong>{formatDateTime(schedule.nextRefreshAt)}</strong>（北京时间）。
               <span className="en-copy" lang="en">
-                A Qoder cloud automation calls the refresh endpoint daily at 08:00 Beijing time and checks the five returned projects; the on-site refresh button is available after a 20-minute cooldown. Next run:{" "}
+                A Qoder cloud automation calls the refresh endpoint daily at 08:17 Beijing time and checks the five returned projects; the on-site refresh button is available after a 20-minute cooldown. Next run:{" "}
                 {formatDateTime(schedule.nextRefreshAt)} (Beijing).
               </span>
             </p>
@@ -1063,10 +1063,10 @@ function ReportView({
         <strong>{formatDateTime(isStatic && !autoUpdateEnabled ? snapshot.fetchedAt : schedule.nextRefreshAt)}</strong>
         <span className="muted-text">
           {autoUpdateEnabled
-            ? "GitHub Actions · 每天 08:00（北京时间）/ daily at 08:00 Beijing"
+            ? "GitHub Actions · 每天 08:17（北京时间）/ daily at 08:17 Beijing"
             : isStatic
               ? "自动更新未启用 / auto-update disabled"
-              : `${schedule.label} / daily at 08:00 Beijing`}
+              : `${schedule.label} / daily at 08:17 Beijing`}
         </span>
       </div>
       {isStatic ? (
@@ -1091,7 +1091,7 @@ function ReportView({
         <div className="static-banner is-live" role="note">
           <span className="static-badge is-live mono">GITHUB PAGES</span>
           <p>
-            本站由 GitHub Pages 托管，GitHub Actions 每天 08:00（北京时间）自动抓取 GitHub 数据、提交快照并重新部署。当前快照抓取于{" "}
+            本站由 GitHub Pages 托管，GitHub Actions 每天 08:17（北京时间）自动抓取 GitHub 数据、提交快照并重新部署。当前快照抓取于{" "}
             <strong>{formatDateTime(snapshot.fetchedAt)}（北京时间）</strong>。
             {autoUpdate?.actionsUrl ? (
               <a href={autoUpdate.actionsUrl} target="_blank" rel="noopener noreferrer" className="inline-link">
@@ -1100,7 +1100,7 @@ function ReportView({
               </a>
             ) : null}
             <span className="en-copy" lang="en">
-              Hosted on GitHub Pages. GitHub Actions fetches GitHub data daily at 08:00 Beijing time, commits the snapshot and redeploys. This snapshot was fetched at{" "}
+              Hosted on GitHub Pages. GitHub Actions fetches GitHub data daily at 08:17 Beijing time, commits the snapshot and redeploys. This snapshot was fetched at{" "}
               {formatDateTime(snapshot.fetchedAt)} (Beijing).
             </span>
           </p>
@@ -1110,9 +1110,9 @@ function ReportView({
           <span className="static-badge mono">STATIC SNAPSHOT</span>
           <p>
             当前为静态快照模式：页面展示 <strong>{formatDateTime(snapshot.fetchedAt)}（北京时间）</strong> 抓取的真实 GitHub 数据，不会自动更新。
-            每日 08:00 自动抓取需要数据库与函数后端，当前套餐仅支持静态站点，因此尚未启用。
+            每日 08:17 自动抓取需要数据库与函数后端，当前套餐仅支持静态站点，因此尚未启用。
             <span className="en-copy" lang="en">
-              Static snapshot mode: this page shows real GitHub data fetched at {formatDateTime(snapshot.fetchedAt)} (Beijing) and does not update automatically. Daily 08:00 updates need a database and function backend, which are not enabled on the current plan.
+              Static snapshot mode: this page shows real GitHub data fetched at {formatDateTime(snapshot.fetchedAt)} (Beijing) and does not update automatically. Daily 08:17 updates need a database and function backend, which are not enabled on the current plan.
             </span>
           </p>
         </div>
@@ -1342,7 +1342,7 @@ function ReportView({
                 {autoUpdateEnabled
                   ? `由 GitHub Actions 定时抓取、提交快照并部署。最近抓取：${formatDateTime(snapshot.fetchedAt)}。/ Scheduled fetch, commit and deploy by GitHub Actions. Last fetched: ${formatDateTime(snapshot.fetchedAt)}.`
                   : isStatic
-                    ? "当前套餐仅支持静态站点；启用数据库与函数后端后可恢复每日 08:00 自动抓取。/ Static-only plan; enable a database and function backend to restore daily 08:00 updates."
+                    ? "当前套餐仅支持静态站点；启用数据库与函数后端后可恢复每日 08:17 自动抓取。/ Static-only plan; enable a database and function backend to restore daily 08:17 updates."
                     : `最近抓取：${formatDateTime(snapshot.fetchedAt)}（${triggerLabel(snapshot.trigger)}）/ Last fetched: ${formatDateTime(snapshot.fetchedAt)}`}
               </p>
               {autoUpdateEnabled && autoUpdate?.actionsUrl ? (
@@ -1530,7 +1530,7 @@ export default function App() {
         <div className={isStatic ? "topbar-actions is-static" : "topbar-actions"}>
           <span className="status-chip">
             <span className="status-dot" aria-hidden="true" />
-            {isStatic && !autoUpdateEnabled ? "静态快照 / Static" : "每天 08:00 更新 / Daily 08:00"}
+            {isStatic && !autoUpdateEnabled ? "静态快照 / Static" : "每天 08:17 更新 / Daily 08:17"}
           </span>
           <button type="button" className="btn btn-ghost" onClick={handlePrint}>
             <PrintIcon />

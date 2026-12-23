@@ -4,7 +4,7 @@
 
 - 站点地址：https://zhr3350.github.io/daily-radar/
 - 当前栏目：GitHub 每日热门 AI 项目 Top 5（中英对照 / bilingual）
-- 自动更新：每天 08:00（北京时间，UTC 00:00）
+- 自动更新：每天 08:17（北京时间，UTC 00:17；错开整点以降低调度延迟）
 - 技术栈：React 19 + TypeScript + Vite，纯静态输出，无后端与数据库
 
 ## 当前栏目
@@ -25,7 +25,7 @@
 
 `.github/workflows/deploy.yml` 在以下时机运行：
 
-- `schedule`：每天 UTC 00:00（北京时间 08:00）
+- `schedule`：每天 UTC 00:17（北京时间 08:17；错开整点，减少 GitHub 调度延迟或丢弃）
 - `workflow_dispatch`：在 Actions 页面手动触发
 - `push` 到 `main`：仅构建并部署，不抓取
 
