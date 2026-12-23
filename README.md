@@ -25,7 +25,7 @@
 
 `.github/workflows/deploy.yml` 在以下时机运行：
 
-- `schedule`：每天 UTC 00:17（北京时间 08:17；错开整点，减少 GitHub 调度延迟或丢弃）
+- `schedule`：每天 UTC 00:17（北京时间 08:17）主触发 + UTC 00:47（北京时间 08:47）备用触发；错开整点以减少调度延迟或丢弃。备用触发会先检查 `public/data/feed.json`，若当天已有快照则跳过抓取与提交。
 - `workflow_dispatch`：在 Actions 页面手动触发
 - `push` 到 `main`：仅构建并部署，不抓取
 

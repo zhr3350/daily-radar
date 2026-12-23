@@ -2,8 +2,10 @@ name: Daily Radar · update snapshot & deploy Pages
 
 on:
   schedule:
-    # 00:17 UTC = 08:17 Asia/Shanghai (off the top of the hour to reduce scheduler congestion)
+    # Primary: 00:17 UTC = 08:17 Asia/Shanghai (off the top of the hour to reduce scheduler congestion)
     - cron: "17 0 * * *"
+    # Backup: 00:47 UTC = 08:47 Asia/Shanghai; skipped automatically if today's snapshot already exists
+    - cron: "47 0 * * *"
   workflow_dispatch:
   push:
     branches: [main]

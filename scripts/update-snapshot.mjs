@@ -42,6 +42,18 @@ async function main() {
   const history = Array.isArray(existing?.history) ? existing.history : [];
   const runs = Array.isArray(existing?.runs) ? existing.runs : [];
   const startedAt = now.toISOString();
+  const today = formatRefreshDate(now);
+
+  if (existing?.snapshot?.refreshDate === today) {
+    console.log(`Snapshot for ${today} already exists; skipping fetch (backup trigger guard).`);
+    await appendSummary([
+      "## Daily Radar snapshot",
+      "",
+      `- 今日快照已存在（${today}，北京时间），本次备用触发跳过抓取。`,
+      `- 最新抓取时间：${existing.snapshot.fetchedAt}`,
+    ]);
+    return;
+  }
 
   try {
     const snapshot = await crawlGitHub(now);
