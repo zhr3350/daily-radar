@@ -15,7 +15,7 @@
     "nextRefreshAt": "2026-12-24T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-23T02:38:57.919Z",
+    "fetchedAt": "2026-12-23T02:46:15.615Z",
     "refreshDate": "2026-12-23",
     "poolSize": 141,
     "gainMode": "daily",
@@ -26,7 +26,7 @@
         "name": "orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 205246,
+        "stars": 205275,
         "forks": 13315,
         "dailyGain": 2960,
         "weeklyGain": 19518,
@@ -72,7 +72,7 @@
         "ageDays": 281,
         "archived": false,
         "growthRate": 1.5,
-        "starsPerDay": 730.4,
+        "starsPerDay": 730.5,
         "url": "https://github.com/stablyai/orca",
         "readmeUrl": "https://github.com/stablyai/orca#readme",
         "readmeError": "",
@@ -124,7 +124,7 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 1715
+            "total": 1717
           }
         ]
       },
@@ -134,7 +134,7 @@
         "name": "scientific-agent-skills",
         "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
         "language": "Python",
-        "stars": 61406,
+        "stars": 61405,
         "forks": 5350,
         "dailyGain": 155,
         "weeklyGain": 0,
@@ -148,12 +148,12 @@
           "GitHub Trending 日榜（Python）"
         ],
         "sourceUrl": "https://github.com/trending/python?since=daily",
-        "categoryKey": "books",
+        "categoryKey": "paper",
         "rankingGain": 155,
         "gainSource": "trending-daily",
         "heatScore": 64.4,
-        "category": "书籍与阅读",
-        "categoryEn": "Books & Reading",
+        "category": "论文与研究",
+        "categoryEn": "Papers & Research",
         "positioning": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
         "capabilities": [
           "Virtual Screening: Screen millions of compounds from PubChem/ZINC against protein targets",
@@ -291,217 +291,220 @@
         "readmeUrl": "https://github.com/HuskerMinion/techo5#readme",
         "readmeError": "",
         "rank": 3,
-        "commitWeeks": []
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-04",
+            "total": 171
+          },
+          {
+            "weekStart": "2026-10-11",
+            "total": 433
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 280
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 196
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 209
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 114
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 251
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 317
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 290
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 432
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 396
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 160
+          }
+        ]
       },
       {
-        "fullName": "anthropics/claude-cookbooks",
-        "owner": "anthropics",
-        "name": "claude-cookbooks",
-        "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-        "language": "Jupyter Notebook",
-        "stars": 56641,
-        "forks": 6973,
-        "dailyGain": 34,
+        "fullName": "readest/readest",
+        "owner": "readest",
+        "name": "readest",
+        "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+        "language": "TypeScript",
+        "stars": 27633,
+        "forks": 2089,
+        "dailyGain": 49,
         "weeklyGain": 0,
         "builtBy": [
-          "zealoushacker",
+          "chrox",
           "claude",
-          "alexalbertt",
-          "PedramNavid",
-          "saflamini"
+          "codex",
+          "WhiteHades",
+          "kelvinalfaro"
         ],
         "sources": [
-          "GitHub Trending 日榜（Jupyter Notebook）"
+          "GitHub Trending 日榜（TypeScript）"
         ],
-        "sourceUrl": "https://github.com/trending/jupyter-notebook?since=daily",
-        "categoryKey": "curiosity",
-        "rankingGain": 34,
+        "sourceUrl": "https://github.com/trending/typescript?since=daily",
+        "categoryKey": "books",
+        "rankingGain": 49,
         "gainSource": "trending-daily",
-        "heatScore": 49.3,
-        "category": "趣闻与社区",
-        "categoryEn": "Curiosities & Community",
-        "positioning": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+        "heatScore": 50.4,
+        "category": "书籍与阅读",
+        "categoryEn": "Books & Reading",
+        "positioning": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
         "capabilities": [
-          "Classification: Explore techniques for text and data classification using Claude.",
-          "Retrieval Augmented Generation: Learn how to enhance Claude's responses with external knowledge.",
-          "Summarization: Discover techniques for effective text summarization with Claude.",
-          "Vision with Claude:"
+          "Stay tuned for continuous improvements and updates!",
+          "Contributions and suggestions are always welcome—let's build the ultimate reading experience together.",
+          "macOS / iOS / iPadOS : Search and install Readest on the App Store, also available on TestFlight for beta test (send your Apple ID to to request ac…",
+          "Windows / Linux / Android: Visit and download Readest at https://readest.com or the Releases on GitHub."
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "zealoushacker",
-          "claude",
-          "alexalbertt",
-          "PedramNavid"
+          "calibre",
+          "calibre-plugin",
+          "cross-platform",
+          "crosspoint-plugin",
+          "ebook",
+          "ebook-reader",
+          "epub",
+          "foliate",
+          "kindle",
+          "koreader"
         ],
-        "createdAt": "2023-08-15T20:23:51.000Z",
-        "ageDays": 1225,
+        "createdAt": "2024-10-12T23:16:55.000Z",
+        "ageDays": 801,
         "archived": false,
-        "growthRate": 0.1,
-        "starsPerDay": 46.2,
-        "url": "https://github.com/anthropics/claude-cookbooks",
-        "readmeUrl": "https://github.com/anthropics/claude-cookbooks#readme",
+        "growthRate": 0.2,
+        "starsPerDay": 34.5,
+        "url": "https://github.com/readest/readest",
+        "readmeUrl": "https://github.com/readest/readest#readme",
         "readmeError": "",
         "rank": 4,
         "commitWeeks": [
           {
             "weekStart": "2026-10-04",
-            "total": 1
+            "total": 43
           },
           {
             "weekStart": "2026-10-11",
-            "total": 3
+            "total": 73
           },
           {
             "weekStart": "2026-10-18",
-            "total": 1
+            "total": 91
           },
           {
             "weekStart": "2026-10-25",
-            "total": 1
+            "total": 52
           },
           {
             "weekStart": "2026-11-01",
-            "total": 3
+            "total": 119
           },
           {
             "weekStart": "2026-11-08",
-            "total": 0
+            "total": 37
           },
           {
             "weekStart": "2026-11-15",
-            "total": 1
+            "total": 148
           },
           {
             "weekStart": "2026-11-22",
-            "total": 0
+            "total": 159
           },
           {
             "weekStart": "2026-11-29",
-            "total": 0
+            "total": 117
           },
           {
             "weekStart": "2026-12-06",
-            "total": 1
+            "total": 173
           },
           {
             "weekStart": "2026-12-13",
-            "total": 1
+            "total": 170
           },
           {
             "weekStart": "2026-12-20",
-            "total": 0
+            "total": 154
           }
         ]
       },
       {
-        "fullName": "Nanako0129/sepia",
-        "owner": "Nanako0129",
-        "name": "sepia",
-        "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
-        "language": "Python",
-        "stars": 4135,
-        "forks": 259,
+        "fullName": "jiafufang63-cpu/DesktopDance",
+        "owner": "jiafufang63-cpu",
+        "name": "DesktopDance",
+        "description": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
+        "language": "C#",
+        "stars": 365,
+        "forks": 37,
         "dailyGain": 0,
         "weeklyGain": 0,
         "builtBy": [
-          "Nanako0129"
+          "jiafufang63-cpu"
         ],
         "sources": [
-          "GitHub Search · 论文 / Papers"
+          "GitHub Search · 趣闻 / Fun"
         ],
-        "sourceUrl": "https://github.com/Nanako0129/sepia",
+        "sourceUrl": "https://github.com/jiafufang63-cpu/DesktopDance",
         "fromSearch": true,
-        "createdAt": "2026-08-28T05:56:49Z",
-        "pushedAt": "2026-12-07T09:24:41Z",
+        "createdAt": "2026-11-11T17:48:28Z",
+        "pushedAt": "2026-11-14T15:24:21Z",
         "topics": [
-          "agent-skills",
-          "ai-writing",
-          "antigravity",
-          "claude-code",
-          "codex",
-          "developer-tools",
-          "fiction",
-          "grok",
-          "humanizer",
-          "llm",
-          "prompt-engineering",
-          "writing-tools"
+          "animation",
+          "csharp",
+          "desktop",
+          "desktop-icons",
+          "fun",
+          "macos",
+          "music",
+          "swift",
+          "windows"
         ],
         "archived": false,
-        "hint": "paper",
-        "searchQuery": "arxiv in:name,description,topics stars:>100 created:>2026-06-26",
-        "categoryKey": "paper",
-        "rankingGain": 35,
-        "starsPerDay": 35.3,
+        "hint": "curiosity",
+        "searchQuery": "topic:fun stars:>50 created:>2026-04-27",
+        "categoryKey": "curiosity",
+        "rankingGain": 9,
+        "starsPerDay": 8.9,
         "gainSource": "search-velocity",
-        "heatScore": 41.3,
-        "category": "论文与研究",
-        "categoryEn": "Papers & Research",
-        "positioning": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+        "heatScore": 21.4,
+        "category": "趣闻与社区",
+        "categoryEn": "Curiosities & Community",
+        "positioning": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
         "capabilities": [
-          "Identity first.",
-          "Facts separately, as the only source.",
-          "Constraints stated as platform limits, with the structure left to the model.",
-          "sepia as the check."
+          "Four modes: Basketball, Line, Groove, Free",
+          "Follows your music: it listens to what the computer is playing, no microphone",
+          "Your own icons: it uses whatever is on your desktop, and you pick which icon is the ball",
+          "Your files are never touched: nothing is deleted, renamed or moved; quit the app and the desktop is as it was"
         ],
         "capabilitiesSource": "readme",
-        "ageDays": 117,
-        "growthRate": 0.9,
-        "url": "https://github.com/Nanako0129/sepia",
-        "readmeUrl": "https://github.com/Nanako0129/sepia#readme",
+        "ageDays": 41,
+        "growthRate": 2.5,
+        "url": "https://github.com/jiafufang63-cpu/DesktopDance",
+        "readmeUrl": "https://github.com/jiafufang63-cpu/DesktopDance#readme",
         "readmeError": "",
         "rank": 5,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-04",
-            "total": 11
-          },
-          {
-            "weekStart": "2026-10-11",
-            "total": 3
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 9
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 37
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 2
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 9
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 4
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 0
-          }
-        ]
+        "commitWeeks": []
       }
     ],
     "charts": {
@@ -510,15 +513,8 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 54,
+          "candidates": 62,
           "selected": 1
-        },
-        {
-          "category": "AI 生成与创意网页",
-          "categoryEn": "AI-Generated & Creative Web",
-          "key": "creative",
-          "candidates": 15,
-          "selected": 0
         },
         {
           "category": "实用工具与应用",
@@ -528,38 +524,38 @@
           "selected": 0
         },
         {
+          "category": "AI 生成与创意网页",
+          "categoryEn": "AI-Generated & Creative Web",
+          "key": "creative",
+          "candidates": 12,
+          "selected": 0
+        },
+        {
           "category": "游戏与互动",
           "categoryEn": "Games & Interactive",
           "key": "game",
-          "candidates": 13,
+          "candidates": 12,
           "selected": 0
         },
         {
           "category": "硬件与极客",
           "categoryEn": "Hardware & Gadgets",
           "key": "hardware",
-          "candidates": 11,
+          "candidates": 10,
           "selected": 1
         },
         {
           "category": "书籍与阅读",
           "categoryEn": "Books & Reading",
           "key": "books",
-          "candidates": 10,
+          "candidates": 9,
           "selected": 1
         },
         {
           "category": "趣闻与社区",
           "categoryEn": "Curiosities & Community",
           "key": "curiosity",
-          "candidates": 10,
-          "selected": 1
-        },
-        {
-          "category": "论文与研究",
-          "categoryEn": "Papers & Research",
-          "key": "paper",
-          "candidates": 7,
+          "candidates": 9,
           "selected": 1
         },
         {
@@ -568,6 +564,13 @@
           "key": "other",
           "candidates": 7,
           "selected": 0
+        },
+        {
+          "category": "论文与研究",
+          "categoryEn": "Papers & Research",
+          "key": "paper",
+          "candidates": 6,
+          "selected": 1
         }
       ],
       "commitTrend": {
@@ -601,7 +604,7 @@
               3081,
               4272,
               4088,
-              1715
+              1717
             ],
             "color": "#1f5a4a"
           },
@@ -622,45 +625,45 @@
               1,
               1
             ],
-            "color": "#5d6b58"
-          },
-          {
-            "fullName": "anthropics/claude-cookbooks",
-            "shortName": "claude-cookbooks",
-            "values": [
-              1,
-              3,
-              1,
-              1,
-              3,
-              0,
-              1,
-              0,
-              0,
-              1,
-              1,
-              0
-            ],
-            "color": "#8f4a3a"
-          },
-          {
-            "fullName": "Nanako0129/sepia",
-            "shortName": "sepia",
-            "values": [
-              11,
-              3,
-              0,
-              9,
-              37,
-              0,
-              0,
-              2,
-              9,
-              4,
-              0,
-              0
-            ],
             "color": "#5c7a99"
+          },
+          {
+            "fullName": "HuskerMinion/techo5",
+            "shortName": "techo5",
+            "values": [
+              171,
+              433,
+              280,
+              196,
+              209,
+              114,
+              251,
+              317,
+              290,
+              432,
+              396,
+              160
+            ],
+            "color": "#b07a2a"
+          },
+          {
+            "fullName": "readest/readest",
+            "shortName": "readest",
+            "values": [
+              43,
+              73,
+              91,
+              52,
+              119,
+              37,
+              148,
+              159,
+              117,
+              173,
+              170,
+              154
+            ],
+            "color": "#5d6b58"
           }
         ],
         "partialLastWeek": true,
@@ -674,15 +677,15 @@
         "tag": "领跑",
         "title": "stablyai/orca 今日新增 2,960 星",
         "titleEn": "stablyai/orca added 2,960 stars today",
-        "body": "综合热度分 97.5，归类为「AI 工具与智能体」。累计 205,246 星、13,315 次复刻。",
-        "bodyEn": "Composite heat score 97.5, classified as AI Tools & Agents. It now has 205,246 stars and 13,315 forks."
+        "body": "综合热度分 97.5，归类为「AI 工具与智能体」。累计 205,275 星、13,315 次复刻。",
+        "bodyEn": "Composite heat score 97.5, classified as AI Tools & Agents. It now has 205,275 stars and 13,315 forks."
       },
       {
         "index": "02",
         "kind": "fresh",
         "tag": "新发现",
-        "title": "K-Dense-AI/scientific-agent-skills：书籍与阅读方向的今日新发现",
-        "titleEn": "K-Dense-AI/scientific-agent-skills: today's pick in Books & Reading",
+        "title": "K-Dense-AI/scientific-agent-skills：论文与研究方向的今日新发现",
+        "titleEn": "K-Dense-AI/scientific-agent-skills: today's pick in Papers & Research",
         "body": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientist… 自创建以来日均约 143.1 星。",
         "bodyEn": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientist… Averaging about 143.1 stars/day since creation."
       },
@@ -692,23 +695,23 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 141 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、书籍与阅读、硬件与极客、趣闻与社区、论文与研究。",
-        "bodyEn": "Selected for theme diversity from 141 trending and curated candidates: AI 工具与智能体, 书籍与阅读, 硬件与极客, 趣闻与社区, 论文与研究."
+        "body": "本期从 141 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、论文与研究、硬件与极客、书籍与阅读、趣闻与社区。",
+        "bodyEn": "Selected for theme diversity from 141 trending and curated candidates: AI 工具与智能体, 论文与研究, 硬件与极客, 书籍与阅读, 趣闻与社区."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 3474,
+      "totalGain": 3463,
       "topGain": 2960,
       "topRepo": "stablyai/orca",
       "totalWeeklyGain": 20291,
       "topWeeklyGain": 19518,
       "topWeeklyGainRepo": "stablyai/orca",
-      "totalDailyGain": 3439,
+      "totalDailyGain": 3454,
       "topDailyGain": 2960,
-      "totalStars": 329334,
-      "avgAgeDays": 430,
-      "topLanguage": "Python",
+      "totalStars": 296584,
+      "avgAgeDays": 330,
+      "topLanguage": "TypeScript",
       "topCategory": "AI 工具与智能体",
       "topCategoryEn": "AI Tools & Agents",
       "themeCount": 5,
@@ -847,7 +850,7 @@
       ],
       "failures": [
         {
-          "source": "HuskerMinion/techo5 提交活跃度",
+          "source": "jiafufang63-cpu/DesktopDance 提交活跃度",
           "reason": "commit_activity_failed"
         }
       ],
@@ -869,21 +872,21 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "98180a9f-eb64-491c-a2d5-b65570d47247",
+    "id": "8e8fad44-7121-4ddc-a90d-c0ca494e0151",
     "trigger": "manual"
   },
   "history": [
     {
-      "id": "98180a9f-eb64-491c-a2d5-b65570d47247",
-      "fetchedAt": "2026-12-23T02:38:57.919Z",
+      "id": "8e8fad44-7121-4ddc-a90d-c0ca494e0151",
+      "fetchedAt": "2026-12-23T02:46:15.615Z",
       "refreshDate": "2026-12-23",
       "trigger": "manual",
       "poolSize": 141,
       "topRepo": "stablyai/orca",
-      "totalGain": 3474,
+      "totalGain": 3463,
       "gainMode": "daily",
       "totalWeeklyGain": 20291,
-      "totalStars": 329334
+      "totalStars": 296584
     },
     {
       "id": "2c5cd5ba-a7c0-4d0e-9ab0-6a835a9614ee",
@@ -894,29 +897,18 @@
       "topRepo": "stablyai/orca",
       "totalWeeklyGain": 47303,
       "totalStars": 966058
-    },
-    {
-      "id": "8b2522fb-2f70-435e-b886-148049ab010d",
-      "fetchedAt": "2026-12-22T02:38:46.680Z",
-      "refreshDate": "2026-12-22",
-      "trigger": "manual",
-      "poolSize": 61,
-      "topRepo": "stablyai/orca",
-      "totalWeeklyGain": 47303,
-      "totalStars": 965939
-    },
-    {
-      "id": "1924e0ad-3ff5-4d8f-90ab-903bdbbeb101",
-      "fetchedAt": "2026-12-22T02:07:48.509Z",
-      "refreshDate": "2026-12-22",
-      "trigger": "initial",
-      "poolSize": 61,
-      "topRepo": "stablyai/orca",
-      "totalWeeklyGain": 47303,
-      "totalStars": 965768
     }
   ],
   "runs": [
+    {
+      "id": "c84402db-309e-483e-b936-58f1bb01151d",
+      "startedAt": "2026-12-23T02:46:15.615Z",
+      "finishedAt": "2026-12-23T02:46:49.713Z",
+      "status": "succeeded",
+      "trigger": "manual",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
     {
       "id": "e654c5f2-c6d5-4a2a-839e-baf5f620c073",
       "startedAt": "2026-12-23T02:38:57.919Z",
