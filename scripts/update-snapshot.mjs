@@ -44,8 +44,9 @@ async function main() {
   const runs = Array.isArray(existing?.runs) ? existing.runs : [];
   const startedAt = now.toISOString();
   const today = formatRefreshDate(now);
+  const force = ["1", "true"].includes(String(process.env.FORCE_UPDATE || "").toLowerCase());
 
-  if (existing?.snapshot?.refreshDate === today) {
+  if (!force && existing?.snapshot?.refreshDate === today) {
     console.log(`Snapshot for ${today} already exists; skipping fetch (backup trigger guard).`);
     await appendSummary([
       "## Daily Radar snapshot",

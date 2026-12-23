@@ -7,6 +7,11 @@ on:
     # Backup: 00:47 UTC = 08:47 Asia/Shanghai; skipped automatically if today's snapshot already exists
     - cron: "47 0 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Force refresh even if today's snapshot already exists"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -40,6 +45,7 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           UPDATE_TRIGGER: ${{ github.event_name }}
+          FORCE_UPDATE: ${{ inputs.force }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run update:snapshot
 
