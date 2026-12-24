@@ -12,185 +12,175 @@
     "timeZone": "Asia/Shanghai",
     "utcOffsetMinutes": 480,
     "label": "每天 08:17（北京时间）",
-    "nextRefreshAt": "2026-12-24T00:17:00.000Z"
+    "nextRefreshAt": "2026-12-25T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-23T02:46:15.615Z",
-    "refreshDate": "2026-12-23",
-    "poolSize": 141,
+    "fetchedAt": "2026-12-24T05:57:19.920Z",
+    "refreshDate": "2026-12-24",
+    "poolSize": 124,
     "gainMode": "daily",
     "projects": [
       {
-        "fullName": "stablyai/orca",
-        "owner": "stablyai",
-        "name": "orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "stars": 205275,
-        "forks": 13315,
-        "dailyGain": 2960,
-        "weeklyGain": 19518,
+        "fullName": "NVIDIA/NOCA",
+        "owner": "NVIDIA",
+        "name": "NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "language": "Python",
+        "stars": 11409,
+        "forks": 942,
+        "dailyGain": 2957,
+        "weeklyGain": 0,
         "builtBy": [
-          "nwparker",
-          "brennanb2025",
-          "AmethystLiang",
-          "Jinwoo-H",
-          "OrcaWin"
+          "samsat701",
+          "abhipi",
+          "ljoenvidia",
+          "samirn-dev",
+          "sanjsomayajula"
         ],
         "sources": [
-          "GitHub Trending 日榜（TypeScript）",
-          "GitHub Trending 周榜（TypeScript）"
+          "GitHub Trending 日榜（综合 / Overall）",
+          "GitHub Trending 日榜（Python）"
         ],
-        "sourceUrl": "https://github.com/trending/typescript?since=daily",
-        "categoryKey": "ai",
-        "rankingGain": 2960,
+        "sourceUrl": "https://github.com/trending?since=daily",
+        "categoryKey": "tool",
+        "rankingGain": 2957,
         "gainSource": "trending-daily",
-        "heatScore": 97.5,
-        "category": "AI 工具与智能体",
-        "categoryEn": "AI Tools & Agents",
-        "positioning": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "heatScore": 88.9,
+        "category": "实用工具与应用",
+        "categoryEn": "Handy Tools & Apps",
+        "positioning": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "capabilities": [
-          "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request.",
-          "It runs on your own Claude Code or Codex.",
-          "Open its work in Orca to review it or step in.",
-          "Overview · Security · Docs →"
+          "Security controls: study how sandbox policies, credential separation and tool approvals constrain agent access and actions.",
+          "Planning and execution: investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.",
+          "Model configurations: compare models used for planning, execution and assessment.",
+          "Task analysis: inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases."
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "ade",
-          "agent-ide",
-          "ai-agents",
-          "automation",
-          "bot",
-          "claude-code",
-          "codex",
-          "ghostty",
-          "grok-bot",
-          "hermes-agent"
+          "samsat701",
+          "abhipi",
+          "ljoenvidia",
+          "samirn-dev"
         ],
-        "createdAt": "2026-03-17T03:28:57.000Z",
-        "ageDays": 281,
+        "createdAt": "2026-07-21T22:04:12.000Z",
+        "ageDays": 155,
         "archived": false,
-        "growthRate": 1.5,
-        "starsPerDay": 730.5,
-        "url": "https://github.com/stablyai/orca",
-        "readmeUrl": "https://github.com/stablyai/orca#readme",
+        "growthRate": 35,
+        "starsPerDay": 73.6,
+        "url": "https://github.com/NVIDIA/NOCA",
+        "readmeUrl": "https://github.com/NVIDIA/NOCA#readme",
         "readmeError": "",
         "rank": 1,
         "commitWeeks": [
           {
             "weekStart": "2026-10-04",
-            "total": 1175
+            "total": 0
           },
           {
             "weekStart": "2026-10-11",
-            "total": 1577
+            "total": 5
           },
           {
             "weekStart": "2026-10-18",
-            "total": 1760
+            "total": 5
           },
           {
             "weekStart": "2026-10-25",
-            "total": 2588
+            "total": 4
           },
           {
             "weekStart": "2026-11-01",
-            "total": 1797
+            "total": 7
           },
           {
             "weekStart": "2026-11-08",
-            "total": 1818
+            "total": 9
           },
           {
             "weekStart": "2026-11-15",
-            "total": 2644
+            "total": 0
           },
           {
             "weekStart": "2026-11-22",
-            "total": 3118
+            "total": 0
           },
           {
             "weekStart": "2026-11-29",
-            "total": 3081
+            "total": 0
           },
           {
             "weekStart": "2026-12-06",
-            "total": 4272
+            "total": 5
           },
           {
             "weekStart": "2026-12-13",
-            "total": 4088
+            "total": 51
           },
           {
             "weekStart": "2026-12-20",
-            "total": 1717
+            "total": 31
           }
         ]
       },
       {
-        "fullName": "K-Dense-AI/scientific-agent-skills",
-        "owner": "K-Dense-AI",
-        "name": "scientific-agent-skills",
-        "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-        "language": "Python",
-        "stars": 61405,
-        "forks": 5350,
-        "dailyGain": 155,
-        "weeklyGain": 0,
+        "fullName": "mattpocock/skills",
+        "owner": "mattpocock",
+        "name": "skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 356397,
+        "forks": 30179,
+        "dailyGain": 811,
+        "weeklyGain": 7195,
         "builtBy": [
-          "timothykassis",
-          "cursoragent",
-          "borealBytes",
-          "claude"
+          "mattpocock",
+          "claude",
+          "joelhooks",
+          "gabimoncha"
         ],
         "sources": [
-          "GitHub Trending 日榜（Python）"
+          "GitHub Trending 日榜（Shell）",
+          "GitHub Trending 周榜（综合 / Overall）",
+          "GitHub Trending 周榜（Shell）"
         ],
-        "sourceUrl": "https://github.com/trending/python?since=daily",
-        "categoryKey": "paper",
-        "rankingGain": 155,
+        "sourceUrl": "https://github.com/trending/shell?since=daily",
+        "categoryKey": "ai",
+        "rankingGain": 811,
         "gainSource": "trending-daily",
-        "heatScore": 64.4,
-        "category": "论文与研究",
-        "categoryEn": "Papers & Research",
-        "positioning": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+        "heatScore": 86.7,
+        "category": "AI 工具与智能体",
+        "categoryEn": "AI Tools & Agents",
+        "positioning": "Skills for Real Engineers. Straight from my .agents directory.",
         "capabilities": [
-          "Virtual Screening: Screen millions of compounds from PubChem/ZINC against protein targets",
-          "Lead Optimization: Analyze structure-activity relationships with RDKit, generate analogs with datamol",
-          "ADMET Prediction: Predict absorption, distribution, metabolism, excretion, and toxicity with DeepChem",
-          "Molecular Docking: Predict binding poses with DiffDock and rescore poses with affinity-oriented tools"
+          "ask-matt: Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
+          "grill-with-docs: Grilling session that also builds your project's domain model, sharpening terminology and updating GLOSSARY.md and ADRs inline.",
+          "triage: Move issues through a state machine of triage roles.",
+          "improve-codebase-architecture: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one…"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "agent-skills",
-          "ai-scientist",
-          "bioinformatics",
-          "chemoinformatics",
+          "mattpocock",
           "claude",
-          "claude-skills",
-          "claudecode",
-          "clinical-research",
-          "computational-biology",
-          "data-analysis"
+          "joelhooks",
+          "gabimoncha"
         ],
-        "createdAt": "2025-10-19T20:54:15.000Z",
-        "ageDays": 429,
+        "createdAt": "2026-02-03T11:15:53.000Z",
+        "ageDays": 324,
         "archived": false,
-        "growthRate": 0.3,
-        "starsPerDay": 143.1,
-        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-        "readmeUrl": "https://github.com/K-Dense-AI/scientific-agent-skills#readme",
+        "growthRate": 0.2,
+        "starsPerDay": 1100,
+        "url": "https://github.com/mattpocock/skills",
+        "readmeUrl": "https://github.com/mattpocock/skills#readme",
         "readmeError": "",
         "rank": 2,
         "commitWeeks": [
           {
             "weekStart": "2026-10-04",
-            "total": 1
+            "total": 35
           },
           {
             "weekStart": "2026-10-11",
-            "total": 1
+            "total": 0
           },
           {
             "weekStart": "2026-10-18",
@@ -198,11 +188,11 @@
           },
           {
             "weekStart": "2026-10-25",
-            "total": 1
+            "total": 7
           },
           {
             "weekStart": "2026-11-01",
-            "total": 1
+            "total": 0
           },
           {
             "weekStart": "2026-11-08",
@@ -210,242 +200,230 @@
           },
           {
             "weekStart": "2026-11-15",
-            "total": 1
+            "total": 2
           },
           {
             "weekStart": "2026-11-22",
-            "total": 1
+            "total": 6
           },
           {
             "weekStart": "2026-11-29",
-            "total": 1
+            "total": 23
           },
           {
             "weekStart": "2026-12-06",
-            "total": 1
+            "total": 13
           },
           {
             "weekStart": "2026-12-13",
-            "total": 1
+            "total": 15
           },
           {
             "weekStart": "2026-12-20",
-            "total": 1
+            "total": 2
           }
         ]
       },
       {
-        "fullName": "HuskerMinion/techo5",
-        "owner": "HuskerMinion",
-        "name": "techo5",
-        "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
-        "language": "Go",
-        "stars": 1906,
-        "forks": 233,
-        "dailyGain": 290,
-        "weeklyGain": 773,
+        "fullName": "HandsOnLLM/Hands-On-Large-Language-Models",
+        "owner": "HandsOnLLM",
+        "name": "Hands-On-Large-Language-Models",
+        "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
+        "language": "Jupyter Notebook",
+        "stars": 30748,
+        "forks": 6956,
+        "dailyGain": 28,
+        "weeklyGain": 0,
         "builtBy": [
-          "HuskerMinion",
-          "nuno407",
-          "Uthrom",
-          "tioan",
-          "miraassist"
+          "MaartenGr",
+          "negativenagesh",
+          "jalammar",
+          "dkapitan",
+          "dcarpintero"
         ],
         "sources": [
-          "GitHub Trending 日榜（Go）",
-          "GitHub Trending 周榜（Go）"
+          "GitHub Trending 日榜（Jupyter Notebook）"
         ],
-        "sourceUrl": "https://github.com/trending/go?since=daily",
-        "categoryKey": "hardware",
-        "rankingGain": 290,
+        "sourceUrl": "https://github.com/trending/jupyter-notebook?since=daily",
+        "categoryKey": "books",
+        "rankingGain": 28,
         "gainSource": "trending-daily",
-        "heatScore": 58.9,
-        "category": "硬件与极客",
-        "categoryEn": "Hardware & Gadgets",
-        "positioning": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+        "heatScore": 45.9,
+        "category": "书籍与阅读",
+        "categoryEn": "Books & Reading",
+        "positioning": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
         "capabilities": [
-          "A Home Assistant voice satellite. Two wake words at once, each with its own assistant. Eleven",
-          "No Amazon. No Alexa, no Amazon account, no Amazon cloud. Voice and control keep working with the",
-          "A useful screen. Clock and weather, now playing with cover art and lyrics, your Home Assistant",
-          "Music. Music Assistant (Sendspin), AirPlay 2, Spotify Connect, DLNA, Bluetooth and internet"
+          "Shroff Publishers (India)",
+          "Barnes and Noble"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "alexa-alternative",
-          "alpine-linux",
-          "checkers",
-          "cronos",
-          "echo-show",
-          "echo-show-5",
-          "echo-show-8",
-          "echo-spot",
-          "esphome",
-          "firmware"
+          "artificial-intelligence",
+          "book",
+          "large-language-models",
+          "llm",
+          "llms",
+          "oreilly",
+          "oreilly-books"
         ],
-        "createdAt": "2026-09-14T23:30:01.000Z",
-        "ageDays": 99,
+        "createdAt": "2024-06-28T11:49:46.000Z",
+        "ageDays": 909,
         "archived": false,
-        "growthRate": 17.9,
-        "starsPerDay": 19.3,
-        "url": "https://github.com/HuskerMinion/techo5",
-        "readmeUrl": "https://github.com/HuskerMinion/techo5#readme",
+        "growthRate": 0.1,
+        "starsPerDay": 33.8,
+        "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+        "readmeUrl": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models#readme",
         "readmeError": "",
         "rank": 3,
         "commitWeeks": [
           {
             "weekStart": "2026-10-04",
-            "total": 171
+            "total": 0
           },
           {
             "weekStart": "2026-10-11",
-            "total": 433
+            "total": 0
           },
           {
             "weekStart": "2026-10-18",
-            "total": 280
+            "total": 0
           },
           {
             "weekStart": "2026-10-25",
-            "total": 196
+            "total": 0
           },
           {
             "weekStart": "2026-11-01",
-            "total": 209
+            "total": 0
           },
           {
             "weekStart": "2026-11-08",
-            "total": 114
+            "total": 0
           },
           {
             "weekStart": "2026-11-15",
-            "total": 251
+            "total": 0
           },
           {
             "weekStart": "2026-11-22",
-            "total": 317
+            "total": 0
           },
           {
             "weekStart": "2026-11-29",
-            "total": 290
+            "total": 0
           },
           {
             "weekStart": "2026-12-06",
-            "total": 432
+            "total": 0
           },
           {
             "weekStart": "2026-12-13",
-            "total": 396
+            "total": 0
           },
           {
             "weekStart": "2026-12-20",
-            "total": 160
+            "total": 0
           }
         ]
       },
       {
-        "fullName": "readest/readest",
-        "owner": "readest",
-        "name": "readest",
-        "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
-        "language": "TypeScript",
-        "stars": 27633,
-        "forks": 2089,
-        "dailyGain": 49,
+        "fullName": "jakevdp/PythonDataScienceHandbook",
+        "owner": "jakevdp",
+        "name": "PythonDataScienceHandbook",
+        "description": "Python Data Science Handbook: full text in Jupyter Notebooks",
+        "language": "Jupyter Notebook",
+        "stars": 50625,
+        "forks": 19157,
+        "dailyGain": 8,
         "weeklyGain": 0,
         "builtBy": [
-          "chrox",
-          "claude",
-          "codex",
-          "WhiteHades",
-          "kelvinalfaro"
+          "jakevdp",
+          "fuglede",
+          "ncclementi",
+          "vfdev-5",
+          "rlgomes"
         ],
         "sources": [
-          "GitHub Trending 日榜（TypeScript）"
+          "GitHub Trending 日榜（Jupyter Notebook）"
         ],
-        "sourceUrl": "https://github.com/trending/typescript?since=daily",
-        "categoryKey": "books",
-        "rankingGain": 49,
+        "sourceUrl": "https://github.com/trending/jupyter-notebook?since=daily",
+        "categoryKey": "paper",
+        "rankingGain": 8,
         "gainSource": "trending-daily",
-        "heatScore": 50.4,
-        "category": "书籍与阅读",
-        "categoryEn": "Books & Reading",
-        "positioning": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+        "heatScore": 35.8,
+        "category": "论文与研究",
+        "categoryEn": "Papers & Research",
+        "positioning": "Python Data Science Handbook: full text in Jupyter Notebooks",
         "capabilities": [
-          "Stay tuned for continuous improvements and updates!",
-          "Contributions and suggestions are always welcome—let's build the ultimate reading experience together.",
-          "macOS / iOS / iPadOS : Search and install Readest on the App Store, also available on TestFlight for beta test (send your Apple ID to to request ac…",
-          "Windows / Linux / Android: Visit and download Readest at https://readest.com or the Releases on GitHub."
+          "Run the code using the Jupyter notebooks available in this repository's notebooks directory.",
+          "Buy the printed book through O'Reilly Media"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "calibre",
-          "calibre-plugin",
-          "cross-platform",
-          "crosspoint-plugin",
-          "ebook",
-          "ebook-reader",
-          "epub",
-          "foliate",
-          "kindle",
-          "koreader"
+          "jupyter-notebook",
+          "matplotlib",
+          "numpy",
+          "pandas",
+          "python",
+          "scikit-learn"
         ],
-        "createdAt": "2024-10-12T23:16:55.000Z",
-        "ageDays": 801,
+        "createdAt": "2016-08-10T14:24:36.000Z",
+        "ageDays": 3788,
         "archived": false,
-        "growthRate": 0.2,
-        "starsPerDay": 34.5,
-        "url": "https://github.com/readest/readest",
-        "readmeUrl": "https://github.com/readest/readest#readme",
+        "growthRate": 0,
+        "starsPerDay": 13.4,
+        "url": "https://github.com/jakevdp/PythonDataScienceHandbook",
+        "readmeUrl": "https://github.com/jakevdp/PythonDataScienceHandbook#readme",
         "readmeError": "",
         "rank": 4,
         "commitWeeks": [
           {
             "weekStart": "2026-10-04",
-            "total": 43
+            "total": 0
           },
           {
             "weekStart": "2026-10-11",
-            "total": 73
+            "total": 0
           },
           {
             "weekStart": "2026-10-18",
-            "total": 91
+            "total": 0
           },
           {
             "weekStart": "2026-10-25",
-            "total": 52
+            "total": 0
           },
           {
             "weekStart": "2026-11-01",
-            "total": 119
+            "total": 0
           },
           {
             "weekStart": "2026-11-08",
-            "total": 37
+            "total": 0
           },
           {
             "weekStart": "2026-11-15",
-            "total": 148
+            "total": 0
           },
           {
             "weekStart": "2026-11-22",
-            "total": 159
+            "total": 0
           },
           {
             "weekStart": "2026-11-29",
-            "total": 117
+            "total": 0
           },
           {
             "weekStart": "2026-12-06",
-            "total": 173
+            "total": 0
           },
           {
             "weekStart": "2026-12-13",
-            "total": 170
+            "total": 0
           },
           {
             "weekStart": "2026-12-20",
-            "total": 154
+            "total": 0
           }
         ]
       },
@@ -455,7 +433,7 @@
         "name": "DesktopDance",
         "description": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
         "language": "C#",
-        "stars": 365,
+        "stars": 372,
         "forks": 37,
         "dailyGain": 0,
         "weeklyGain": 0,
@@ -482,12 +460,12 @@
         ],
         "archived": false,
         "hint": "curiosity",
-        "searchQuery": "topic:fun stars:>50 created:>2026-04-27",
+        "searchQuery": "topic:fun stars:>50 created:>2026-04-28",
         "categoryKey": "curiosity",
         "rankingGain": 9,
-        "starsPerDay": 8.9,
+        "starsPerDay": 8.7,
         "gainSource": "search-velocity",
-        "heatScore": 21.4,
+        "heatScore": 21,
         "category": "趣闻与社区",
         "categoryEn": "Curiosities & Community",
         "positioning": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
@@ -498,13 +476,62 @@
           "Your files are never touched: nothing is deleted, renamed or moved; quit the app and the desktop is as it was"
         ],
         "capabilitiesSource": "readme",
-        "ageDays": 41,
+        "ageDays": 43,
         "growthRate": 2.5,
         "url": "https://github.com/jiafufang63-cpu/DesktopDance",
         "readmeUrl": "https://github.com/jiafufang63-cpu/DesktopDance#readme",
         "readmeError": "",
         "rank": 5,
-        "commitWeeks": []
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-03",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-10-10",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-10-17",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-10-24",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-10-31",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 8
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 0
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 0
+          }
+        ]
       }
     ],
     "charts": {
@@ -513,28 +540,28 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 62,
+          "candidates": 56,
           "selected": 1
         },
         {
           "category": "实用工具与应用",
           "categoryEn": "Handy Tools & Apps",
           "key": "tool",
-          "candidates": 14,
-          "selected": 0
+          "candidates": 11,
+          "selected": 1
         },
         {
           "category": "AI 生成与创意网页",
           "categoryEn": "AI-Generated & Creative Web",
           "key": "creative",
-          "candidates": 12,
+          "candidates": 10,
           "selected": 0
         },
         {
           "category": "游戏与互动",
           "categoryEn": "Games & Interactive",
           "key": "game",
-          "candidates": 12,
+          "candidates": 10,
           "selected": 0
         },
         {
@@ -542,7 +569,7 @@
           "categoryEn": "Hardware & Gadgets",
           "key": "hardware",
           "candidates": 10,
-          "selected": 1
+          "selected": 0
         },
         {
           "category": "书籍与阅读",
@@ -559,18 +586,18 @@
           "selected": 1
         },
         {
-          "category": "其他开源项目",
-          "categoryEn": "Other Open Source",
-          "key": "other",
-          "candidates": 7,
-          "selected": 0
-        },
-        {
           "category": "论文与研究",
           "categoryEn": "Papers & Research",
           "key": "paper",
           "candidates": 6,
           "selected": 1
+        },
+        {
+          "category": "其他开源项目",
+          "categoryEn": "Other Open Source",
+          "key": "other",
+          "candidates": 3,
+          "selected": 0
         }
       ],
       "commitTrend": {
@@ -590,80 +617,99 @@
         ],
         "series": [
           {
-            "fullName": "stablyai/orca",
-            "shortName": "orca",
+            "fullName": "NVIDIA/NOCA",
+            "shortName": "NOCA",
             "values": [
-              1175,
-              1577,
-              1760,
-              2588,
-              1797,
-              1818,
-              2644,
-              3118,
-              3081,
-              4272,
-              4088,
-              1717
+              0,
+              5,
+              5,
+              4,
+              7,
+              9,
+              0,
+              0,
+              0,
+              5,
+              51,
+              31
+            ],
+            "color": "#4f6b78"
+          },
+          {
+            "fullName": "mattpocock/skills",
+            "shortName": "skills",
+            "values": [
+              35,
+              0,
+              1,
+              7,
+              0,
+              1,
+              2,
+              6,
+              23,
+              13,
+              15,
+              2
             ],
             "color": "#1f5a4a"
           },
           {
-            "fullName": "K-Dense-AI/scientific-agent-skills",
-            "shortName": "scientific-agent-skills",
+            "fullName": "HandsOnLLM/Hands-On-Large-Language-Models",
+            "shortName": "Hands-On-Large-Language-Models",
             "values": [
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              1
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "color": "#5d6b58"
+          },
+          {
+            "fullName": "jakevdp/PythonDataScienceHandbook",
+            "shortName": "PythonDataScienceHandbook",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ],
             "color": "#5c7a99"
           },
           {
-            "fullName": "HuskerMinion/techo5",
-            "shortName": "techo5",
+            "fullName": "jiafufang63-cpu/DesktopDance",
+            "shortName": "DesktopDance",
             "values": [
-              171,
-              433,
-              280,
-              196,
-              209,
-              114,
-              251,
-              317,
-              290,
-              432,
-              396,
-              160
+              0,
+              0,
+              0,
+              0,
+              0,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
             ],
-            "color": "#b07a2a"
-          },
-          {
-            "fullName": "readest/readest",
-            "shortName": "readest",
-            "values": [
-              43,
-              73,
-              91,
-              52,
-              119,
-              37,
-              148,
-              159,
-              117,
-              173,
-              170,
-              154
-            ],
-            "color": "#5d6b58"
+            "color": "#8f4a3a"
           }
         ],
         "partialLastWeek": true,
@@ -675,19 +721,19 @@
         "index": "01",
         "kind": "leader",
         "tag": "领跑",
-        "title": "stablyai/orca 今日新增 2,960 星",
-        "titleEn": "stablyai/orca added 2,960 stars today",
-        "body": "综合热度分 97.5，归类为「AI 工具与智能体」。累计 205,275 星、13,315 次复刻。",
-        "bodyEn": "Composite heat score 97.5, classified as AI Tools & Agents. It now has 205,275 stars and 13,315 forks."
+        "title": "NVIDIA/NOCA 今日新增 2,957 星",
+        "titleEn": "NVIDIA/NOCA added 2,957 stars today",
+        "body": "综合热度分 88.9，归类为「实用工具与应用」。累计 11,409 星、942 次复刻。",
+        "bodyEn": "Composite heat score 88.9, classified as Handy Tools & Apps. It now has 11,409 stars and 942 forks."
       },
       {
         "index": "02",
         "kind": "fresh",
         "tag": "新发现",
-        "title": "K-Dense-AI/scientific-agent-skills：论文与研究方向的今日新发现",
-        "titleEn": "K-Dense-AI/scientific-agent-skills: today's pick in Papers & Research",
-        "body": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientist… 自创建以来日均约 143.1 星。",
-        "bodyEn": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientist… Averaging about 143.1 stars/day since creation."
+        "title": "mattpocock/skills：AI 工具与智能体方向的今日新发现",
+        "titleEn": "mattpocock/skills: today's pick in AI Tools & Agents",
+        "body": "Skills for Real Engineers. Straight from my .agents directory. 自创建以来日均约 1100 星。",
+        "bodyEn": "Skills for Real Engineers. Straight from my .agents directory. Averaging about 1100 stars/day since creation."
       },
       {
         "index": "03",
@@ -695,27 +741,27 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 141 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、论文与研究、硬件与极客、书籍与阅读、趣闻与社区。",
-        "bodyEn": "Selected for theme diversity from 141 trending and curated candidates: AI 工具与智能体, 论文与研究, 硬件与极客, 书籍与阅读, 趣闻与社区."
+        "body": "本期从 124 个日榜与精选候选中按主题多样性选出：实用工具与应用、AI 工具与智能体、书籍与阅读、论文与研究、趣闻与社区。",
+        "bodyEn": "Selected for theme diversity from 124 trending and curated candidates: 实用工具与应用, AI 工具与智能体, 书籍与阅读, 论文与研究, 趣闻与社区."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 3463,
-      "topGain": 2960,
-      "topRepo": "stablyai/orca",
-      "totalWeeklyGain": 20291,
-      "topWeeklyGain": 19518,
-      "topWeeklyGainRepo": "stablyai/orca",
-      "totalDailyGain": 3454,
-      "topDailyGain": 2960,
-      "totalStars": 296584,
-      "avgAgeDays": 330,
-      "topLanguage": "TypeScript",
+      "totalGain": 3813,
+      "topGain": 2957,
+      "topRepo": "NVIDIA/NOCA",
+      "totalWeeklyGain": 7195,
+      "topWeeklyGain": 0,
+      "topWeeklyGainRepo": "NVIDIA/NOCA",
+      "totalDailyGain": 3804,
+      "topDailyGain": 2957,
+      "totalStars": 449551,
+      "avgAgeDays": 1044,
+      "topLanguage": "Jupyter Notebook",
       "topCategory": "AI 工具与智能体",
       "topCategoryEn": "AI Tools & Agents",
       "themeCount": 5,
-      "fastestRiser": "HuskerMinion/techo5",
+      "fastestRiser": "NVIDIA/NOCA",
       "sourcesFetched": 25,
       "sourcesTotal": 25,
       "dailySourcesFetched": 8,
@@ -728,18 +774,18 @@
         "timeZone": "Asia/Shanghai",
         "utcOffsetMinutes": 480,
         "label": "每天 08:17（北京时间）",
-        "nextRefreshAt": "2026-12-24T00:17:00.000Z"
+        "nextRefreshAt": "2026-12-25T00:17:00.000Z"
       },
       "sources": [
         {
           "label": "GitHub Trending 日榜（综合 / Overall）",
           "url": "https://github.com/trending?since=daily",
-          "count": 21
+          "count": 23
         },
         {
           "label": "GitHub Trending 日榜（Python）",
           "url": "https://github.com/trending/python?since=daily",
-          "count": 20
+          "count": 23
         },
         {
           "label": "GitHub Trending 日榜（TypeScript）",
@@ -749,37 +795,37 @@
         {
           "label": "GitHub Trending 日榜（Rust）",
           "url": "https://github.com/trending/rust?since=daily",
-          "count": 17
+          "count": 21
         },
         {
           "label": "GitHub Trending 日榜（Go）",
           "url": "https://github.com/trending/go?since=daily",
-          "count": 17
+          "count": 25
         },
         {
           "label": "GitHub Trending 日榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=daily",
-          "count": 20
+          "count": 23
         },
         {
           "label": "GitHub Trending 日榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=daily",
-          "count": 13
+          "count": 15
         },
         {
           "label": "GitHub Trending 日榜（Shell）",
           "url": "https://github.com/trending/shell?since=daily",
-          "count": 15
+          "count": 17
         },
         {
           "label": "GitHub Trending 周榜（综合 / Overall）",
           "url": "https://github.com/trending?since=weekly",
-          "count": 16
+          "count": 14
         },
         {
           "label": "GitHub Trending 周榜（Python）",
           "url": "https://github.com/trending/python?since=weekly",
-          "count": 18
+          "count": 16
         },
         {
           "label": "GitHub Trending 周榜（TypeScript）",
@@ -789,27 +835,27 @@
         {
           "label": "GitHub Trending 周榜（Rust）",
           "url": "https://github.com/trending/rust?since=weekly",
-          "count": 14
+          "count": 12
         },
         {
           "label": "GitHub Trending 周榜（Go）",
           "url": "https://github.com/trending/go?since=weekly",
-          "count": 21
+          "count": 19
         },
         {
           "label": "GitHub Trending 周榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=weekly",
-          "count": 18
+          "count": 20
         },
         {
           "label": "GitHub Trending 周榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=weekly",
-          "count": 17
+          "count": 14
         },
         {
           "label": "GitHub Trending 周榜（Shell）",
           "url": "https://github.com/trending/shell?since=weekly",
-          "count": 12
+          "count": 15
         },
         {
           "label": "GitHub Search · AI 生成 / AI-generated",
@@ -848,13 +894,8 @@
           "count": 6
         }
       ],
-      "failures": [
-        {
-          "source": "jiafufang63-cpu/DesktopDance 提交活跃度",
-          "reason": "commit_activity_failed"
-        }
-      ],
-      "candidateCount": 141,
+      "failures": [],
+      "candidateCount": 124,
       "shortlistCount": 5,
       "scoring": {
         "formula": "热度分 = 100 × (0.60 × 增星 + 0.15 × 周增星 + 0.17 × 累计星标 + 0.08 × 复刻数)",
@@ -872,10 +913,22 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "8e8fad44-7121-4ddc-a90d-c0ca494e0151",
-    "trigger": "manual"
+    "id": "19bd3f06-dfdc-49d5-abd5-88518cdcb8ba",
+    "trigger": "scheduled"
   },
   "history": [
+    {
+      "id": "19bd3f06-dfdc-49d5-abd5-88518cdcb8ba",
+      "fetchedAt": "2026-12-24T05:57:19.920Z",
+      "refreshDate": "2026-12-24",
+      "trigger": "scheduled",
+      "poolSize": 124,
+      "topRepo": "NVIDIA/NOCA",
+      "totalGain": 3813,
+      "gainMode": "daily",
+      "totalWeeklyGain": 7195,
+      "totalStars": 449551
+    },
     {
       "id": "8e8fad44-7121-4ddc-a90d-c0ca494e0151",
       "fetchedAt": "2026-12-23T02:46:15.615Z",
@@ -900,6 +953,15 @@
     }
   ],
   "runs": [
+    {
+      "id": "1f7bebf4-76a9-4c4e-8dd1-84f161764814",
+      "startedAt": "2026-12-24T05:57:19.920Z",
+      "finishedAt": "2026-12-24T05:57:48.203Z",
+      "status": "succeeded",
+      "trigger": "scheduled",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
     {
       "id": "c84402db-309e-483e-b936-58f1bb01151d",
       "startedAt": "2026-12-23T02:46:15.615Z",
