@@ -12,12 +12,12 @@
     "timeZone": "Asia/Shanghai",
     "utcOffsetMinutes": 480,
     "label": "每天 08:17（北京时间）",
-    "nextRefreshAt": "2026-12-26T00:17:00.000Z"
+    "nextRefreshAt": "2026-12-27T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-25T05:53:01.648Z",
-    "refreshDate": "2026-12-25",
-    "poolSize": 128,
+    "fetchedAt": "2026-12-26T05:45:13.196Z",
+    "refreshDate": "2026-12-26",
+    "poolSize": 122,
     "gainMode": "daily",
     "projects": [
       {
@@ -26,10 +26,10 @@
         "name": "orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 211582,
-        "forks": 13746,
-        "dailyGain": 3035,
-        "weeklyGain": 19389,
+        "stars": 213801,
+        "forks": 13922,
+        "dailyGain": 2825,
+        "weeklyGain": 19413,
         "builtBy": [
           "nwparker",
           "brennanb2025",
@@ -38,15 +38,14 @@
           "OrcaWin"
         ],
         "sources": [
-          "GitHub Trending 日榜（综合 / Overall）",
           "GitHub Trending 日榜（TypeScript）",
           "GitHub Trending 周榜（TypeScript）"
         ],
-        "sourceUrl": "https://github.com/trending?since=daily",
+        "sourceUrl": "https://github.com/trending/typescript?since=daily",
         "categoryKey": "ai",
-        "rankingGain": 3035,
+        "rankingGain": 2825,
         "gainSource": "trending-daily",
-        "heatScore": 97.4,
+        "heatScore": 97.5,
         "category": "AI 工具与智能体",
         "categoryEn": "AI Tools & Agents",
         "positioning": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -70,10 +69,10 @@
           "hermes-agent"
         ],
         "createdAt": "2026-03-17T03:28:57.000Z",
-        "ageDays": 283,
+        "ageDays": 284,
         "archived": false,
-        "growthRate": 1.5,
-        "starsPerDay": 747.6,
+        "growthRate": 1.3,
+        "starsPerDay": 752.8,
         "url": "https://github.com/stablyai/orca",
         "readmeUrl": "https://github.com/stablyai/orca#readme",
         "readmeError": "",
@@ -125,7 +124,7 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 5413
+            "total": 7370
           }
         ]
       },
@@ -135,10 +134,10 @@
         "name": "ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "stars": 170496,
-        "forks": 17755,
-        "dailyGain": 1251,
-        "weeklyGain": 0,
+        "stars": 171999,
+        "forks": 17887,
+        "dailyGain": 1962,
+        "weeklyGain": 6250,
         "builtBy": [
           "claude",
           "viettranx",
@@ -148,13 +147,14 @@
         ],
         "sources": [
           "GitHub Trending 日榜（综合 / Overall）",
-          "GitHub Trending 日榜（Python）"
+          "GitHub Trending 日榜（Python）",
+          "GitHub Trending 周榜（Python）"
         ],
         "sourceUrl": "https://github.com/trending?since=daily",
         "categoryKey": "creative",
-        "rankingGain": 1251,
+        "rankingGain": 1962,
         "gainSource": "trending-daily",
-        "heatScore": 88.4,
+        "heatScore": 92,
         "category": "AI 生成与创意网页",
         "categoryEn": "AI-Generated & Creative Web",
         "positioning": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -178,10 +178,10 @@
           "kiro"
         ],
         "createdAt": "2025-11-30T11:36:31.000Z",
-        "ageDays": 390,
+        "ageDays": 391,
         "archived": false,
-        "growthRate": 0.7,
-        "starsPerDay": 437.2,
+        "growthRate": 1.2,
+        "starsPerDay": 439.9,
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "readmeUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme",
         "readmeError": "",
@@ -233,165 +233,174 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 22
+            "total": 30
           }
         ]
       },
       {
-        "fullName": "NVIDIA/NOCA",
-        "owner": "NVIDIA",
-        "name": "NOCA",
-        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "language": "Python",
-        "stars": 12518,
-        "forks": 1067,
-        "dailyGain": 1669,
+        "fullName": "multica-ai/multica",
+        "owner": "multica-ai",
+        "name": "multica",
+        "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+        "language": "Go",
+        "stars": 61820,
+        "forks": 8125,
+        "dailyGain": 140,
         "weeklyGain": 0,
         "builtBy": [
-          "samsat701",
-          "abhipi",
-          "ljoenvidia",
-          "samirn-dev",
-          "sanjsomayajula"
+          "multica-agent",
+          "claude",
+          "Bohan-J",
+          "forrestchang",
+          "NevilleQingNY"
         ],
         "sources": [
-          "GitHub Trending 日榜（综合 / Overall）",
-          "GitHub Trending 日榜（Python）"
+          "GitHub Trending 日榜（Go）"
         ],
-        "sourceUrl": "https://github.com/trending?since=daily",
+        "sourceUrl": "https://github.com/trending/go?since=daily",
         "categoryKey": "tool",
-        "rankingGain": 1669,
+        "rankingGain": 140,
         "gainSource": "trending-daily",
-        "heatScore": 83.3,
+        "heatScore": 63.8,
         "category": "实用工具与应用",
         "categoryEn": "Handy Tools & Apps",
-        "positioning": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "positioning": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
         "capabilities": [
-          "Security controls: study how sandbox policies, credential separation and tool approvals constrain agent access and actions.",
-          "Planning and execution: investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.",
-          "Model configurations: compare models used for planning, execution and assessment.",
-          "Task analysis: inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases."
+          "Multiplexed Information and Computing Agent — a nod to Multics, the 1960s",
+          "Several people share the same agents and need to control who can run each one, see what each",
+          "Your team mixes agent CLIs — Antigravity for some, Claude Code, Codex, or Cursor for others —",
+          "Agents should run on machines you control — laptops, build servers, VMs — with the tool"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "samsat701",
-          "abhipi",
-          "ljoenvidia",
-          "samirn-dev"
+          "multica-agent",
+          "claude",
+          "Bohan-J",
+          "forrestchang"
         ],
-        "createdAt": "2026-07-21T22:04:12.000Z",
-        "ageDays": 156,
+        "createdAt": "2026-01-13T17:59:46.000Z",
+        "ageDays": 346,
         "archived": false,
-        "growthRate": 15.4,
-        "starsPerDay": 80.2,
-        "url": "https://github.com/NVIDIA/NOCA",
-        "readmeUrl": "https://github.com/NVIDIA/NOCA#readme",
+        "growthRate": 0.2,
+        "starsPerDay": 178.7,
+        "url": "https://github.com/multica-ai/multica",
+        "readmeUrl": "https://github.com/multica-ai/multica#readme",
         "readmeError": "",
         "rank": 3,
         "commitWeeks": [
           {
             "weekStart": "2026-10-04",
-            "total": 0
+            "total": 21
           },
           {
             "weekStart": "2026-10-11",
-            "total": 5
+            "total": 46
           },
           {
             "weekStart": "2026-10-18",
-            "total": 5
+            "total": 108
           },
           {
             "weekStart": "2026-10-25",
-            "total": 4
+            "total": 135
           },
           {
             "weekStart": "2026-11-01",
-            "total": 7
+            "total": 162
           },
           {
             "weekStart": "2026-11-08",
-            "total": 9
+            "total": 295
           },
           {
             "weekStart": "2026-11-15",
-            "total": 0
+            "total": 315
           },
           {
             "weekStart": "2026-11-22",
-            "total": 0
+            "total": 330
           },
           {
             "weekStart": "2026-11-29",
-            "total": 0
+            "total": 117
           },
           {
             "weekStart": "2026-12-06",
-            "total": 5
+            "total": 227
           },
           {
             "weekStart": "2026-12-13",
-            "total": 51
+            "total": 330
           },
           {
             "weekStart": "2026-12-20",
-            "total": 31
+            "total": 492
           }
         ]
       },
       {
-        "fullName": "lintsinghua/claude-code-book",
-        "owner": "lintsinghua",
-        "name": "claude-code-book",
-        "description": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
-        "language": "Python",
-        "stars": 4421,
-        "forks": 845,
+        "fullName": "nexu-io/opengame",
+        "owner": "nexu-io",
+        "name": "opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "language": "TypeScript",
+        "stars": 7756,
+        "forks": 1155,
         "dailyGain": 0,
         "weeklyGain": 0,
         "builtBy": [
-          "lintsinghua"
+          "nexu-io"
         ],
         "sources": [
-          "GitHub Search · 书籍 / Books"
+          "GitHub Search · Vibe coding"
         ],
-        "sourceUrl": "https://github.com/lintsinghua/claude-code-book",
+        "sourceUrl": "https://github.com/nexu-io/opengame",
         "fromSearch": true,
-        "createdAt": "2026-03-31T18:00:16Z",
-        "pushedAt": "2026-12-16T14:34:07Z",
+        "createdAt": "2026-11-25T10:35:45Z",
+        "pushedAt": "2026-12-26T05:35:25Z",
         "topics": [
-          "agent",
-          "agent-architecture",
-          "ai-agent",
-          "anthropic",
-          "book",
-          "chinese",
+          "agent-skills",
+          "ai-agents",
+          "ai-game-generator",
           "claude-code",
-          "llm",
-          "mcp"
+          "codex",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "game-development",
+          "game-engine",
+          "indie-game",
+          "local-first",
+          "mcp",
+          "mini-games",
+          "playable-ads",
+          "threejs",
+          "unity",
+          "unreal-engine",
+          "vibe-coding",
+          "wechat-minigame"
         ],
         "archived": false,
-        "hint": "books",
-        "searchQuery": "topic:book stars:>80 created:>2025-12-25",
-        "categoryKey": "books",
-        "rankingGain": 16,
-        "starsPerDay": 16.5,
+        "hint": "creative",
+        "searchQuery": "vibe-coding in:name,description,topics stars:>100 created:>2026-08-28",
+        "categoryKey": "game",
+        "rankingGain": 250,
+        "starsPerDay": 250.2,
         "gainSource": "search-velocity",
-        "heatScore": 34.4,
-        "category": "书籍与阅读",
-        "categoryEn": "Books & Reading",
-        "positioning": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
+        "heatScore": 63.5,
+        "category": "游戏与互动",
+        "categoryEn": "Games & Interactive",
+        "positioning": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
         "capabilities": [
-          "初次阅读： 从前言开始，再读 01 → 02 → 04 → 15。",
-          "动手构建： 先读基础篇与工程实践篇，增加记忆和扩展能力时查阅第二、三部分。",
-          "按需查阅： 使用下方四篇附录定位模块、工具、功能标志和术语。",
-          "网站阅读： 在线阅读入口；也可直接点击本仓库的章节链接。"
+          "Try these prompts in your connected Agent:",
+          "Static & 50-Tick Logic Validation (openmotiongamevalidate) — Verifies index.html, allowed asset/CDN policies, required deterministic exports, and r…",
+          "Game-Only Cover Capture (openmotiongamecapturecover) — Captures a clean 1280×720 (or 720×1280 for portrait games) PNG directly from the game canvas…"
         ],
         "capabilitiesSource": "readme",
-        "ageDays": 268,
-        "growthRate": 0.4,
-        "url": "https://github.com/lintsinghua/claude-code-book",
-        "readmeUrl": "https://github.com/lintsinghua/claude-code-book#readme",
+        "ageDays": 31,
+        "growthRate": 3.3,
+        "url": "https://github.com/nexu-io/opengame",
+        "readmeUrl": "https://github.com/nexu-io/opengame#readme",
         "readmeError": "",
         "rank": 4,
         "commitWeeks": [
@@ -401,7 +410,7 @@
           },
           {
             "weekStart": "2026-10-11",
-            "total": 1
+            "total": 4
           },
           {
             "weekStart": "2026-10-18",
@@ -413,35 +422,35 @@
           },
           {
             "weekStart": "2026-11-01",
-            "total": 1
+            "total": 3
           },
           {
             "weekStart": "2026-11-08",
-            "total": 0
+            "total": 220
           },
           {
             "weekStart": "2026-11-15",
-            "total": 1
+            "total": 310
           },
           {
             "weekStart": "2026-11-22",
-            "total": 0
+            "total": 330
           },
           {
             "weekStart": "2026-11-29",
-            "total": 1
+            "total": 106
           },
           {
             "weekStart": "2026-12-06",
-            "total": 0
+            "total": 275
           },
           {
             "weekStart": "2026-12-13",
-            "total": 1
+            "total": 148
           },
           {
             "weekStart": "2026-12-20",
-            "total": 0
+            "total": 132
           }
         ]
       },
@@ -451,7 +460,7 @@
         "name": "DesktopDance",
         "description": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
         "language": "C#",
-        "stars": 376,
+        "stars": 377,
         "forks": 38,
         "dailyGain": 0,
         "weeklyGain": 0,
@@ -478,12 +487,12 @@
         ],
         "archived": false,
         "hint": "curiosity",
-        "searchQuery": "topic:fun stars:>50 created:>2026-04-29",
+        "searchQuery": "topic:fun stars:>50 created:>2026-04-30",
         "categoryKey": "curiosity",
         "rankingGain": 9,
-        "starsPerDay": 8.5,
+        "starsPerDay": 8.6,
         "gainSource": "search-velocity",
-        "heatScore": 21,
+        "heatScore": 21.1,
         "category": "趣闻与社区",
         "categoryEn": "Curiosities & Community",
         "positioning": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
@@ -495,7 +504,7 @@
         ],
         "capabilitiesSource": "readme",
         "ageDays": 44,
-        "growthRate": 2.5,
+        "growthRate": 2.4,
         "url": "https://github.com/jiafufang63-cpu/DesktopDance",
         "readmeUrl": "https://github.com/jiafufang63-cpu/DesktopDance#readme",
         "readmeError": "",
@@ -509,22 +518,15 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 59,
-          "selected": 1
-        },
-        {
-          "category": "AI 生成与创意网页",
-          "categoryEn": "AI-Generated & Creative Web",
-          "key": "creative",
-          "candidates": 12,
+          "candidates": 54,
           "selected": 1
         },
         {
           "category": "游戏与互动",
           "categoryEn": "Games & Interactive",
           "key": "game",
-          "candidates": 12,
-          "selected": 0
+          "candidates": 13,
+          "selected": 1
         },
         {
           "category": "硬件与极客",
@@ -534,6 +536,13 @@
           "selected": 0
         },
         {
+          "category": "AI 生成与创意网页",
+          "categoryEn": "AI-Generated & Creative Web",
+          "key": "creative",
+          "candidates": 10,
+          "selected": 1
+        },
+        {
           "category": "趣闻与社区",
           "categoryEn": "Curiosities & Community",
           "key": "curiosity",
@@ -541,16 +550,16 @@
           "selected": 1
         },
         {
-          "category": "实用工具与应用",
-          "categoryEn": "Handy Tools & Apps",
-          "key": "tool",
-          "candidates": 9,
-          "selected": 1
-        },
-        {
           "category": "书籍与阅读",
           "categoryEn": "Books & Reading",
           "key": "books",
+          "candidates": 8,
+          "selected": 0
+        },
+        {
+          "category": "实用工具与应用",
+          "categoryEn": "Handy Tools & Apps",
+          "key": "tool",
           "candidates": 7,
           "selected": 1
         },
@@ -565,7 +574,7 @@
           "category": "其他开源项目",
           "categoryEn": "Other Open Source",
           "key": "other",
-          "candidates": 4,
+          "candidates": 5,
           "selected": 0
         }
       ],
@@ -600,7 +609,7 @@
               3081,
               4272,
               4088,
-              5413
+              7370
             ],
             "color": "#1f5a4a"
           },
@@ -619,47 +628,47 @@
               19,
               16,
               21,
-              22
+              30
             ],
             "color": "#3d7a67"
           },
           {
-            "fullName": "NVIDIA/NOCA",
-            "shortName": "NOCA",
+            "fullName": "multica-ai/multica",
+            "shortName": "multica",
             "values": [
-              0,
-              5,
-              5,
-              4,
-              7,
-              9,
-              0,
-              0,
-              0,
-              5,
-              51,
-              31
+              21,
+              46,
+              108,
+              135,
+              162,
+              295,
+              315,
+              330,
+              117,
+              227,
+              330,
+              492
             ],
             "color": "#4f6b78"
           },
           {
-            "fullName": "lintsinghua/claude-code-book",
-            "shortName": "claude-code-book",
+            "fullName": "nexu-io/opengame",
+            "shortName": "opengame",
             "values": [
               0,
-              1,
+              4,
               0,
               0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0
+              3,
+              220,
+              310,
+              330,
+              106,
+              275,
+              148,
+              132
             ],
-            "color": "#5d6b58"
+            "color": "#7a6a9a"
           }
         ],
         "partialLastWeek": true,
@@ -671,10 +680,10 @@
         "index": "01",
         "kind": "leader",
         "tag": "领跑",
-        "title": "stablyai/orca 今日新增 3,035 星",
-        "titleEn": "stablyai/orca added 3,035 stars today",
-        "body": "综合热度分 97.4，归类为「AI 工具与智能体」。累计 211,582 星、13,746 次复刻。",
-        "bodyEn": "Composite heat score 97.4, classified as AI Tools & Agents. It now has 211,582 stars and 13,746 forks."
+        "title": "stablyai/orca 今日新增 2,825 星",
+        "titleEn": "stablyai/orca added 2,825 stars today",
+        "body": "综合热度分 97.5，归类为「AI 工具与智能体」。累计 213,801 星、13,922 次复刻。",
+        "bodyEn": "Composite heat score 97.5, classified as AI Tools & Agents. It now has 213,801 stars and 13,922 forks."
       },
       {
         "index": "02",
@@ -682,8 +691,8 @@
         "tag": "新发现",
         "title": "nextlevelbuilder/ui-ux-pro-max-skill：AI 生成与创意网页方向的今日新发现",
         "titleEn": "nextlevelbuilder/ui-ux-pro-max-skill: today's pick in AI-Generated & Creative Web",
-        "body": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 自创建以来日均约 437.2 星。",
-        "bodyEn": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Averaging about 437.2 stars/day since creation."
+        "body": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 自创建以来日均约 439.9 星。",
+        "bodyEn": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Averaging about 439.9 stars/day since creation."
       },
       {
         "index": "03",
@@ -691,27 +700,27 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 128 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、AI 生成与创意网页、实用工具与应用、书籍与阅读、趣闻与社区。",
-        "bodyEn": "Selected for theme diversity from 128 trending and curated candidates: AI 工具与智能体, AI 生成与创意网页, 实用工具与应用, 书籍与阅读, 趣闻与社区."
+        "body": "本期从 122 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、AI 生成与创意网页、实用工具与应用、游戏与互动、趣闻与社区。",
+        "bodyEn": "Selected for theme diversity from 122 trending and curated candidates: AI 工具与智能体, AI 生成与创意网页, 实用工具与应用, 游戏与互动, 趣闻与社区."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 5980,
-      "topGain": 3035,
+      "totalGain": 5186,
+      "topGain": 2825,
       "topRepo": "stablyai/orca",
-      "totalWeeklyGain": 19389,
-      "topWeeklyGain": 19389,
+      "totalWeeklyGain": 25663,
+      "topWeeklyGain": 19413,
       "topWeeklyGainRepo": "stablyai/orca",
-      "totalDailyGain": 5955,
-      "topDailyGain": 3035,
-      "totalStars": 399393,
-      "avgAgeDays": 228,
-      "topLanguage": "Python",
+      "totalDailyGain": 4927,
+      "topDailyGain": 2825,
+      "totalStars": 455753,
+      "avgAgeDays": 219,
+      "topLanguage": "TypeScript",
       "topCategory": "AI 工具与智能体",
       "topCategoryEn": "AI Tools & Agents",
       "themeCount": 5,
-      "fastestRiser": "NVIDIA/NOCA",
+      "fastestRiser": "nexu-io/opengame",
       "sourcesFetched": 25,
       "sourcesTotal": 25,
       "dailySourcesFetched": 8,
@@ -724,28 +733,28 @@
         "timeZone": "Asia/Shanghai",
         "utcOffsetMinutes": 480,
         "label": "每天 08:17（北京时间）",
-        "nextRefreshAt": "2026-12-26T00:17:00.000Z"
+        "nextRefreshAt": "2026-12-27T00:17:00.000Z"
       },
       "sources": [
         {
           "label": "GitHub Trending 日榜（综合 / Overall）",
           "url": "https://github.com/trending?since=daily",
-          "count": 18
+          "count": 14
         },
         {
           "label": "GitHub Trending 日榜（Python）",
           "url": "https://github.com/trending/python?since=daily",
-          "count": 18
+          "count": 17
         },
         {
           "label": "GitHub Trending 日榜（TypeScript）",
           "url": "https://github.com/trending/typescript?since=daily",
-          "count": 19
+          "count": 17
         },
         {
           "label": "GitHub Trending 日榜（Rust）",
           "url": "https://github.com/trending/rust?since=daily",
-          "count": 15
+          "count": 11
         },
         {
           "label": "GitHub Trending 日榜（Go）",
@@ -755,17 +764,17 @@
         {
           "label": "GitHub Trending 日榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=daily",
-          "count": 21
+          "count": 19
         },
         {
           "label": "GitHub Trending 日榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=daily",
-          "count": 14
+          "count": 15
         },
         {
           "label": "GitHub Trending 日榜（Shell）",
           "url": "https://github.com/trending/shell?since=daily",
-          "count": 15
+          "count": 19
         },
         {
           "label": "GitHub Trending 周榜（综合 / Overall）",
@@ -775,7 +784,7 @@
         {
           "label": "GitHub Trending 周榜（Python）",
           "url": "https://github.com/trending/python?since=weekly",
-          "count": 18
+          "count": 21
         },
         {
           "label": "GitHub Trending 周榜（TypeScript）",
@@ -790,17 +799,17 @@
         {
           "label": "GitHub Trending 周榜（Go）",
           "url": "https://github.com/trending/go?since=weekly",
-          "count": 24
+          "count": 23
         },
         {
           "label": "GitHub Trending 周榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=weekly",
-          "count": 19
+          "count": 18
         },
         {
           "label": "GitHub Trending 周榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=weekly",
-          "count": 16
+          "count": 17
         },
         {
           "label": "GitHub Trending 周榜（Shell）",
@@ -850,7 +859,7 @@
           "reason": "commit_activity_failed"
         }
       ],
-      "candidateCount": 128,
+      "candidateCount": 122,
       "shortlistCount": 5,
       "scoring": {
         "formula": "热度分 = 100 × (0.60 × 增星 + 0.15 × 周增星 + 0.17 × 累计星标 + 0.08 × 复刻数)",
@@ -868,10 +877,22 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "8a70a74a-a869-43bd-a56a-f2644368d864",
+    "id": "3f0d9860-1df5-4e69-aca7-b80bfe7d10c6",
     "trigger": "scheduled"
   },
   "history": [
+    {
+      "id": "3f0d9860-1df5-4e69-aca7-b80bfe7d10c6",
+      "fetchedAt": "2026-12-26T05:45:13.196Z",
+      "refreshDate": "2026-12-26",
+      "trigger": "scheduled",
+      "poolSize": 122,
+      "topRepo": "stablyai/orca",
+      "totalGain": 5186,
+      "gainMode": "daily",
+      "totalWeeklyGain": 25663,
+      "totalStars": 455753
+    },
     {
       "id": "8a70a74a-a869-43bd-a56a-f2644368d864",
       "fetchedAt": "2026-12-25T05:53:01.648Z",
@@ -920,6 +941,15 @@
     }
   ],
   "runs": [
+    {
+      "id": "0e831bc8-cfcb-4a38-89ba-4f11ca5191e9",
+      "startedAt": "2026-12-26T05:45:13.196Z",
+      "finishedAt": "2026-12-26T05:45:47.365Z",
+      "status": "succeeded",
+      "trigger": "scheduled",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
     {
       "id": "e9e391cb-dbc6-4b4c-9a6e-763eb68622f5",
       "startedAt": "2026-12-25T05:53:01.648Z",
