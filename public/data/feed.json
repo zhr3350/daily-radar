@@ -12,119 +12,119 @@
     "timeZone": "Asia/Shanghai",
     "utcOffsetMinutes": 480,
     "label": "每天 08:17（北京时间）",
-    "nextRefreshAt": "2026-12-28T00:17:00.000Z"
+    "nextRefreshAt": "2026-12-29T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-27T05:36:54.645Z",
-    "refreshDate": "2026-12-27",
-    "poolSize": 132,
+    "fetchedAt": "2026-12-28T06:13:44.306Z",
+    "refreshDate": "2026-12-28",
+    "poolSize": 123,
     "gainMode": "daily",
     "projects": [
       {
-        "fullName": "stablyai/orca",
-        "owner": "stablyai",
-        "name": "orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "stars": 215611,
-        "forks": 14067,
-        "dailyGain": 1969,
-        "weeklyGain": 19236,
+        "fullName": "Panniantong/Agent-Reach",
+        "owner": "Panniantong",
+        "name": "Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "stars": 127356,
+        "forks": 11530,
+        "dailyGain": 1913,
+        "weeklyGain": 0,
         "builtBy": [
-          "nwparker",
-          "brennanb2025",
-          "AmethystLiang",
-          "Jinwoo-H",
-          "OrcaWin"
+          "Panniantong",
+          "claude",
+          "LohseZSai",
+          "remote-controlled-man",
+          "nyxst4ck"
         ],
         "sources": [
-          "GitHub Trending 日榜（TypeScript）",
-          "GitHub Trending 周榜（TypeScript）"
+          "GitHub Trending 日榜（综合 / Overall）",
+          "GitHub Trending 日榜（Python）"
         ],
-        "sourceUrl": "https://github.com/trending/typescript?since=daily",
+        "sourceUrl": "https://github.com/trending?since=daily",
         "categoryKey": "ai",
-        "rankingGain": 1969,
+        "rankingGain": 1913,
         "gainSource": "trending-daily",
-        "heatScore": 97.6,
+        "heatScore": 95.3,
         "category": "AI 工具与智能体",
         "categoryEn": "AI Tools & Agents",
-        "positioning": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "positioning": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "capabilities": [
-          "Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request.",
-          "It runs on your own Claude Code or Codex.",
-          "Open its work in Orca to review it or step in.",
-          "Overview · Security · Docs →"
+          "要登录才看得全的内容：小红书笔记与评论、职场招聘 JD、社交平台动态。",
+          "视频和播客里的干货：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。",
+          "中文社区和垂直站点：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。",
+          "干净的结构化信息：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "ade",
-          "agent-ide",
-          "ai-agents",
+          "agent-infrastructure",
+          "ai-agent",
+          "ai-search",
           "automation",
-          "bot",
+          "bilibili",
           "claude-code",
-          "codex",
-          "ghostty",
-          "grok-bot",
-          "hermes-agent"
+          "cli",
+          "cursor",
+          "free-api",
+          "llm-tools"
         ],
-        "createdAt": "2026-03-17T03:28:57.000Z",
-        "ageDays": 285,
+        "createdAt": "2026-02-24T02:10:24.000Z",
+        "ageDays": 307,
         "archived": false,
-        "growthRate": 0.9,
-        "starsPerDay": 756.5,
-        "url": "https://github.com/stablyai/orca",
-        "readmeUrl": "https://github.com/stablyai/orca#readme",
+        "growthRate": 1.5,
+        "starsPerDay": 414.8,
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "readmeUrl": "https://github.com/Panniantong/Agent-Reach#readme",
         "readmeError": "",
         "rank": 1,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 1577
+            "total": 15
           },
           {
             "weekStart": "2026-10-18",
-            "total": 1760
+            "total": 32
           },
           {
             "weekStart": "2026-10-25",
-            "total": 2588
+            "total": 16
           },
           {
             "weekStart": "2026-11-01",
-            "total": 1797
+            "total": 28
           },
           {
             "weekStart": "2026-11-08",
-            "total": 1818
+            "total": 10
           },
           {
             "weekStart": "2026-11-15",
-            "total": 2644
+            "total": 3
           },
           {
             "weekStart": "2026-11-22",
-            "total": 3118
+            "total": 4
           },
           {
             "weekStart": "2026-11-29",
-            "total": 3081
+            "total": 2
           },
           {
             "weekStart": "2026-12-06",
-            "total": 4272
+            "total": 3
           },
           {
             "weekStart": "2026-12-13",
-            "total": 4088
+            "total": 0
           },
           {
             "weekStart": "2026-12-20",
-            "total": 8980
+            "total": 15
           },
           {
             "weekStart": "2026-12-27",
-            "total": 419
+            "total": 0
           }
         ]
       },
@@ -134,10 +134,10 @@
         "name": "ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "stars": 173239,
-        "forks": 17972,
-        "dailyGain": 1299,
-        "weeklyGain": 7219,
+        "stars": 174049,
+        "forks": 18051,
+        "dailyGain": 1120,
+        "weeklyGain": 7935,
         "builtBy": [
           "claude",
           "viettranx",
@@ -146,15 +146,14 @@
           "fivvvvvv"
         ],
         "sources": [
-          "GitHub Trending 日榜（综合 / Overall）",
           "GitHub Trending 日榜（Python）",
           "GitHub Trending 周榜（Python）"
         ],
-        "sourceUrl": "https://github.com/trending?since=daily",
+        "sourceUrl": "https://github.com/trending/python?since=daily",
         "categoryKey": "creative",
-        "rankingGain": 1299,
+        "rankingGain": 1120,
         "gainSource": "trending-daily",
-        "heatScore": 92.2,
+        "heatScore": 90.5,
         "category": "AI 生成与创意网页",
         "categoryEn": "AI-Generated & Creative Web",
         "positioning": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -178,19 +177,15 @@
           "kiro"
         ],
         "createdAt": "2025-11-30T11:36:31.000Z",
-        "ageDays": 392,
+        "ageDays": 393,
         "archived": false,
-        "growthRate": 0.8,
-        "starsPerDay": 441.9,
+        "growthRate": 0.6,
+        "starsPerDay": 442.9,
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "readmeUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme",
         "readmeError": "",
         "rank": 2,
         "commitWeeks": [
-          {
-            "weekStart": "2026-10-04",
-            "total": 3
-          },
           {
             "weekStart": "2026-10-11",
             "total": 5
@@ -233,7 +228,11 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 33
+            "total": 34
+          },
+          {
+            "weekStart": "2026-12-27",
+            "total": 1
           }
         ]
       },
@@ -243,31 +242,34 @@
         "name": "agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 8207,
-        "forks": 775,
-        "dailyGain": 512,
-        "weeklyGain": 0,
+        "stars": 9498,
+        "forks": 854,
+        "dailyGain": 770,
+        "weeklyGain": 1780,
         "builtBy": [
           "0x0funky",
           "claude"
         ],
         "sources": [
           "GitHub Trending 日榜（综合 / Overall）",
-          "GitHub Trending 日榜（Python）"
+          "GitHub Trending 日榜（Python）",
+          "GitHub Trending 周榜（Python）"
         ],
         "sourceUrl": "https://github.com/trending?since=daily",
         "categoryKey": "game",
-        "rankingGain": 512,
+        "rankingGain": 770,
         "gainSource": "trending-daily",
-        "heatScore": 74.2,
+        "heatScore": 75.8,
         "category": "游戏与互动",
         "categoryEn": "Games & Interactive",
         "positioning": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "capabilities": [
-          "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "以 Python 实现，面向游戏与互动场景"
+          "You say what you want. The agent asks for what is missing and plans size, view and motion.",
+          "An AI draws it, the one you already have. You approve the first picture before anything is built on it.",
+          "Tools measure and mend: background, pixel grid, size, colours, timing, feet that must not slide. Only the bad drawing is painted again.",
+          "You get files for your engine: PNG frames and sheets with timing, Aseprite, Godot 4, WebM and MP4 for the web, Tiled and LDtk for maps, one HTML fi…"
         ],
-        "capabilitiesSource": "description",
+        "capabilitiesSource": "readme",
         "topics": [
           "agent-skills",
           "antigravity",
@@ -280,19 +282,15 @@
           "sprite-generator"
         ],
         "createdAt": "2026-04-23T20:52:52.000Z",
-        "ageDays": 247,
+        "ageDays": 248,
         "archived": false,
-        "growthRate": 6.7,
-        "starsPerDay": 33.2,
+        "growthRate": 8.8,
+        "starsPerDay": 38.3,
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "readmeUrl": "https://github.com/0x0funky/agent-sprite-forge#readme",
         "readmeError": "",
         "rank": 3,
         "commitWeeks": [
-          {
-            "weekStart": "2026-10-04",
-            "total": 151
-          },
           {
             "weekStart": "2026-10-11",
             "total": 0
@@ -336,219 +334,170 @@
           {
             "weekStart": "2026-12-20",
             "total": 13
+          },
+          {
+            "weekStart": "2026-12-27",
+            "total": 3
           }
         ]
       },
       {
-        "fullName": "mlflow/mlflow",
-        "owner": "mlflow",
-        "name": "mlflow",
-        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-        "language": "Python",
-        "stars": 30553,
-        "forks": 6864,
-        "dailyGain": 299,
-        "weeklyGain": 1207,
+        "fullName": "boykopovar/AnyPS5",
+        "owner": "boykopovar",
+        "name": "AnyPS5",
+        "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+        "language": "C++",
+        "stars": 64075,
+        "forks": 6215,
+        "dailyGain": 30,
+        "weeklyGain": 0,
         "builtBy": [
-          "harupy",
+          "oneandonlydean",
           "claude",
-          "B-Step62"
+          "adriadam10",
+          "MarcZX10",
+          "boykopovar"
         ],
         "sources": [
-          "GitHub Trending 日榜（Python）",
-          "GitHub Trending 周榜（综合 / Overall）",
-          "GitHub Trending 周榜（Python）"
+          "GitHub Trending 日榜（C++）"
         ],
-        "sourceUrl": "https://github.com/trending/python?since=daily",
-        "categoryKey": "tool",
-        "rankingGain": 299,
+        "sourceUrl": "https://github.com/trending/c%2B%2B?since=daily",
+        "categoryKey": "hardware",
+        "rankingGain": 30,
         "gainSource": "trending-daily",
-        "heatScore": 72.5,
-        "category": "实用工具与应用",
-        "categoryEn": "Handy Tools & Apps",
-        "positioning": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "heatScore": 48.9,
+        "category": "硬件与极客",
+        "categoryEn": "Hardware & Gadgets",
+        "positioning": "Tool for automatic PS5 executables porting to Linux and Windows",
         "capabilities": [
-          "Experiment Tracking — Track models, parameters, metrics, and evaluation results across experiments",
-          "Model Evaluation — Automated evaluation tools integrated with experiment tracking",
-          "Model Registry — Collaboratively manage the full lifecycle of ML models",
-          "Deployment — Deploy models to batch and real-time scoring on Docker, Kubernetes, Azure ML, AWS SageMaker, and more"
+          "English | Português (Brasil) | Español | Català | Français | Italiano | 简体中文 | Русский | Bahasa Indonesia | Polski | 日本語 | தமிழ் | العربية | Ελληνι…",
+          "Tool for automatic PS5 executables porting to Linux and Windows",
+          "以 C++ 实现，面向硬件与极客场景"
         ],
-        "capabilitiesSource": "readme",
+        "capabilitiesSource": "readme+description",
         "topics": [
-          "agentops",
-          "agents",
-          "ai",
-          "ai-governance",
-          "apache-spark",
-          "evaluation",
-          "langchain",
-          "llm-evaluation",
-          "llm-observability",
-          "llmops"
+          "anyps5",
+          "dynamic-library",
+          "game-porting",
+          "ps5",
+          "ps5-tools",
+          "spir-v",
+          "vulkan"
         ],
-        "createdAt": "2018-06-05T16:05:58.000Z",
-        "ageDays": 3127,
+        "createdAt": "2026-08-03T21:30:25.000Z",
+        "ageDays": 146,
         "archived": false,
-        "growthRate": 1,
-        "starsPerDay": 9.8,
-        "url": "https://github.com/mlflow/mlflow",
-        "readmeUrl": "https://github.com/mlflow/mlflow#readme",
+        "growthRate": 0,
+        "starsPerDay": 438.9,
+        "url": "https://github.com/boykopovar/AnyPS5",
+        "readmeUrl": "https://github.com/boykopovar/AnyPS5#readme",
         "readmeError": "",
         "rank": 4,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 168
+            "total": 7246
           },
           {
             "weekStart": "2026-10-18",
-            "total": 210
+            "total": 8859
           },
           {
             "weekStart": "2026-10-25",
-            "total": 277
+            "total": 10240
           },
           {
             "weekStart": "2026-11-01",
-            "total": 215
+            "total": 7818
           },
           {
             "weekStart": "2026-11-08",
-            "total": 179
+            "total": 6871
           },
           {
             "weekStart": "2026-11-15",
-            "total": 180
+            "total": 8954
           },
           {
             "weekStart": "2026-11-22",
-            "total": 128
+            "total": 5669
           },
           {
             "weekStart": "2026-11-29",
-            "total": 206
+            "total": 2959
           },
           {
             "weekStart": "2026-12-06",
-            "total": 165
+            "total": 4907
           },
           {
             "weekStart": "2026-12-13",
-            "total": 301
+            "total": 2271
           },
           {
             "weekStart": "2026-12-20",
-            "total": 272
+            "total": 4521
           },
           {
             "weekStart": "2026-12-27",
-            "total": 8
+            "total": 1090
           }
         ]
       },
       {
-        "fullName": "ccch1mneyyy/dsh-TUI",
-        "owner": "ccch1mneyyy",
-        "name": "dsh-TUI",
-        "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-        "language": "TypeScript",
-        "stars": 9800,
-        "forks": 482,
-        "dailyGain": 235,
+        "fullName": "chenxiachan/textfold",
+        "owner": "chenxiachan",
+        "name": "textfold",
+        "description": "Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text.",
+        "language": "Python",
+        "stars": 1761,
+        "forks": 151,
+        "dailyGain": 0,
         "weeklyGain": 0,
         "builtBy": [
-          "ccch1mneyyy",
-          "CikeSeven",
-          "T-Auto",
-          "Nagi-ovo",
-          "claude"
+          "chenxiachan"
         ],
         "sources": [
-          "GitHub Trending 日榜（TypeScript）"
+          "GitHub Search · 论文 / Papers"
         ],
-        "sourceUrl": "https://github.com/trending/typescript?since=daily",
-        "categoryKey": "hardware",
-        "rankingGain": 235,
-        "gainSource": "trending-daily",
-        "heatScore": 66.6,
-        "category": "硬件与极客",
-        "categoryEn": "Hardware & Gadgets",
-        "positioning": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-        "capabilities": [
-          "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction.",
-          "One-command install via npm."
-        ],
-        "capabilitiesSource": "description",
+        "sourceUrl": "https://github.com/chenxiachan/textfold",
+        "fromSearch": true,
+        "createdAt": "2026-10-04T22:19:52Z",
+        "pushedAt": "2026-12-25T23:00:32Z",
         "topics": [
-          "claude-code",
-          "coding-agent",
-          "deepseek",
-          "deepseek-harness",
-          "dsh-plugin",
-          "ink",
-          "react",
-          "terminal",
-          "tui"
+          "arxiv",
+          "llm",
+          "local-first",
+          "open-source",
+          "paper-reader",
+          "research-papers",
+          "semantic-zoom",
+          "translation"
         ],
-        "createdAt": "2026-08-13T12:49:31.000Z",
-        "ageDays": 136,
         "archived": false,
-        "growthRate": 2.5,
-        "starsPerDay": 72.1,
-        "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-        "readmeUrl": "https://github.com/ccch1mneyyy/dsh-TUI#readme",
+        "hint": "paper",
+        "searchQuery": "arxiv in:name,description,topics stars:>100 created:>2026-07-01",
+        "categoryKey": "paper",
+        "rankingGain": 21,
+        "starsPerDay": 21,
+        "gainSource": "search-velocity",
+        "heatScore": 34.9,
+        "category": "论文与研究",
+        "categoryEn": "Papers & Research",
+        "positioning": "Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text.",
+        "capabilities": [
+          "You choose what goes with it: your highlights by default; notes, AI answers and the original PDF (up to 10 MB) only when you tick them.",
+          "For 14 days: then the link expires and the page is deleted. You can take it down before then, in the same dialog.",
+          "Theirs to keep: one click adds it to their own TextFold, with its levels, notes and PDF; or they download it as one HTML file and read it offline i…"
+        ],
+        "capabilitiesSource": "readme",
+        "ageDays": 84,
+        "growthRate": 1.2,
+        "url": "https://github.com/chenxiachan/textfold",
+        "readmeUrl": "https://github.com/chenxiachan/textfold#readme",
         "readmeError": "",
         "rank": 5,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-11",
-            "total": 55
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 60
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 9
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 21
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 19
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 14
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 2
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 75
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 9
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 275
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 19
-          },
-          {
-            "weekStart": "2026-12-27",
-            "total": 2
-          }
-        ]
+        "commitWeeks": []
       }
     ],
     "charts": {
@@ -557,14 +506,14 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 55,
+          "candidates": 53,
           "selected": 1
         },
         {
           "category": "硬件与极客",
           "categoryEn": "Hardware & Gadgets",
           "key": "hardware",
-          "candidates": 14,
+          "candidates": 13,
           "selected": 1
         },
         {
@@ -575,25 +524,11 @@
           "selected": 1
         },
         {
-          "category": "实用工具与应用",
-          "categoryEn": "Handy Tools & Apps",
-          "key": "tool",
-          "candidates": 12,
-          "selected": 1
-        },
-        {
           "category": "AI 生成与创意网页",
           "categoryEn": "AI-Generated & Creative Web",
           "key": "creative",
-          "candidates": 10,
+          "candidates": 11,
           "selected": 1
-        },
-        {
-          "category": "书籍与阅读",
-          "categoryEn": "Books & Reading",
-          "key": "books",
-          "candidates": 10,
-          "selected": 0
         },
         {
           "category": "趣闻与社区",
@@ -603,9 +538,16 @@
           "selected": 0
         },
         {
-          "category": "论文与研究",
-          "categoryEn": "Papers & Research",
-          "key": "paper",
+          "category": "书籍与阅读",
+          "categoryEn": "Books & Reading",
+          "key": "books",
+          "candidates": 8,
+          "selected": 0
+        },
+        {
+          "category": "实用工具与应用",
+          "categoryEn": "Handy Tools & Apps",
+          "key": "tool",
           "candidates": 6,
           "selected": 0
         },
@@ -613,8 +555,15 @@
           "category": "其他开源项目",
           "categoryEn": "Other Open Source",
           "key": "other",
-          "candidates": 4,
+          "candidates": 6,
           "selected": 0
+        },
+        {
+          "category": "论文与研究",
+          "categoryEn": "Papers & Research",
+          "key": "paper",
+          "candidates": 5,
+          "selected": 1
         }
       ],
       "commitTrend": {
@@ -634,21 +583,21 @@
         ],
         "series": [
           {
-            "fullName": "stablyai/orca",
-            "shortName": "orca",
+            "fullName": "Panniantong/Agent-Reach",
+            "shortName": "Agent-Reach",
             "values": [
-              1577,
-              1760,
-              2588,
-              1797,
-              1818,
-              2644,
-              3118,
-              3081,
-              4272,
-              4088,
-              8980,
-              419
+              15,
+              32,
+              16,
+              28,
+              10,
+              3,
+              4,
+              2,
+              3,
+              0,
+              15,
+              0
             ],
             "color": "#1f5a4a"
           },
@@ -656,7 +605,6 @@
             "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
             "shortName": "ui-ux-pro-max-skill",
             "values": [
-              3,
               5,
               6,
               3,
@@ -667,7 +615,8 @@
               19,
               16,
               21,
-              33
+              34,
+              1
             ],
             "color": "#3d7a67"
           },
@@ -675,7 +624,6 @@
             "fullName": "0x0funky/agent-sprite-forge",
             "shortName": "agent-sprite-forge",
             "values": [
-              151,
               0,
               0,
               0,
@@ -686,45 +634,27 @@
               14,
               14,
               0,
-              13
+              13,
+              3
             ],
             "color": "#7a6a9a"
           },
           {
-            "fullName": "mlflow/mlflow",
-            "shortName": "mlflow",
+            "fullName": "boykopovar/AnyPS5",
+            "shortName": "AnyPS5",
             "values": [
-              168,
-              210,
-              277,
-              215,
-              179,
-              180,
-              128,
-              206,
-              165,
-              301,
-              272,
-              8
-            ],
-            "color": "#4f6b78"
-          },
-          {
-            "fullName": "ccch1mneyyy/dsh-TUI",
-            "shortName": "dsh-TUI",
-            "values": [
-              55,
-              60,
-              9,
-              21,
-              19,
-              14,
-              2,
-              75,
-              9,
-              275,
-              19,
-              2
+              7246,
+              8859,
+              10240,
+              7818,
+              6871,
+              8954,
+              5669,
+              2959,
+              4907,
+              2271,
+              4521,
+              1090
             ],
             "color": "#b07a2a"
           }
@@ -738,10 +668,10 @@
         "index": "01",
         "kind": "leader",
         "tag": "领跑",
-        "title": "stablyai/orca 今日新增 1,969 星",
-        "titleEn": "stablyai/orca added 1,969 stars today",
-        "body": "综合热度分 97.6，归类为「AI 工具与智能体」。累计 215,611 星、14,067 次复刻。",
-        "bodyEn": "Composite heat score 97.6, classified as AI Tools & Agents. It now has 215,611 stars and 14,067 forks."
+        "title": "Panniantong/Agent-Reach 今日新增 1,913 星",
+        "titleEn": "Panniantong/Agent-Reach added 1,913 stars today",
+        "body": "综合热度分 95.3，归类为「AI 工具与智能体」。累计 127,356 星、11,530 次复刻。",
+        "bodyEn": "Composite heat score 95.3, classified as AI Tools & Agents. It now has 127,356 stars and 11,530 forks."
       },
       {
         "index": "02",
@@ -749,8 +679,8 @@
         "tag": "新发现",
         "title": "nextlevelbuilder/ui-ux-pro-max-skill：AI 生成与创意网页方向的今日新发现",
         "titleEn": "nextlevelbuilder/ui-ux-pro-max-skill: today's pick in AI-Generated & Creative Web",
-        "body": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 自创建以来日均约 441.9 星。",
-        "bodyEn": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Averaging about 441.9 stars/day since creation."
+        "body": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. 自创建以来日均约 442.9 星。",
+        "bodyEn": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Averaging about 442.9 stars/day since creation."
       },
       {
         "index": "03",
@@ -758,22 +688,22 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 132 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、AI 生成与创意网页、游戏与互动、实用工具与应用、硬件与极客。",
-        "bodyEn": "Selected for theme diversity from 132 trending and curated candidates: AI 工具与智能体, AI 生成与创意网页, 游戏与互动, 实用工具与应用, 硬件与极客."
+        "body": "本期从 123 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、AI 生成与创意网页、游戏与互动、硬件与极客、论文与研究。",
+        "bodyEn": "Selected for theme diversity from 123 trending and curated candidates: AI 工具与智能体, AI 生成与创意网页, 游戏与互动, 硬件与极客, 论文与研究."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 4314,
-      "topGain": 1969,
-      "topRepo": "stablyai/orca",
-      "totalWeeklyGain": 27662,
-      "topWeeklyGain": 19236,
-      "topWeeklyGainRepo": "stablyai/orca",
-      "totalDailyGain": 4314,
-      "topDailyGain": 1969,
-      "totalStars": 437410,
-      "avgAgeDays": 837,
+      "totalGain": 3854,
+      "topGain": 1913,
+      "topRepo": "Panniantong/Agent-Reach",
+      "totalWeeklyGain": 9715,
+      "topWeeklyGain": 0,
+      "topWeeklyGainRepo": "Panniantong/Agent-Reach",
+      "totalDailyGain": 3833,
+      "topDailyGain": 1913,
+      "totalStars": 376739,
+      "avgAgeDays": 236,
       "topLanguage": "Python",
       "topCategory": "AI 工具与智能体",
       "topCategoryEn": "AI Tools & Agents",
@@ -791,18 +721,18 @@
         "timeZone": "Asia/Shanghai",
         "utcOffsetMinutes": 480,
         "label": "每天 08:17（北京时间）",
-        "nextRefreshAt": "2026-12-28T00:17:00.000Z"
+        "nextRefreshAt": "2026-12-29T00:17:00.000Z"
       },
       "sources": [
         {
           "label": "GitHub Trending 日榜（综合 / Overall）",
           "url": "https://github.com/trending?since=daily",
-          "count": 15
+          "count": 13
         },
         {
           "label": "GitHub Trending 日榜（Python）",
           "url": "https://github.com/trending/python?since=daily",
-          "count": 19
+          "count": 17
         },
         {
           "label": "GitHub Trending 日榜（TypeScript）",
@@ -812,27 +742,27 @@
         {
           "label": "GitHub Trending 日榜（Rust）",
           "url": "https://github.com/trending/rust?since=daily",
-          "count": 8
+          "count": 9
         },
         {
           "label": "GitHub Trending 日榜（Go）",
           "url": "https://github.com/trending/go?since=daily",
-          "count": 15
+          "count": 20
         },
         {
           "label": "GitHub Trending 日榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=daily",
-          "count": 21
+          "count": 20
         },
         {
           "label": "GitHub Trending 日榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=daily",
-          "count": 15
+          "count": 20
         },
         {
           "label": "GitHub Trending 日榜（Shell）",
           "url": "https://github.com/trending/shell?since=daily",
-          "count": 18
+          "count": 17
         },
         {
           "label": "GitHub Trending 周榜（综合 / Overall）",
@@ -842,22 +772,22 @@
         {
           "label": "GitHub Trending 周榜（Python）",
           "url": "https://github.com/trending/python?since=weekly",
-          "count": 20
+          "count": 21
         },
         {
           "label": "GitHub Trending 周榜（TypeScript）",
           "url": "https://github.com/trending/typescript?since=weekly",
-          "count": 20
+          "count": 21
         },
         {
           "label": "GitHub Trending 周榜（Rust）",
           "url": "https://github.com/trending/rust?since=weekly",
-          "count": 16
+          "count": 14
         },
         {
           "label": "GitHub Trending 周榜（Go）",
           "url": "https://github.com/trending/go?since=weekly",
-          "count": 21
+          "count": 22
         },
         {
           "label": "GitHub Trending 周榜（Jupyter Notebook）",
@@ -867,12 +797,12 @@
         {
           "label": "GitHub Trending 周榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=weekly",
-          "count": 15
+          "count": 16
         },
         {
           "label": "GitHub Trending 周榜（Shell）",
           "url": "https://github.com/trending/shell?since=weekly",
-          "count": 13
+          "count": 14
         },
         {
           "label": "GitHub Search · AI 生成 / AI-generated",
@@ -911,8 +841,13 @@
           "count": 6
         }
       ],
-      "failures": [],
-      "candidateCount": 132,
+      "failures": [
+        {
+          "source": "chenxiachan/textfold 提交活跃度",
+          "reason": "commit_activity_failed"
+        }
+      ],
+      "candidateCount": 123,
       "shortlistCount": 5,
       "scoring": {
         "formula": "热度分 = 100 × (0.60 × 增星 + 0.15 × 周增星 + 0.17 × 累计星标 + 0.08 × 复刻数)",
@@ -930,10 +865,22 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "f9f87abe-19a3-4501-8130-d8d437e4da3c",
+    "id": "69f7e5cf-77e1-46c8-b29c-1fbf92ae92ea",
     "trigger": "scheduled"
   },
   "history": [
+    {
+      "id": "69f7e5cf-77e1-46c8-b29c-1fbf92ae92ea",
+      "fetchedAt": "2026-12-28T06:13:44.306Z",
+      "refreshDate": "2026-12-28",
+      "trigger": "scheduled",
+      "poolSize": 123,
+      "topRepo": "Panniantong/Agent-Reach",
+      "totalGain": 3854,
+      "gainMode": "daily",
+      "totalWeeklyGain": 9715,
+      "totalStars": 376739
+    },
     {
       "id": "f9f87abe-19a3-4501-8130-d8d437e4da3c",
       "fetchedAt": "2026-12-27T05:36:54.645Z",
@@ -1006,6 +953,15 @@
     }
   ],
   "runs": [
+    {
+      "id": "c143cbf7-b5c7-491a-b8fc-d4ad233ea7ab",
+      "startedAt": "2026-12-28T06:13:44.306Z",
+      "finishedAt": "2026-12-28T06:14:18.050Z",
+      "status": "succeeded",
+      "trigger": "scheduled",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
     {
       "id": "f77f0b60-1a2a-4d42-8ff1-6b25408368d0",
       "startedAt": "2026-12-27T05:36:54.645Z",
@@ -1082,15 +1038,6 @@
       "id": "96e0e125-e093-460b-9330-34d212ac400f",
       "startedAt": "2026-12-22T02:59:22.080Z",
       "finishedAt": "2026-12-22T02:59:36.869Z",
-      "status": "succeeded",
-      "trigger": "manual",
-      "projectCount": 5,
-      "message": "已更新 5 个项目"
-    },
-    {
-      "id": "6c7f0ead-5b0a-4c5a-8f57-91924d0b8d75",
-      "startedAt": "2026-12-22T02:38:46.680Z",
-      "finishedAt": "2026-12-22T02:39:00.623Z",
       "status": "succeeded",
       "trigger": "manual",
       "projectCount": 5,
