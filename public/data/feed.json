@@ -12,234 +12,116 @@
     "timeZone": "Asia/Shanghai",
     "utcOffsetMinutes": 480,
     "label": "每天 08:17（北京时间）",
-    "nextRefreshAt": "2026-12-30T00:17:00.000Z"
+    "nextRefreshAt": "2026-12-31T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-29T06:59:06.010Z",
-    "refreshDate": "2026-12-29",
-    "poolSize": 119,
+    "fetchedAt": "2026-12-30T06:10:14.236Z",
+    "refreshDate": "2026-12-30",
+    "poolSize": 132,
     "gainMode": "daily",
     "projects": [
       {
-        "fullName": "Panniantong/Agent-Reach",
-        "owner": "Panniantong",
-        "name": "Agent-Reach",
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python",
-        "stars": 129156,
-        "forks": 11632,
-        "dailyGain": 2232,
-        "weeklyGain": 5726,
+        "fullName": "pingdotgg/t3code",
+        "owner": "pingdotgg",
+        "name": "t3code",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "stars": 117417,
+        "forks": 19147,
+        "dailyGain": 1526,
+        "weeklyGain": 0,
         "builtBy": [
-          "Panniantong",
+          "juliusmarminge",
           "claude",
-          "LohseZSai",
-          "remote-controlled-man",
-          "nyxst4ck"
+          "maria-rcks",
+          "only21mil",
+          "t3dotgg"
         ],
         "sources": [
-          "GitHub Trending 日榜（综合 / Overall）",
-          "GitHub Trending 日榜（Python）",
-          "GitHub Trending 周榜（Python）"
+          "GitHub Trending 日榜（TypeScript）"
         ],
-        "sourceUrl": "https://github.com/trending?since=daily",
+        "sourceUrl": "https://github.com/trending/typescript?since=daily",
         "categoryKey": "ai",
-        "rankingGain": 2232,
+        "rankingGain": 1526,
         "gainSource": "trending-daily",
-        "heatScore": 95.3,
+        "heatScore": 92.2,
         "category": "AI 工具与智能体",
         "categoryEn": "AI Tools & Agents",
-        "positioning": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "positioning": "The best way to control Claude Code, Codex and more from any computer or phone",
         "capabilities": [
-          "要登录才看得全的内容：小红书笔记与评论、职场招聘 JD、社交平台动态。",
-          "视频和播客里的干货：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。",
-          "中文社区和垂直站点：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。",
-          "干净的结构化信息：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。"
+          "Your subscriptions. T3 Code does not resell tokens. It drives the agents you are already signed in to.",
+          "Every agent in one place. Change models in the middle of a thread. Let Claude hand a task to Codex.",
+          "Desktop, web, and phone. One server, and every client shows the same threads. There are apps for iOS and Android.",
+          "Remote ready. Run agents on any machine. Connect over your local network, Tailscale, or T3 Connect."
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "agent-infrastructure",
-          "ai-agent",
-          "ai-search",
-          "automation",
-          "bilibili",
+          "agent-orchestration",
+          "agents",
+          "ai",
+          "chatgpt",
+          "claude",
           "claude-code",
-          "cli",
-          "cursor",
-          "free-api",
-          "llm-tools"
+          "code",
+          "vibe-coding"
         ],
-        "createdAt": "2026-02-24T02:10:24.000Z",
-        "ageDays": 308,
+        "createdAt": "2026-02-08T23:46:22.000Z",
+        "ageDays": 324,
         "archived": false,
-        "growthRate": 1.8,
-        "starsPerDay": 419.3,
-        "url": "https://github.com/Panniantong/Agent-Reach",
-        "readmeUrl": "https://github.com/Panniantong/Agent-Reach#readme",
+        "growthRate": 1.3,
+        "starsPerDay": 362.4,
+        "url": "https://github.com/pingdotgg/t3code",
+        "readmeUrl": "https://github.com/pingdotgg/t3code#readme",
         "readmeError": "",
         "rank": 1,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 15
+            "total": 1490
           },
           {
             "weekStart": "2026-10-18",
-            "total": 32
+            "total": 2620
           },
           {
             "weekStart": "2026-10-25",
-            "total": 16
+            "total": 2382
           },
           {
             "weekStart": "2026-11-01",
-            "total": 28
+            "total": 1814
           },
           {
             "weekStart": "2026-11-08",
-            "total": 10
+            "total": 3183
           },
           {
             "weekStart": "2026-11-15",
-            "total": 3
+            "total": 2359
           },
           {
             "weekStart": "2026-11-22",
-            "total": 4
+            "total": 3517
           },
           {
             "weekStart": "2026-11-29",
-            "total": 2
+            "total": 3617
           },
           {
             "weekStart": "2026-12-06",
-            "total": 3
+            "total": 3399
           },
           {
             "weekStart": "2026-12-13",
-            "total": 0
+            "total": 4788
           },
           {
             "weekStart": "2026-12-20",
-            "total": 15
+            "total": 4085
           },
           {
             "weekStart": "2026-12-27",
-            "total": 2
-          }
-        ]
-      },
-      {
-        "fullName": "Gathin23/cleanyourtv",
-        "owner": "Gathin23",
-        "name": "cleanyourtv",
-        "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-        "language": "Python",
-        "stars": 67378,
-        "forks": 9027,
-        "dailyGain": 0,
-        "weeklyGain": 0,
-        "builtBy": [
-          "Gathin23"
-        ],
-        "sources": [
-          "GitHub Search · Vibe coding"
-        ],
-        "sourceUrl": "https://github.com/Gathin23/cleanyourtv",
-        "fromSearch": true,
-        "createdAt": "2026-10-17T08:12:35Z",
-        "pushedAt": "2026-12-27T17:05:07Z",
-        "topics": [
-          "adb",
-          "adblock",
-          "android-tv",
-          "android-tv-launcher",
-          "apple-tv",
-          "bloatware-removal",
-          "claude-code",
-          "debloat",
-          "fire-tv",
-          "google-tv",
-          "launcher",
-          "privacy",
-          "smart-tv",
-          "sony-bravia",
-          "tcl",
-          "vibe-coding",
-          "xiaomi"
-        ],
-        "archived": false,
-        "hint": "creative",
-        "searchQuery": "vibe-coding in:name,description,topics stars:>100 created:>2026-08-31",
-        "categoryKey": "creative",
-        "rankingGain": 923,
-        "starsPerDay": 923,
-        "gainSource": "search-velocity",
-        "heatScore": 86.3,
-        "category": "AI 生成与创意网页",
-        "categoryEn": "AI-Generated & Creative Web",
-        "positioning": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-        "capabilities": [
-          "If the list contains the app that owns Home and no other app on the TV answers HOME, it skips that",
-          "The setup wizard, the settings apps, a vendor FallbackHome and factory-test apps (Xiaomi's",
-          "On Google TV it also keeps the owner while setupwraith answers HOME and stays enabled (not listed, or",
-          "Start a theme folder. Copy a theme you like from the themes folder, for example"
-        ],
-        "capabilitiesSource": "readme",
-        "ageDays": 73,
-        "growthRate": 1.4,
-        "url": "https://github.com/Gathin23/cleanyourtv",
-        "readmeUrl": "https://github.com/Gathin23/cleanyourtv#readme",
-        "readmeError": "",
-        "rank": 2,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-11",
-            "total": 11
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 1533
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 1274
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 597
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 383
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 362
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 257
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 164
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 154
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 119
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 116
-          },
-          {
-            "weekStart": "2026-12-27",
-            "total": 21
+            "total": 1710
           }
         ]
       },
@@ -249,13 +131,16 @@
         "name": "agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 11481,
-        "forks": 959,
-        "dailyGain": 1492,
-        "weeklyGain": 3153,
+        "stars": 13606,
+        "forks": 1107,
+        "dailyGain": 2086,
+        "weeklyGain": 5225,
         "builtBy": [
           "0x0funky",
-          "claude"
+          "claude",
+          "rudycelekli",
+          "AUMANSH",
+          "KaustubhRai-89"
         ],
         "sources": [
           "GitHub Trending 日榜（综合 / Overall）",
@@ -265,9 +150,9 @@
         ],
         "sourceUrl": "https://github.com/trending?since=daily",
         "categoryKey": "game",
-        "rankingGain": 1492,
+        "rankingGain": 2086,
         "gainSource": "trending-daily",
-        "heatScore": 83.2,
+        "heatScore": 86.3,
         "category": "游戏与互动",
         "categoryEn": "Games & Interactive",
         "positioning": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
@@ -290,14 +175,14 @@
           "sprite-generator"
         ],
         "createdAt": "2026-04-23T20:52:52.000Z",
-        "ageDays": 249,
+        "ageDays": 250,
         "archived": false,
-        "growthRate": 14.9,
-        "starsPerDay": 46.1,
+        "growthRate": 18.1,
+        "starsPerDay": 54.4,
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "readmeUrl": "https://github.com/0x0funky/agent-sprite-forge#readme",
         "readmeError": "",
-        "rank": 3,
+        "rank": 2,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
@@ -345,113 +230,214 @@
           },
           {
             "weekStart": "2026-12-27",
-            "total": 11
+            "total": 35
           }
         ]
       },
       {
-        "fullName": "SimplifyJobs/Summer2027-Internships",
-        "owner": "SimplifyJobs",
-        "name": "Summer2027-Internships",
-        "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
-        "language": "Python",
-        "stars": 48916,
-        "forks": 3274,
-        "dailyGain": 99,
+        "fullName": "Niko1221/Strata",
+        "owner": "Niko1221",
+        "name": "Strata",
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "stars": 71626,
+        "forks": 8027,
+        "dailyGain": 567,
         "weeklyGain": 0,
         "builtBy": [
-          "BigTunaHalpert",
-          "actions-user",
-          "Zmwang622",
-          "owini",
-          "GintasS"
+          "Niko1221",
+          "zacharyblasczyk",
+          "RubenTorney",
+          "cobra91",
+          "MarrasFederico"
         ],
         "sources": [
-          "GitHub Trending 日榜（Python）"
+          "GitHub Trending 日榜（C++）"
         ],
-        "sourceUrl": "https://github.com/trending/python?since=daily",
+        "sourceUrl": "https://github.com/trending/c%2B%2B?since=daily",
         "categoryKey": "hardware",
-        "rankingGain": 99,
+        "rankingGain": 567,
         "gainSource": "trending-daily",
-        "heatScore": 61.1,
+        "heatScore": 80,
         "category": "硬件与极客",
         "categoryEn": "Hardware & Gadgets",
-        "positioning": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+        "positioning": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
         "capabilities": [
-          "Does NOT offer sponsorship",
-          "Requires U.S. Citizenship",
-          "Internship application is closed",
-          "FAANG+ company"
+          "Free, open source, and yours to run.",
+          "Use Strata on your desktop or with your favorite coding tools.",
+          "No account needed."
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "data-science",
-          "fall-2026",
-          "github",
-          "internship",
-          "internships",
-          "interview-preparation",
-          "jobs",
-          "software-engineering",
-          "university"
+          "Niko1221",
+          "zacharyblasczyk",
+          "RubenTorney",
+          "cobra91"
         ],
-        "createdAt": "2020-05-23T20:53:18.000Z",
-        "ageDays": 2410,
+        "createdAt": "2026-09-24T16:40:20.000Z",
+        "ageDays": 97,
         "archived": false,
-        "growthRate": 0.2,
-        "starsPerDay": 20.3,
-        "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-        "readmeUrl": "https://github.com/SimplifyJobs/Summer2027-Internships#readme",
+        "growthRate": 0.8,
+        "starsPerDay": 738.4,
+        "url": "https://github.com/Niko1221/Strata",
+        "readmeUrl": "https://github.com/Niko1221/Strata#readme",
+        "readmeError": "",
+        "rank": 3,
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-11",
+            "total": 1073
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 1289
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 944
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 916
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 992
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 1295
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 752
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 1816
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 510
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 1311
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 708
+          },
+          {
+            "weekStart": "2026-12-27",
+            "total": 159
+          }
+        ]
+      },
+      {
+        "fullName": "wondelai/skills",
+        "owner": "wondelai",
+        "name": "skills",
+        "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+        "language": "Shell",
+        "stars": 4683,
+        "forks": 433,
+        "dailyGain": 179,
+        "weeklyGain": 875,
+        "builtBy": [
+          "mjaskolski",
+          "claude",
+          "igorcosta",
+          "maximebrmd"
+        ],
+        "sources": [
+          "GitHub Trending 日榜（Shell）",
+          "GitHub Trending 周榜（Shell）"
+        ],
+        "sourceUrl": "https://github.com/trending/shell?since=daily",
+        "categoryKey": "books",
+        "rankingGain": 179,
+        "gainSource": "trending-daily",
+        "heatScore": 58.9,
+        "category": "书籍与阅读",
+        "categoryEn": "Books & Reading",
+        "positioning": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+        "capabilities": [
+          "Understand why customers really buy (or don't buy) your product",
+          "Design a new product or feature from scratch",
+          "Write customer discovery interview questions",
+          "Analyze competition beyond obvious product categories"
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "agent-plugins",
+          "agent-skills",
+          "ai-skills",
+          "business",
+          "claude-code",
+          "claude-code-marketplace",
+          "claude-code-plugin",
+          "claude-code-skills",
+          "claude-plugins",
+          "claude-skills"
+        ],
+        "createdAt": "2026-01-29T13:54:15.000Z",
+        "ageDays": 335,
+        "archived": false,
+        "growthRate": 4,
+        "starsPerDay": 14,
+        "url": "https://github.com/wondelai/skills",
+        "readmeUrl": "https://github.com/wondelai/skills#readme",
         "readmeError": "",
         "rank": 4,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 531
+            "total": 0
           },
           {
             "weekStart": "2026-10-18",
-            "total": 531
+            "total": 0
           },
           {
             "weekStart": "2026-10-25",
-            "total": 558
+            "total": 1
           },
           {
             "weekStart": "2026-11-01",
-            "total": 532
+            "total": 2
           },
           {
             "weekStart": "2026-11-08",
-            "total": 550
+            "total": 3
           },
           {
             "weekStart": "2026-11-15",
-            "total": 565
+            "total": 2
           },
           {
             "weekStart": "2026-11-22",
-            "total": 528
+            "total": 0
           },
           {
             "weekStart": "2026-11-29",
-            "total": 564
+            "total": 1
           },
           {
             "weekStart": "2026-12-06",
-            "total": 576
+            "total": 0
           },
           {
             "weekStart": "2026-12-13",
-            "total": 577
+            "total": 3
           },
           {
             "weekStart": "2026-12-20",
-            "total": 554
+            "total": 23
           },
           {
             "weekStart": "2026-12-27",
-            "total": 155
+            "total": 0
           }
         ]
       },
@@ -462,7 +448,7 @@
         "description": "Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text.",
         "language": "Python",
         "stars": 1761,
-        "forks": 151,
+        "forks": 152,
         "dailyGain": 0,
         "weeklyGain": 0,
         "builtBy": [
@@ -487,12 +473,12 @@
         ],
         "archived": false,
         "hint": "paper",
-        "searchQuery": "arxiv in:name,description,topics stars:>100 created:>2026-07-02",
+        "searchQuery": "arxiv in:name,description,topics stars:>100 created:>2026-07-03",
         "categoryKey": "paper",
-        "rankingGain": 21,
-        "starsPerDay": 20.7,
+        "rankingGain": 20,
+        "starsPerDay": 20.5,
         "gainSource": "search-velocity",
-        "heatScore": 35.1,
+        "heatScore": 34.1,
         "category": "论文与研究",
         "categoryEn": "Papers & Research",
         "positioning": "Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text.",
@@ -502,8 +488,8 @@
           "Theirs to keep: one click adds it to their own TextFold, with its levels, notes and PDF; or they download it as one HTML file and read it offline i…"
         ],
         "capabilitiesSource": "readme",
-        "ageDays": 85,
-        "growthRate": 1.2,
+        "ageDays": 86,
+        "growthRate": 1.1,
         "url": "https://github.com/chenxiachan/textfold",
         "readmeUrl": "https://github.com/chenxiachan/textfold#readme",
         "readmeError": "",
@@ -566,35 +552,42 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 43,
+          "candidates": 52,
           "selected": 1
         },
         {
           "category": "游戏与互动",
           "categoryEn": "Games & Interactive",
           "key": "game",
-          "candidates": 14,
+          "candidates": 15,
           "selected": 1
         },
         {
           "category": "硬件与极客",
           "categoryEn": "Hardware & Gadgets",
           "key": "hardware",
-          "candidates": 14,
+          "candidates": 12,
           "selected": 1
         },
         {
           "category": "AI 生成与创意网页",
           "categoryEn": "AI-Generated & Creative Web",
           "key": "creative",
-          "candidates": 10,
-          "selected": 1
+          "candidates": 11,
+          "selected": 0
         },
         {
           "category": "书籍与阅读",
           "categoryEn": "Books & Reading",
           "key": "books",
-          "candidates": 9,
+          "candidates": 10,
+          "selected": 1
+        },
+        {
+          "category": "实用工具与应用",
+          "categoryEn": "Handy Tools & Apps",
+          "key": "tool",
+          "candidates": 10,
           "selected": 0
         },
         {
@@ -605,25 +598,18 @@
           "selected": 0
         },
         {
-          "category": "实用工具与应用",
-          "categoryEn": "Handy Tools & Apps",
-          "key": "tool",
-          "candidates": 9,
+          "category": "其他开源项目",
+          "categoryEn": "Other Open Source",
+          "key": "other",
+          "candidates": 8,
           "selected": 0
         },
         {
           "category": "论文与研究",
           "categoryEn": "Papers & Research",
           "key": "paper",
-          "candidates": 7,
+          "candidates": 5,
           "selected": 1
-        },
-        {
-          "category": "其他开源项目",
-          "categoryEn": "Other Open Source",
-          "key": "other",
-          "candidates": 4,
-          "selected": 0
         }
       ],
       "commitTrend": {
@@ -643,42 +629,23 @@
         ],
         "series": [
           {
-            "fullName": "Panniantong/Agent-Reach",
-            "shortName": "Agent-Reach",
+            "fullName": "pingdotgg/t3code",
+            "shortName": "t3code",
             "values": [
-              15,
-              32,
-              16,
-              28,
-              10,
-              3,
-              4,
-              2,
-              3,
-              0,
-              15,
-              2
+              1490,
+              2620,
+              2382,
+              1814,
+              3183,
+              2359,
+              3517,
+              3617,
+              3399,
+              4788,
+              4085,
+              1710
             ],
             "color": "#1f5a4a"
-          },
-          {
-            "fullName": "Gathin23/cleanyourtv",
-            "shortName": "cleanyourtv",
-            "values": [
-              11,
-              1533,
-              1274,
-              597,
-              383,
-              362,
-              257,
-              164,
-              154,
-              119,
-              116,
-              21
-            ],
-            "color": "#3d7a67"
           },
           {
             "fullName": "0x0funky/agent-sprite-forge",
@@ -695,28 +662,47 @@
               14,
               0,
               13,
-              11
+              35
             ],
             "color": "#7a6a9a"
           },
           {
-            "fullName": "SimplifyJobs/Summer2027-Internships",
-            "shortName": "Summer2027-Internships",
+            "fullName": "Niko1221/Strata",
+            "shortName": "Strata",
             "values": [
-              531,
-              531,
-              558,
-              532,
-              550,
-              565,
-              528,
-              564,
-              576,
-              577,
-              554,
-              155
+              1073,
+              1289,
+              944,
+              916,
+              992,
+              1295,
+              752,
+              1816,
+              510,
+              1311,
+              708,
+              159
             ],
             "color": "#b07a2a"
+          },
+          {
+            "fullName": "wondelai/skills",
+            "shortName": "skills",
+            "values": [
+              0,
+              0,
+              1,
+              2,
+              3,
+              2,
+              0,
+              1,
+              0,
+              3,
+              23,
+              0
+            ],
+            "color": "#5d6b58"
           },
           {
             "fullName": "chenxiachan/textfold",
@@ -747,19 +733,19 @@
         "index": "01",
         "kind": "leader",
         "tag": "领跑",
-        "title": "Panniantong/Agent-Reach 今日新增 2,232 星",
-        "titleEn": "Panniantong/Agent-Reach added 2,232 stars today",
-        "body": "综合热度分 95.3，归类为「AI 工具与智能体」。累计 129,156 星、11,632 次复刻。",
-        "bodyEn": "Composite heat score 95.3, classified as AI Tools & Agents. It now has 129,156 stars and 11,632 forks."
+        "title": "pingdotgg/t3code 今日新增 1,526 星",
+        "titleEn": "pingdotgg/t3code added 1,526 stars today",
+        "body": "综合热度分 92.2，归类为「AI 工具与智能体」。累计 117,417 星、19,147 次复刻。",
+        "bodyEn": "Composite heat score 92.2, classified as AI Tools & Agents. It now has 117,417 stars and 19,147 forks."
       },
       {
         "index": "02",
         "kind": "fresh",
         "tag": "新发现",
-        "title": "Gathin23/cleanyourtv：AI 生成与创意网页方向的今日新发现",
-        "titleEn": "Gathin23/cleanyourtv: today's pick in AI-Generated & Creative Web",
-        "body": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. 自创建以来日均约 923 星。",
-        "bodyEn": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. Averaging about 923 stars/day since creation."
+        "title": "0x0funky/agent-sprite-forge：游戏与互动方向的今日新发现",
+        "titleEn": "0x0funky/agent-sprite-forge: today's pick in Games & Interactive",
+        "body": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can pla… 自创建以来日均约 54.4 星。",
+        "bodyEn": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can pla… Averaging about 54.4 stars/day since creation."
       },
       {
         "index": "03",
@@ -767,22 +753,22 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 119 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、AI 生成与创意网页、游戏与互动、硬件与极客、论文与研究。",
-        "bodyEn": "Selected for theme diversity from 119 trending and curated candidates: AI 工具与智能体, AI 生成与创意网页, 游戏与互动, 硬件与极客, 论文与研究."
+        "body": "本期从 132 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、游戏与互动、硬件与极客、书籍与阅读、论文与研究。",
+        "bodyEn": "Selected for theme diversity from 132 trending and curated candidates: AI 工具与智能体, 游戏与互动, 硬件与极客, 书籍与阅读, 论文与研究."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 4767,
-      "topGain": 2232,
-      "topRepo": "Panniantong/Agent-Reach",
-      "totalWeeklyGain": 8879,
-      "topWeeklyGain": 5726,
-      "topWeeklyGainRepo": "Panniantong/Agent-Reach",
-      "totalDailyGain": 3823,
-      "topDailyGain": 2232,
-      "totalStars": 258692,
-      "avgAgeDays": 625,
+      "totalGain": 4378,
+      "topGain": 1526,
+      "topRepo": "pingdotgg/t3code",
+      "totalWeeklyGain": 6100,
+      "topWeeklyGain": 0,
+      "topWeeklyGainRepo": "pingdotgg/t3code",
+      "totalDailyGain": 4358,
+      "topDailyGain": 1526,
+      "totalStars": 209093,
+      "avgAgeDays": 218,
       "topLanguage": "Python",
       "topCategory": "AI 工具与智能体",
       "topCategoryEn": "AI Tools & Agents",
@@ -800,7 +786,7 @@
         "timeZone": "Asia/Shanghai",
         "utcOffsetMinutes": 480,
         "label": "每天 08:17（北京时间）",
-        "nextRefreshAt": "2026-12-30T00:17:00.000Z"
+        "nextRefreshAt": "2026-12-31T00:17:00.000Z"
       },
       "sources": [
         {
@@ -816,17 +802,17 @@
         {
           "label": "GitHub Trending 日榜（TypeScript）",
           "url": "https://github.com/trending/typescript?since=daily",
-          "count": 20
+          "count": 17
         },
         {
           "label": "GitHub Trending 日榜（Rust）",
           "url": "https://github.com/trending/rust?since=daily",
-          "count": 9
+          "count": 10
         },
         {
           "label": "GitHub Trending 日榜（Go）",
           "url": "https://github.com/trending/go?since=daily",
-          "count": 16
+          "count": 18
         },
         {
           "label": "GitHub Trending 日榜（Jupyter Notebook）",
@@ -836,17 +822,17 @@
         {
           "label": "GitHub Trending 日榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=daily",
-          "count": 18
+          "count": 15
         },
         {
           "label": "GitHub Trending 日榜（Shell）",
           "url": "https://github.com/trending/shell?since=daily",
-          "count": 16
+          "count": 14
         },
         {
           "label": "GitHub Trending 周榜（综合 / Overall）",
           "url": "https://github.com/trending?since=weekly",
-          "count": 17
+          "count": 18
         },
         {
           "label": "GitHub Trending 周榜（Python）",
@@ -856,32 +842,32 @@
         {
           "label": "GitHub Trending 周榜（TypeScript）",
           "url": "https://github.com/trending/typescript?since=weekly",
-          "count": 20
+          "count": 21
         },
         {
           "label": "GitHub Trending 周榜（Rust）",
           "url": "https://github.com/trending/rust?since=weekly",
-          "count": 14
+          "count": 15
         },
         {
           "label": "GitHub Trending 周榜（Go）",
           "url": "https://github.com/trending/go?since=weekly",
-          "count": 22
+          "count": 21
         },
         {
           "label": "GitHub Trending 周榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=weekly",
-          "count": 19
+          "count": 17
         },
         {
           "label": "GitHub Trending 周榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=weekly",
-          "count": 18
+          "count": 16
         },
         {
           "label": "GitHub Trending 周榜（Shell）",
           "url": "https://github.com/trending/shell?since=weekly",
-          "count": 15
+          "count": 14
         },
         {
           "label": "GitHub Search · AI 生成 / AI-generated",
@@ -921,7 +907,7 @@
         }
       ],
       "failures": [],
-      "candidateCount": 119,
+      "candidateCount": 132,
       "shortlistCount": 5,
       "scoring": {
         "formula": "热度分 = 100 × (0.60 × 增星 + 0.15 × 周增星 + 0.17 × 累计星标 + 0.08 × 复刻数)",
@@ -939,10 +925,22 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "3db6f17d-4395-49c1-aa52-3e5ea5b71de0",
+    "id": "fd01a367-03ad-4e37-ac95-0e6f998c3d9a",
     "trigger": "scheduled"
   },
   "history": [
+    {
+      "id": "fd01a367-03ad-4e37-ac95-0e6f998c3d9a",
+      "fetchedAt": "2026-12-30T06:10:14.236Z",
+      "refreshDate": "2026-12-30",
+      "trigger": "scheduled",
+      "poolSize": 132,
+      "topRepo": "pingdotgg/t3code",
+      "totalGain": 4378,
+      "gainMode": "daily",
+      "totalWeeklyGain": 6100,
+      "totalStars": 209093
+    },
     {
       "id": "3db6f17d-4395-49c1-aa52-3e5ea5b71de0",
       "fetchedAt": "2026-12-29T06:59:06.010Z",
@@ -1040,6 +1038,15 @@
   ],
   "runs": [
     {
+      "id": "0e9b4c16-2461-4f28-9563-26540c46d119",
+      "startedAt": "2026-12-30T06:10:14.236Z",
+      "finishedAt": "2026-12-30T06:10:40.335Z",
+      "status": "succeeded",
+      "trigger": "scheduled",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
+    {
       "id": "0027855b-060c-4005-9d42-bf9d5b0c5406",
       "startedAt": "2026-12-29T06:59:06.010Z",
       "finishedAt": "2026-12-29T06:59:37.750Z",
@@ -1115,15 +1122,6 @@
       "id": "ba18ccae-fd8b-4d2d-9d09-0c09a988b6d1",
       "startedAt": "2026-12-23T01:55:46.918Z",
       "finishedAt": "2026-12-23T01:56:01.732Z",
-      "status": "succeeded",
-      "trigger": "manual",
-      "projectCount": 5,
-      "message": "已更新 5 个项目"
-    },
-    {
-      "id": "cecd1bbf-a731-43ff-86f7-d8a8a52d42a6",
-      "startedAt": "2026-12-23T01:50:35.277Z",
-      "finishedAt": "2026-12-23T01:50:48.665Z",
       "status": "succeeded",
       "trigger": "manual",
       "projectCount": 5,
