@@ -12,325 +12,116 @@
     "timeZone": "Asia/Shanghai",
     "utcOffsetMinutes": 480,
     "label": "每天 08:17（北京时间）",
-    "nextRefreshAt": "2026-12-31T00:17:00.000Z"
+    "nextRefreshAt": "2027-01-01T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2026-12-30T06:10:14.236Z",
-    "refreshDate": "2026-12-30",
-    "poolSize": 132,
+    "fetchedAt": "2026-12-31T06:09:25.253Z",
+    "refreshDate": "2026-12-31",
+    "poolSize": 131,
     "gainMode": "daily",
     "projects": [
       {
-        "fullName": "pingdotgg/t3code",
-        "owner": "pingdotgg",
-        "name": "t3code",
-        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "fullName": "morluto/rea",
+        "owner": "morluto",
+        "name": "rea",
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
         "language": "TypeScript",
-        "stars": 117417,
-        "forks": 19147,
-        "dailyGain": 1526,
+        "stars": 517521,
+        "forks": 122297,
+        "dailyGain": 1631,
         "weeklyGain": 0,
         "builtBy": [
-          "juliusmarminge",
+          "morluto",
+          "vincentkoc",
           "claude",
-          "maria-rcks",
-          "only21mil",
-          "t3dotgg"
+          "2SinceJuly",
+          "ShuaixinHuang"
         ],
         "sources": [
           "GitHub Trending 日榜（TypeScript）"
         ],
         "sourceUrl": "https://github.com/trending/typescript?since=daily",
-        "categoryKey": "ai",
-        "rankingGain": 1526,
+        "categoryKey": "other",
+        "rankingGain": 1631,
         "gainSource": "trending-daily",
-        "heatScore": 92.2,
-        "category": "AI 工具与智能体",
-        "categoryEn": "AI Tools & Agents",
-        "positioning": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "heatScore": 95.3,
+        "category": "其他开源项目",
+        "categoryEn": "Other Open Source",
+        "positioning": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
         "capabilities": [
-          "Your subscriptions. T3 Code does not resell tokens. It drives the agents you are already signed in to.",
-          "Every agent in one place. Change models in the middle of a thread. Let Claude hand a task to Codex.",
-          "Desktop, web, and phone. One server, and every client shows the same threads. There are apps for iOS and Android.",
-          "Remote ready. Run agents on any machine. Connect over your local network, Tailscale, or T3 Connect."
+          "A command-line tool. Run the same analysis from your terminal, for",
+          "Practice environments for agents. Build a local copy of a recorded web"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "agent-orchestration",
-          "agents",
+          "agent-skills",
           "ai",
-          "chatgpt",
-          "claude",
+          "android",
+          "blood",
           "claude-code",
-          "code",
-          "vibe-coding"
+          "cli",
+          "cpp",
+          "dsh-plugin",
+          "html",
+          "java"
         ],
-        "createdAt": "2026-02-08T23:46:22.000Z",
-        "ageDays": 324,
+        "createdAt": "2026-04-14T00:51:32.000Z",
+        "ageDays": 261,
         "archived": false,
-        "growthRate": 1.3,
-        "starsPerDay": 362.4,
-        "url": "https://github.com/pingdotgg/t3code",
-        "readmeUrl": "https://github.com/pingdotgg/t3code#readme",
+        "growthRate": 0.3,
+        "starsPerDay": 1982.8,
+        "url": "https://github.com/morluto/rea",
+        "readmeUrl": "https://github.com/morluto/rea#readme",
         "readmeError": "",
         "rank": 1,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 1490
+            "total": 2005
           },
           {
             "weekStart": "2026-10-18",
-            "total": 2620
+            "total": 1474
           },
           {
             "weekStart": "2026-10-25",
-            "total": 2382
+            "total": 1114
           },
           {
             "weekStart": "2026-11-01",
-            "total": 1814
+            "total": 481
           },
           {
             "weekStart": "2026-11-08",
-            "total": 3183
+            "total": 1196
           },
           {
             "weekStart": "2026-11-15",
-            "total": 2359
+            "total": 2058
           },
           {
             "weekStart": "2026-11-22",
-            "total": 3517
+            "total": 1483
           },
           {
             "weekStart": "2026-11-29",
-            "total": 3617
+            "total": 1781
           },
           {
             "weekStart": "2026-12-06",
-            "total": 3399
+            "total": 1929
           },
           {
             "weekStart": "2026-12-13",
-            "total": 4788
+            "total": 3532
           },
           {
             "weekStart": "2026-12-20",
-            "total": 4085
+            "total": 3518
           },
           {
             "weekStart": "2026-12-27",
-            "total": 1710
-          }
-        ]
-      },
-      {
-        "fullName": "0x0funky/agent-sprite-forge",
-        "owner": "0x0funky",
-        "name": "agent-sprite-forge",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "language": "Python",
-        "stars": 13606,
-        "forks": 1107,
-        "dailyGain": 2086,
-        "weeklyGain": 5225,
-        "builtBy": [
-          "0x0funky",
-          "claude",
-          "rudycelekli",
-          "AUMANSH",
-          "KaustubhRai-89"
-        ],
-        "sources": [
-          "GitHub Trending 日榜（综合 / Overall）",
-          "GitHub Trending 日榜（Python）",
-          "GitHub Trending 周榜（综合 / Overall）",
-          "GitHub Trending 周榜（Python）"
-        ],
-        "sourceUrl": "https://github.com/trending?since=daily",
-        "categoryKey": "game",
-        "rankingGain": 2086,
-        "gainSource": "trending-daily",
-        "heatScore": 86.3,
-        "category": "游戏与互动",
-        "categoryEn": "Games & Interactive",
-        "positioning": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "capabilities": [
-          "You say what you want. The agent asks for what is missing and plans size, view and motion.",
-          "An AI draws it, the one you already have. You approve the first picture before anything is built on it.",
-          "Tools measure and mend: background, pixel grid, size, colours, timing, feet that must not slide. Only the bad drawing is painted again.",
-          "You get files for your engine: PNG frames and sheets with timing, Aseprite, Godot 4, WebM and MP4 for the web, Tiled and LDtk for maps, one HTML fi…"
-        ],
-        "capabilitiesSource": "readme",
-        "topics": [
-          "agent-skills",
-          "antigravity",
-          "claude-code",
-          "codex",
-          "gemini",
-          "grok",
-          "grok-build",
-          "pixel-art",
-          "sprite-generator"
-        ],
-        "createdAt": "2026-04-23T20:52:52.000Z",
-        "ageDays": 250,
-        "archived": false,
-        "growthRate": 18.1,
-        "starsPerDay": 54.4,
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "readmeUrl": "https://github.com/0x0funky/agent-sprite-forge#readme",
-        "readmeError": "",
-        "rank": 2,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-11",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 15
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 4
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 14
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 14
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 0
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 13
-          },
-          {
-            "weekStart": "2026-12-27",
-            "total": 35
-          }
-        ]
-      },
-      {
-        "fullName": "Niko1221/Strata",
-        "owner": "Niko1221",
-        "name": "Strata",
-        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "language": "C++",
-        "stars": 71626,
-        "forks": 8027,
-        "dailyGain": 567,
-        "weeklyGain": 0,
-        "builtBy": [
-          "Niko1221",
-          "zacharyblasczyk",
-          "RubenTorney",
-          "cobra91",
-          "MarrasFederico"
-        ],
-        "sources": [
-          "GitHub Trending 日榜（C++）"
-        ],
-        "sourceUrl": "https://github.com/trending/c%2B%2B?since=daily",
-        "categoryKey": "hardware",
-        "rankingGain": 567,
-        "gainSource": "trending-daily",
-        "heatScore": 80,
-        "category": "硬件与极客",
-        "categoryEn": "Hardware & Gadgets",
-        "positioning": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "capabilities": [
-          "Free, open source, and yours to run.",
-          "Use Strata on your desktop or with your favorite coding tools.",
-          "No account needed."
-        ],
-        "capabilitiesSource": "readme",
-        "topics": [
-          "Niko1221",
-          "zacharyblasczyk",
-          "RubenTorney",
-          "cobra91"
-        ],
-        "createdAt": "2026-09-24T16:40:20.000Z",
-        "ageDays": 97,
-        "archived": false,
-        "growthRate": 0.8,
-        "starsPerDay": 738.4,
-        "url": "https://github.com/Niko1221/Strata",
-        "readmeUrl": "https://github.com/Niko1221/Strata#readme",
-        "readmeError": "",
-        "rank": 3,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-11",
-            "total": 1073
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 1289
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 944
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 916
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 992
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 1295
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 752
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 1816
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 510
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 1311
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 708
-          },
-          {
-            "weekStart": "2026-12-27",
-            "total": 159
+            "total": 1810
           }
         ]
       },
@@ -340,10 +131,10 @@
         "name": "skills",
         "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
         "language": "Shell",
-        "stars": 4683,
-        "forks": 433,
-        "dailyGain": 179,
-        "weeklyGain": 875,
+        "stars": 4835,
+        "forks": 441,
+        "dailyGain": 157,
+        "weeklyGain": 1028,
         "builtBy": [
           "mjaskolski",
           "claude",
@@ -356,9 +147,9 @@
         ],
         "sourceUrl": "https://github.com/trending/shell?since=daily",
         "categoryKey": "books",
-        "rankingGain": 179,
+        "rankingGain": 157,
         "gainSource": "trending-daily",
-        "heatScore": 58.9,
+        "heatScore": 57,
         "category": "书籍与阅读",
         "categoryEn": "Books & Reading",
         "positioning": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
@@ -382,14 +173,14 @@
           "claude-skills"
         ],
         "createdAt": "2026-01-29T13:54:15.000Z",
-        "ageDays": 335,
+        "ageDays": 336,
         "archived": false,
-        "growthRate": 4,
-        "starsPerDay": 14,
+        "growthRate": 3.4,
+        "starsPerDay": 14.4,
         "url": "https://github.com/wondelai/skills",
         "readmeUrl": "https://github.com/wondelai/skills#readme",
         "readmeError": "",
-        "rank": 4,
+        "rank": 2,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
@@ -437,9 +228,68 @@
           },
           {
             "weekStart": "2026-12-27",
-            "total": 0
+            "total": 6
           }
         ]
+      },
+      {
+        "fullName": "78/xiaozhi-esp32",
+        "owner": "78",
+        "name": "xiaozhi-esp32",
+        "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+        "language": "C++",
+        "stars": 35473,
+        "forks": 8750,
+        "dailyGain": 81,
+        "weeklyGain": 481,
+        "builtBy": [
+          "78",
+          "goodtft",
+          "Y1hsiaochunnn",
+          "laride",
+          "claude"
+        ],
+        "sources": [
+          "GitHub Trending 日榜（C++）",
+          "GitHub Trending 周榜（C++）"
+        ],
+        "sourceUrl": "https://github.com/trending/c%2B%2B?since=daily",
+        "categoryKey": "hardware",
+        "rankingGain": 81,
+        "gainSource": "trending-daily",
+        "heatScore": 56.5,
+        "category": "硬件与极客",
+        "categoryEn": "Hardware & Gadgets",
+        "positioning": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+        "capabilities": [
+          "Wi-Fi, wired Ethernet, USB RNDIS, and ML307/EC801E or NT26 Cat.1 4G networking; supported boards can switch between Wi-Fi and 4G",
+          "Offline voice wake-up with ESP-SR, including customizable wake words",
+          "Two communication transports: MQTT + UDP (default for production deployments) and WebSocket (primarily for development and debugging)",
+          "Opus audio streaming with conventional streaming ASR + LLM + TTS pipelines and Realtime end-to-end voice models; AEC-capable hardware supports real…"
+        ],
+        "capabilitiesSource": "readme",
+        "topics": [
+          "aec",
+          "ai-companion",
+          "ai-toys",
+          "chatbot",
+          "esp-idf",
+          "esp32",
+          "esp32-s3",
+          "full-duplex",
+          "iot",
+          "llm"
+        ],
+        "createdAt": "2024-08-31T10:08:16.000Z",
+        "ageDays": 852,
+        "archived": false,
+        "growthRate": 0.2,
+        "starsPerDay": 41.6,
+        "url": "https://github.com/78/xiaozhi-esp32",
+        "readmeUrl": "https://github.com/78/xiaozhi-esp32#readme",
+        "readmeError": "",
+        "rank": 3,
+        "commitWeeks": []
       },
       {
         "fullName": "chenxiachan/textfold",
@@ -473,12 +323,12 @@
         ],
         "archived": false,
         "hint": "paper",
-        "searchQuery": "arxiv in:name,description,topics stars:>100 created:>2026-07-03",
+        "searchQuery": "arxiv in:name,description,topics stars:>100 created:>2026-07-04",
         "categoryKey": "paper",
         "rankingGain": 20,
-        "starsPerDay": 20.5,
+        "starsPerDay": 20.2,
         "gainSource": "search-velocity",
-        "heatScore": 34.1,
+        "heatScore": 33.3,
         "category": "论文与研究",
         "categoryEn": "Papers & Research",
         "positioning": "Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text.",
@@ -488,12 +338,12 @@
           "Theirs to keep: one click adds it to their own TextFold, with its levels, notes and PDF; or they download it as one HTML file and read it offline i…"
         ],
         "capabilitiesSource": "readme",
-        "ageDays": 86,
+        "ageDays": 87,
         "growthRate": 1.1,
         "url": "https://github.com/chenxiachan/textfold",
         "readmeUrl": "https://github.com/chenxiachan/textfold#readme",
         "readmeError": "",
-        "rank": 5,
+        "rank": 4,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
@@ -544,6 +394,63 @@
             "total": 0
           }
         ]
+      },
+      {
+        "fullName": "jiafufang63-cpu/DesktopDance",
+        "owner": "jiafufang63-cpu",
+        "name": "DesktopDance",
+        "description": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
+        "language": "C#",
+        "stars": 383,
+        "forks": 40,
+        "dailyGain": 0,
+        "weeklyGain": 0,
+        "builtBy": [
+          "jiafufang63-cpu"
+        ],
+        "sources": [
+          "GitHub Search · 趣闻 / Fun"
+        ],
+        "sourceUrl": "https://github.com/jiafufang63-cpu/DesktopDance",
+        "fromSearch": true,
+        "createdAt": "2026-11-11T17:48:28Z",
+        "pushedAt": "2026-11-14T15:24:21Z",
+        "topics": [
+          "animation",
+          "csharp",
+          "desktop",
+          "desktop-icons",
+          "fun",
+          "macos",
+          "music",
+          "swift",
+          "windows"
+        ],
+        "archived": false,
+        "hint": "curiosity",
+        "searchQuery": "topic:fun stars:>50 created:>2026-05-05",
+        "categoryKey": "curiosity",
+        "rankingGain": 8,
+        "starsPerDay": 7.7,
+        "gainSource": "search-velocity",
+        "heatScore": 20.3,
+        "category": "趣闻与社区",
+        "categoryEn": "Curiosities & Community",
+        "positioning": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
+        "capabilities": [
+          "Four modes: Basketball, Line, Groove, Free",
+          "Follows your music: it listens to what the computer is playing, no microphone",
+          "Your own icons: it uses whatever is on your desktop, and you pick which icon is the ball",
+          "Your files are never touched: nothing is deleted, renamed or moved; quit the app and the desktop is as it was"
+        ],
+        "capabilitiesSource": "readme",
+        "ageDays": 50,
+        "growthRate": 2.1,
+        "url": "https://github.com/jiafufang63-cpu/DesktopDance",
+        "readmeUrl": "https://github.com/jiafufang63-cpu/DesktopDance#readme",
+        "readmeError": "",
+        "rank": 5,
+        "commitWeeks": []
       }
     ],
     "charts": {
@@ -552,34 +459,27 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 52,
-          "selected": 1
+          "candidates": 54,
+          "selected": 0
         },
         {
           "category": "游戏与互动",
           "categoryEn": "Games & Interactive",
           "key": "game",
-          "candidates": 15,
-          "selected": 1
-        },
-        {
-          "category": "硬件与极客",
-          "categoryEn": "Hardware & Gadgets",
-          "key": "hardware",
-          "candidates": 12,
-          "selected": 1
+          "candidates": 14,
+          "selected": 0
         },
         {
           "category": "AI 生成与创意网页",
           "categoryEn": "AI-Generated & Creative Web",
           "key": "creative",
-          "candidates": 11,
+          "candidates": 12,
           "selected": 0
         },
         {
-          "category": "书籍与阅读",
-          "categoryEn": "Books & Reading",
-          "key": "books",
+          "category": "硬件与极客",
+          "categoryEn": "Hardware & Gadgets",
+          "key": "hardware",
           "candidates": 10,
           "selected": 1
         },
@@ -595,14 +495,21 @@
           "categoryEn": "Curiosities & Community",
           "key": "curiosity",
           "candidates": 9,
-          "selected": 0
+          "selected": 1
         },
         {
           "category": "其他开源项目",
           "categoryEn": "Other Open Source",
           "key": "other",
+          "candidates": 9,
+          "selected": 1
+        },
+        {
+          "category": "书籍与阅读",
+          "categoryEn": "Books & Reading",
+          "key": "books",
           "candidates": 8,
-          "selected": 0
+          "selected": 1
         },
         {
           "category": "论文与研究",
@@ -629,61 +536,23 @@
         ],
         "series": [
           {
-            "fullName": "pingdotgg/t3code",
-            "shortName": "t3code",
+            "fullName": "morluto/rea",
+            "shortName": "rea",
             "values": [
-              1490,
-              2620,
-              2382,
-              1814,
-              3183,
-              2359,
-              3517,
-              3617,
-              3399,
-              4788,
-              4085,
-              1710
+              2005,
+              1474,
+              1114,
+              481,
+              1196,
+              2058,
+              1483,
+              1781,
+              1929,
+              3532,
+              3518,
+              1810
             ],
-            "color": "#1f5a4a"
-          },
-          {
-            "fullName": "0x0funky/agent-sprite-forge",
-            "shortName": "agent-sprite-forge",
-            "values": [
-              0,
-              0,
-              0,
-              15,
-              4,
-              0,
-              0,
-              14,
-              14,
-              0,
-              13,
-              35
-            ],
-            "color": "#7a6a9a"
-          },
-          {
-            "fullName": "Niko1221/Strata",
-            "shortName": "Strata",
-            "values": [
-              1073,
-              1289,
-              944,
-              916,
-              992,
-              1295,
-              752,
-              1816,
-              510,
-              1311,
-              708,
-              159
-            ],
-            "color": "#b07a2a"
+            "color": "#6d7078"
           },
           {
             "fullName": "wondelai/skills",
@@ -700,7 +569,7 @@
               0,
               3,
               23,
-              0
+              6
             ],
             "color": "#5d6b58"
           },
@@ -733,19 +602,19 @@
         "index": "01",
         "kind": "leader",
         "tag": "领跑",
-        "title": "pingdotgg/t3code 今日新增 1,526 星",
-        "titleEn": "pingdotgg/t3code added 1,526 stars today",
-        "body": "综合热度分 92.2，归类为「AI 工具与智能体」。累计 117,417 星、19,147 次复刻。",
-        "bodyEn": "Composite heat score 92.2, classified as AI Tools & Agents. It now has 117,417 stars and 19,147 forks."
+        "title": "morluto/rea 今日新增 1,631 星",
+        "titleEn": "morluto/rea added 1,631 stars today",
+        "body": "综合热度分 95.3，归类为「其他开源项目」。累计 517,521 星、122,297 次复刻。",
+        "bodyEn": "Composite heat score 95.3, classified as Other Open Source. It now has 517,521 stars and 122,297 forks."
       },
       {
         "index": "02",
         "kind": "fresh",
         "tag": "新发现",
-        "title": "0x0funky/agent-sprite-forge：游戏与互动方向的今日新发现",
-        "titleEn": "0x0funky/agent-sprite-forge: today's pick in Games & Interactive",
-        "body": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can pla… 自创建以来日均约 54.4 星。",
-        "bodyEn": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can pla… Averaging about 54.4 stars/day since creation."
+        "title": "wondelai/skills：书籍与阅读方向的今日新发现",
+        "titleEn": "wondelai/skills: today's pick in Books & Reading",
+        "body": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them… 自创建以来日均约 14.4 星。",
+        "bodyEn": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them… Averaging about 14.4 stars/day since creation."
       },
       {
         "index": "03",
@@ -753,27 +622,27 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 132 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、游戏与互动、硬件与极客、书籍与阅读、论文与研究。",
-        "bodyEn": "Selected for theme diversity from 132 trending and curated candidates: AI 工具与智能体, 游戏与互动, 硬件与极客, 书籍与阅读, 论文与研究."
+        "body": "本期从 131 个日榜与精选候选中按主题多样性选出：其他开源项目、书籍与阅读、硬件与极客、论文与研究、趣闻与社区。",
+        "bodyEn": "Selected for theme diversity from 131 trending and curated candidates: 其他开源项目, 书籍与阅读, 硬件与极客, 论文与研究, 趣闻与社区."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 4378,
-      "topGain": 1526,
-      "topRepo": "pingdotgg/t3code",
-      "totalWeeklyGain": 6100,
+      "totalGain": 1897,
+      "topGain": 1631,
+      "topRepo": "morluto/rea",
+      "totalWeeklyGain": 1509,
       "topWeeklyGain": 0,
-      "topWeeklyGainRepo": "pingdotgg/t3code",
-      "totalDailyGain": 4358,
-      "topDailyGain": 1526,
-      "totalStars": 209093,
-      "avgAgeDays": 218,
-      "topLanguage": "Python",
-      "topCategory": "AI 工具与智能体",
-      "topCategoryEn": "AI Tools & Agents",
+      "topWeeklyGainRepo": "morluto/rea",
+      "totalDailyGain": 1869,
+      "topDailyGain": 1631,
+      "totalStars": 559973,
+      "avgAgeDays": 317,
+      "topLanguage": "TypeScript",
+      "topCategory": "硬件与极客",
+      "topCategoryEn": "Hardware & Gadgets",
       "themeCount": 5,
-      "fastestRiser": "0x0funky/agent-sprite-forge",
+      "fastestRiser": "wondelai/skills",
       "sourcesFetched": 25,
       "sourcesTotal": 25,
       "dailySourcesFetched": 8,
@@ -786,13 +655,13 @@
         "timeZone": "Asia/Shanghai",
         "utcOffsetMinutes": 480,
         "label": "每天 08:17（北京时间）",
-        "nextRefreshAt": "2026-12-31T00:17:00.000Z"
+        "nextRefreshAt": "2027-01-01T00:17:00.000Z"
       },
       "sources": [
         {
           "label": "GitHub Trending 日榜（综合 / Overall）",
           "url": "https://github.com/trending?since=daily",
-          "count": 11
+          "count": 16
         },
         {
           "label": "GitHub Trending 日榜（Python）",
@@ -807,67 +676,67 @@
         {
           "label": "GitHub Trending 日榜（Rust）",
           "url": "https://github.com/trending/rust?since=daily",
-          "count": 10
+          "count": 14
         },
         {
           "label": "GitHub Trending 日榜（Go）",
           "url": "https://github.com/trending/go?since=daily",
-          "count": 18
+          "count": 19
         },
         {
           "label": "GitHub Trending 日榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=daily",
-          "count": 20
+          "count": 22
         },
         {
           "label": "GitHub Trending 日榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=daily",
-          "count": 15
+          "count": 9
         },
         {
           "label": "GitHub Trending 日榜（Shell）",
           "url": "https://github.com/trending/shell?since=daily",
-          "count": 14
+          "count": 15
         },
         {
           "label": "GitHub Trending 周榜（综合 / Overall）",
           "url": "https://github.com/trending?since=weekly",
-          "count": 18
+          "count": 13
         },
         {
           "label": "GitHub Trending 周榜（Python）",
           "url": "https://github.com/trending/python?since=weekly",
-          "count": 21
+          "count": 20
         },
         {
           "label": "GitHub Trending 周榜（TypeScript）",
           "url": "https://github.com/trending/typescript?since=weekly",
-          "count": 21
+          "count": 18
         },
         {
           "label": "GitHub Trending 周榜（Rust）",
           "url": "https://github.com/trending/rust?since=weekly",
-          "count": 15
+          "count": 9
         },
         {
           "label": "GitHub Trending 周榜（Go）",
           "url": "https://github.com/trending/go?since=weekly",
-          "count": 21
+          "count": 20
         },
         {
           "label": "GitHub Trending 周榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=weekly",
-          "count": 17
+          "count": 21
         },
         {
           "label": "GitHub Trending 周榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=weekly",
-          "count": 16
+          "count": 13
         },
         {
           "label": "GitHub Trending 周榜（Shell）",
           "url": "https://github.com/trending/shell?since=weekly",
-          "count": 14
+          "count": 12
         },
         {
           "label": "GitHub Search · AI 生成 / AI-generated",
@@ -906,8 +775,17 @@
           "count": 6
         }
       ],
-      "failures": [],
-      "candidateCount": 132,
+      "failures": [
+        {
+          "source": "78/xiaozhi-esp32 提交活跃度",
+          "reason": "commit_activity_failed"
+        },
+        {
+          "source": "jiafufang63-cpu/DesktopDance 提交活跃度",
+          "reason": "commit_activity_failed"
+        }
+      ],
+      "candidateCount": 131,
       "shortlistCount": 5,
       "scoring": {
         "formula": "热度分 = 100 × (0.60 × 增星 + 0.15 × 周增星 + 0.17 × 累计星标 + 0.08 × 复刻数)",
@@ -925,10 +803,22 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "fd01a367-03ad-4e37-ac95-0e6f998c3d9a",
+    "id": "c2135005-8671-4434-9d14-b666c67a567d",
     "trigger": "scheduled"
   },
   "history": [
+    {
+      "id": "c2135005-8671-4434-9d14-b666c67a567d",
+      "fetchedAt": "2026-12-31T06:09:25.253Z",
+      "refreshDate": "2026-12-31",
+      "trigger": "scheduled",
+      "poolSize": 131,
+      "topRepo": "morluto/rea",
+      "totalGain": 1897,
+      "gainMode": "daily",
+      "totalWeeklyGain": 1509,
+      "totalStars": 559973
+    },
     {
       "id": "fd01a367-03ad-4e37-ac95-0e6f998c3d9a",
       "fetchedAt": "2026-12-30T06:10:14.236Z",
@@ -1038,6 +928,15 @@
   ],
   "runs": [
     {
+      "id": "75c994c4-197f-4a77-9827-c334be4fc7c2",
+      "startedAt": "2026-12-31T06:09:25.253Z",
+      "finishedAt": "2026-12-31T06:09:58.434Z",
+      "status": "succeeded",
+      "trigger": "scheduled",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
+    {
       "id": "0e9b4c16-2461-4f28-9563-26540c46d119",
       "startedAt": "2026-12-30T06:10:14.236Z",
       "finishedAt": "2026-12-30T06:10:40.335Z",
@@ -1113,15 +1012,6 @@
       "id": "e654c5f2-c6d5-4a2a-839e-baf5f620c073",
       "startedAt": "2026-12-23T02:38:57.919Z",
       "finishedAt": "2026-12-23T02:39:32.197Z",
-      "status": "succeeded",
-      "trigger": "manual",
-      "projectCount": 5,
-      "message": "已更新 5 个项目"
-    },
-    {
-      "id": "ba18ccae-fd8b-4d2d-9d09-0c09a988b6d1",
-      "startedAt": "2026-12-23T01:55:46.918Z",
-      "finishedAt": "2026-12-23T01:56:01.732Z",
       "status": "succeeded",
       "trigger": "manual",
       "projectCount": 5,
