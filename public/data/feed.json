@@ -12,286 +12,289 @@
     "timeZone": "Asia/Shanghai",
     "utcOffsetMinutes": 480,
     "label": "每天 08:17（北京时间）",
-    "nextRefreshAt": "2027-01-02T00:17:00.000Z"
+    "nextRefreshAt": "2027-01-03T00:17:00.000Z"
   },
   "snapshot": {
-    "fetchedAt": "2027-01-01T06:44:08.328Z",
-    "refreshDate": "2027-01-01",
-    "poolSize": 125,
+    "fetchedAt": "2027-01-02T05:59:20.553Z",
+    "refreshDate": "2027-01-02",
+    "poolSize": 131,
     "gainMode": "daily",
     "projects": [
       {
-        "fullName": "morluto/rea",
-        "owner": "morluto",
-        "name": "rea",
-        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-        "language": "TypeScript",
-        "stars": 518584,
-        "forks": 122436,
-        "dailyGain": 1416,
-        "weeklyGain": 0,
+        "fullName": "mattpocock/skills",
+        "owner": "mattpocock",
+        "name": "skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 365145,
+        "forks": 30864,
+        "dailyGain": 1051,
+        "weeklyGain": 7615,
         "builtBy": [
-          "morluto",
-          "vincentkoc",
+          "mattpocock",
           "claude",
-          "2SinceJuly",
-          "ShuaixinHuang"
+          "joelhooks"
         ],
         "sources": [
-          "GitHub Trending 日榜（TypeScript）"
+          "GitHub Trending 日榜（综合 / Overall）",
+          "GitHub Trending 日榜（Shell）",
+          "GitHub Trending 周榜（Shell）"
         ],
-        "sourceUrl": "https://github.com/trending/typescript?since=daily",
-        "categoryKey": "other",
-        "rankingGain": 1416,
+        "sourceUrl": "https://github.com/trending?since=daily",
+        "categoryKey": "ai",
+        "rankingGain": 1051,
         "gainSource": "trending-daily",
-        "heatScore": 97.2,
-        "category": "其他开源项目",
-        "categoryEn": "Other Open Source",
-        "positioning": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+        "heatScore": 95.4,
+        "category": "AI 工具与智能体",
+        "categoryEn": "AI Tools & Agents",
+        "positioning": "Skills for Real Engineers. Straight from my .agents directory.",
         "capabilities": [
-          "A command-line tool. Run the same analysis from your terminal, for",
-          "Practice environments for agents. Build a local copy of a recorded web"
+          "ask-matt: Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
+          "grill-with-docs: Grilling session that also builds your project's domain model, sharpening terminology and updating GLOSSARY.md and ADRs inline.",
+          "triage: Move issues through a state machine of triage roles.",
+          "improve-codebase-architecture: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one…"
         ],
         "capabilitiesSource": "readme",
         "topics": [
-          "agent-skills",
-          "ai",
-          "android",
-          "blood",
-          "claude-code",
-          "cli",
-          "cpp",
-          "dsh-plugin",
-          "html",
-          "java"
+          "mattpocock",
+          "claude",
+          "joelhooks"
         ],
-        "createdAt": "2026-04-14T00:51:32.000Z",
-        "ageDays": 262,
+        "createdAt": "2026-02-03T11:15:53.000Z",
+        "ageDays": 333,
         "archived": false,
         "growthRate": 0.3,
-        "starsPerDay": 1979.3,
-        "url": "https://github.com/morluto/rea",
-        "readmeUrl": "https://github.com/morluto/rea#readme",
+        "starsPerDay": 1096.5,
+        "url": "https://github.com/mattpocock/skills",
+        "readmeUrl": "https://github.com/mattpocock/skills#readme",
         "readmeError": "",
         "rank": 1,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 2005
+            "total": 0
           },
           {
             "weekStart": "2026-10-18",
-            "total": 1474
+            "total": 1
           },
           {
             "weekStart": "2026-10-25",
-            "total": 1114
+            "total": 7
           },
           {
             "weekStart": "2026-11-01",
-            "total": 481
+            "total": 0
           },
           {
             "weekStart": "2026-11-08",
-            "total": 1196
+            "total": 1
           },
           {
             "weekStart": "2026-11-15",
-            "total": 2058
+            "total": 2
           },
           {
             "weekStart": "2026-11-22",
-            "total": 1483
+            "total": 6
           },
           {
             "weekStart": "2026-11-29",
-            "total": 1781
+            "total": 23
           },
           {
             "weekStart": "2026-12-06",
-            "total": 1929
+            "total": 13
           },
           {
             "weekStart": "2026-12-13",
-            "total": 3532
+            "total": 15
           },
           {
             "weekStart": "2026-12-20",
-            "total": 3518
+            "total": 2
           },
           {
             "weekStart": "2026-12-27",
-            "total": 1810
+            "total": 6
           }
         ]
       },
       {
-        "fullName": "LadybirdBrowser/ladybird",
-        "owner": "LadybirdBrowser",
-        "name": "ladybird",
-        "description": "Truly independent web browser",
-        "language": "Rust",
-        "stars": 73361,
-        "forks": 3548,
-        "dailyGain": 303,
+        "fullName": "Gathin23/cleanyourtv",
+        "owner": "Gathin23",
+        "name": "cleanyourtv",
+        "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+        "language": "Python",
+        "stars": 68187,
+        "forks": 9151,
+        "dailyGain": 0,
         "weeklyGain": 0,
         "builtBy": [
-          "awesomekling",
-          "trflynn89",
-          "kalenikaliaksandr",
-          "shannonbooth",
-          "AtkinsSJ"
+          "Gathin23"
+        ],
+        "sources": [
+          "GitHub Search · Vibe coding"
+        ],
+        "sourceUrl": "https://github.com/Gathin23/cleanyourtv",
+        "fromSearch": true,
+        "createdAt": "2026-10-17T08:12:35Z",
+        "pushedAt": "2026-12-29T14:22:15Z",
+        "topics": [
+          "adb",
+          "adblock",
+          "android-tv",
+          "android-tv-launcher",
+          "apple-tv",
+          "bloatware-removal",
+          "claude-code",
+          "debloat",
+          "fire-tv",
+          "google-tv",
+          "launcher",
+          "privacy",
+          "smart-tv",
+          "sony-bravia",
+          "tcl",
+          "vibe-coding",
+          "xiaomi"
+        ],
+        "archived": false,
+        "hint": "creative",
+        "searchQuery": "vibe-coding in:name,description,topics stars:>100 created:>2026-09-04",
+        "categoryKey": "creative",
+        "rankingGain": 886,
+        "starsPerDay": 885.5,
+        "gainSource": "search-velocity",
+        "heatScore": 88.8,
+        "category": "AI 生成与创意网页",
+        "categoryEn": "AI-Generated & Creative Web",
+        "positioning": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+        "capabilities": [
+          "If the list contains the app that owns Home and no other app on the TV answers HOME, it skips that",
+          "The setup wizard, the settings apps, a vendor FallbackHome and factory-test apps (Xiaomi's",
+          "On Google TV it also keeps the owner while setupwraith answers HOME and stays enabled (not listed, or",
+          "Start a theme folder. Copy a theme you like from the themes folder, for example"
+        ],
+        "capabilitiesSource": "readme",
+        "ageDays": 77,
+        "growthRate": 1.3,
+        "url": "https://github.com/Gathin23/cleanyourtv",
+        "readmeUrl": "https://github.com/Gathin23/cleanyourtv#readme",
+        "readmeError": "",
+        "rank": 2,
+        "commitWeeks": [
+          {
+            "weekStart": "2026-10-11",
+            "total": 11
+          },
+          {
+            "weekStart": "2026-10-18",
+            "total": 1533
+          },
+          {
+            "weekStart": "2026-10-25",
+            "total": 1274
+          },
+          {
+            "weekStart": "2026-11-01",
+            "total": 597
+          },
+          {
+            "weekStart": "2026-11-08",
+            "total": 384
+          },
+          {
+            "weekStart": "2026-11-15",
+            "total": 362
+          },
+          {
+            "weekStart": "2026-11-22",
+            "total": 257
+          },
+          {
+            "weekStart": "2026-11-29",
+            "total": 164
+          },
+          {
+            "weekStart": "2026-12-06",
+            "total": 154
+          },
+          {
+            "weekStart": "2026-12-13",
+            "total": 119
+          },
+          {
+            "weekStart": "2026-12-20",
+            "total": 122
+          },
+          {
+            "weekStart": "2026-12-27",
+            "total": 80
+          }
+        ]
+      },
+      {
+        "fullName": "openai/codex",
+        "owner": "openai",
+        "name": "codex",
+        "description": "Coding agent that runs in your terminal",
+        "language": "Rust",
+        "stars": 141027,
+        "forks": 22359,
+        "dailyGain": 143,
+        "weeklyGain": 0,
+        "builtBy": [
+          "jif-oai",
+          "etraut-openai",
+          "bolinfest",
+          "aibrahim-oai",
+          "pakrym-oai"
         ],
         "sources": [
           "GitHub Trending 日榜（Rust）"
         ],
         "sourceUrl": "https://github.com/trending/rust?since=daily",
         "categoryKey": "tool",
-        "rankingGain": 303,
+        "rankingGain": 143,
         "gainSource": "trending-daily",
-        "heatScore": 73.8,
+        "heatScore": 70.9,
         "category": "实用工具与应用",
         "categoryEn": "Handy Tools & Apps",
-        "positioning": "Truly independent web browser",
+        "positioning": "Coding agent that runs in your terminal",
         "capabilities": [
-          "LibWeb: Web rendering engine",
-          "LibJS: JavaScript engine",
-          "LibWasm: WebAssembly implementation",
-          "LibCrypto/LibTLS: Cryptography primitives and Transport Layer Security"
+          "If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE.",
+          "Coding agent that runs in your terminal",
+          "以 Rust 实现，面向实用工具与应用场景"
         ],
-        "capabilitiesSource": "readme",
+        "capabilitiesSource": "readme+description",
         "topics": [
-          "browser",
-          "browser-engine"
+          "jif-oai",
+          "etraut-openai",
+          "bolinfest",
+          "aibrahim-oai"
         ],
-        "createdAt": "2024-05-30T09:18:10.000Z",
-        "ageDays": 946,
+        "createdAt": "2025-04-13T05:37:54.000Z",
+        "ageDays": 629,
         "archived": false,
-        "growthRate": 0.4,
-        "starsPerDay": 77.5,
-        "url": "https://github.com/LadybirdBrowser/ladybird",
-        "readmeUrl": "https://github.com/LadybirdBrowser/ladybird#readme",
-        "readmeError": "",
-        "rank": 2,
-        "commitWeeks": [
-          {
-            "weekStart": "2026-10-11",
-            "total": 852
-          },
-          {
-            "weekStart": "2026-10-18",
-            "total": 1090
-          },
-          {
-            "weekStart": "2026-10-25",
-            "total": 1715
-          },
-          {
-            "weekStart": "2026-11-01",
-            "total": 1253
-          },
-          {
-            "weekStart": "2026-11-08",
-            "total": 1057
-          },
-          {
-            "weekStart": "2026-11-15",
-            "total": 1008
-          },
-          {
-            "weekStart": "2026-11-22",
-            "total": 948
-          },
-          {
-            "weekStart": "2026-11-29",
-            "total": 1731
-          },
-          {
-            "weekStart": "2026-12-06",
-            "total": 2360
-          },
-          {
-            "weekStart": "2026-12-13",
-            "total": 2830
-          },
-          {
-            "weekStart": "2026-12-20",
-            "total": 2760
-          },
-          {
-            "weekStart": "2026-12-27",
-            "total": 1928
-          }
-        ]
-      },
-      {
-        "fullName": "EthanYoQ/Pagekin",
-        "owner": "EthanYoQ",
-        "name": "Pagekin",
-        "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
-        "language": "TypeScript",
-        "stars": 4146,
-        "forks": 463,
-        "dailyGain": 97,
-        "weeklyGain": 0,
-        "builtBy": [
-          "EthanYoQ",
-          "claude",
-          "Burakceliks",
-          "plolpl789",
-          "mymusise"
-        ],
-        "sources": [
-          "GitHub Trending 日榜（TypeScript）"
-        ],
-        "sourceUrl": "https://github.com/trending/typescript?since=daily",
-        "categoryKey": "books",
-        "rankingGain": 97,
-        "gainSource": "trending-daily",
-        "heatScore": 54,
-        "category": "书籍与阅读",
-        "categoryEn": "Books & Reading",
-        "positioning": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
-        "capabilities": [
-          "每一步由你拍板。 AI 起草，改稿逐段和原稿对比，你决定留哪一版，AI 不会直接覆盖你的文字。",
-          "写到第 100 章，还记得第 3 章。 人物状态按章取值，伏笔到期会提醒，章节蓝图先把每章想清楚。",
-          "装好就能写。 下载安装包，添加一个模型（云端 API Key 或本机 Ollama 地址），新建作品。旧稿可以导入接着写。",
-          "一个产品观点： 写长篇的 AI 不该一键生成，作者应该主导每一步。"
-        ],
-        "capabilitiesSource": "readme",
-        "topics": [
-          "ai-novel",
-          "ai-writing",
-          "ai-writing-assistant",
-          "chinese",
-          "creative-writing",
-          "deepseek",
-          "desktop-app",
-          "electron",
-          "fiction-writing",
-          "local-first"
-        ],
-        "createdAt": "2026-06-20T17:27:16.000Z",
-        "ageDays": 195,
-        "archived": false,
-        "growthRate": 2.4,
-        "starsPerDay": 21.3,
-        "url": "https://github.com/EthanYoQ/Pagekin",
-        "readmeUrl": "https://github.com/EthanYoQ/Pagekin#readme",
+        "growthRate": 0.1,
+        "starsPerDay": 224.2,
+        "url": "https://github.com/openai/codex",
+        "readmeUrl": "https://github.com/openai/codex#readme",
         "readmeError": "",
         "rank": 3,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 810
+            "total": 190
           },
           {
             "weekStart": "2026-10-18",
-            "total": 471
+            "total": 258
           },
           {
             "weekStart": "2026-10-25",
-            "total": 402
+            "total": 304
           },
           {
             "weekStart": "2026-11-01",
@@ -299,90 +302,97 @@
           },
           {
             "weekStart": "2026-11-08",
-            "total": 663
+            "total": 304
           },
           {
             "weekStart": "2026-11-15",
-            "total": 901
+            "total": 392
           },
           {
             "weekStart": "2026-11-22",
-            "total": 552
+            "total": 335
           },
           {
             "weekStart": "2026-11-29",
-            "total": 489
+            "total": 394
           },
           {
             "weekStart": "2026-12-06",
-            "total": 385
+            "total": 399
           },
           {
             "weekStart": "2026-12-13",
-            "total": 909
+            "total": 388
           },
           {
             "weekStart": "2026-12-20",
-            "total": 180
+            "total": 212
           },
           {
             "weekStart": "2026-12-27",
-            "total": 422
+            "total": 101
           }
         ]
       },
       {
-        "fullName": "hugo2046/QuantsPlaybook",
-        "owner": "hugo2046",
-        "name": "QuantsPlaybook",
-        "description": "量化研究-券商金工研报复现",
-        "language": "Jupyter Notebook",
-        "stars": 7169,
-        "forks": 1580,
-        "dailyGain": 19,
-        "weeklyGain": 122,
+        "fullName": "lintsinghua/claude-code-book",
+        "owner": "lintsinghua",
+        "name": "claude-code-book",
+        "description": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
+        "language": "Python",
+        "stars": 4421,
+        "forks": 845,
+        "dailyGain": 0,
+        "weeklyGain": 0,
         "builtBy": [
-          "hugo2046",
-          "claude"
+          "lintsinghua"
         ],
         "sources": [
-          "GitHub Trending 日榜（Jupyter Notebook）",
-          "GitHub Trending 周榜（Jupyter Notebook）"
+          "GitHub Search · 书籍 / Books"
         ],
-        "sourceUrl": "https://github.com/trending/jupyter-notebook?since=daily",
-        "categoryKey": "paper",
-        "rankingGain": 19,
-        "gainSource": "trending-daily",
-        "heatScore": 38.6,
-        "category": "论文与研究",
-        "categoryEn": "Papers & Research",
-        "positioning": "量化研究-券商金工研报复现",
+        "sourceUrl": "https://github.com/lintsinghua/claude-code-book",
+        "fromSearch": true,
+        "createdAt": "2026-03-31T18:00:16Z",
+        "pushedAt": "2027-01-01T11:22:26Z",
+        "topics": [
+          "agent",
+          "agent-architecture",
+          "ai-agent",
+          "anthropic",
+          "book",
+          "chinese",
+          "claude-code",
+          "llm",
+          "mcp"
+        ],
+        "archived": false,
+        "hint": "books",
+        "searchQuery": "topic:book stars:>80 created:>2026-01-02",
+        "categoryKey": "books",
+        "rankingGain": 16,
+        "starsPerDay": 16,
+        "gainSource": "search-velocity",
+        "heatScore": 36.8,
+        "category": "书籍与阅读",
+        "categoryEn": "Books & Reading",
+        "positioning": "《御舆：解码 Agent Harness》42万字拆解 AI Agent 的Harness骨架与神经 —— Claude Code 架构深度剖析，15 章从对话循环到构建你自己的 Agent Harness。在线阅读网站：",
         "capabilities": [
-          "多技术融合：传统技术分析 + 现代机器学习",
-          "HHT模型：改进的希尔伯特-黄变换应用",
-          "深度学习：集成多种神经网络算法（Transformer、LSTM等）",
-          "因子挖掘：独创的球队硬币因子、STR凸显性因子等"
+          "初次阅读： 从前言开始，再读 01 → 02 → 04 → 15。",
+          "动手构建： 先读基础篇与工程实践篇，增加记忆和扩展能力时查阅第二、三部分。",
+          "按需查阅： 使用下方四篇附录定位模块、工具、功能标志和术语。",
+          "网站阅读： 在线阅读入口；也可直接点击本仓库的章节链接。"
         ],
         "capabilitiesSource": "readme",
-        "topics": [
-          "quant",
-          "quantitative-finance",
-          "stock-analysis",
-          "trading-algorithms"
-        ],
-        "createdAt": "2020-07-06T03:50:12.000Z",
-        "ageDays": 2370,
-        "archived": false,
-        "growthRate": 0.3,
-        "starsPerDay": 3,
-        "url": "https://github.com/hugo2046/QuantsPlaybook",
-        "readmeUrl": "https://github.com/hugo2046/QuantsPlaybook#readme",
+        "ageDays": 276,
+        "growthRate": 0.4,
+        "url": "https://github.com/lintsinghua/claude-code-book",
+        "readmeUrl": "https://github.com/lintsinghua/claude-code-book#readme",
         "readmeError": "",
         "rank": 4,
         "commitWeeks": [
           {
             "weekStart": "2026-10-11",
-            "total": 0
+            "total": 1
           },
           {
             "weekStart": "2026-10-18",
@@ -394,7 +404,7 @@
           },
           {
             "weekStart": "2026-11-01",
-            "total": 0
+            "total": 1
           },
           {
             "weekStart": "2026-11-08",
@@ -402,7 +412,7 @@
           },
           {
             "weekStart": "2026-11-15",
-            "total": 0
+            "total": 1
           },
           {
             "weekStart": "2026-11-22",
@@ -410,7 +420,7 @@
           },
           {
             "weekStart": "2026-11-29",
-            "total": 0
+            "total": 1
           },
           {
             "weekStart": "2026-12-06",
@@ -422,11 +432,11 @@
           },
           {
             "weekStart": "2026-12-20",
-            "total": 3
+            "total": 0
           },
           {
             "weekStart": "2026-12-27",
-            "total": 0
+            "total": 1
           }
         ]
       },
@@ -436,7 +446,7 @@
         "name": "DesktopDance",
         "description": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
         "language": "C#",
-        "stars": 385,
+        "stars": 387,
         "forks": 40,
         "dailyGain": 0,
         "weeklyGain": 0,
@@ -463,12 +473,12 @@
         ],
         "archived": false,
         "hint": "curiosity",
-        "searchQuery": "topic:fun stars:>50 created:>2026-05-06",
+        "searchQuery": "topic:fun stars:>50 created:>2026-05-07",
         "categoryKey": "curiosity",
-        "rankingGain": 8,
-        "starsPerDay": 7.5,
+        "rankingGain": 7,
+        "starsPerDay": 7.4,
         "gainSource": "search-velocity",
-        "heatScore": 21.1,
+        "heatScore": 20.5,
         "category": "趣闻与社区",
         "categoryEn": "Curiosities & Community",
         "positioning": "Your desktop icons get up and play basketball to your music. For Mac and Windows. Free for noncommercial use.",
@@ -479,8 +489,8 @@
           "Your files are never touched: nothing is deleted, renamed or moved; quit the app and the desktop is as it was"
         ],
         "capabilitiesSource": "readme",
-        "ageDays": 51,
-        "growthRate": 2.1,
+        "ageDays": 52,
+        "growthRate": 1.8,
         "url": "https://github.com/jiafufang63-cpu/DesktopDance",
         "readmeUrl": "https://github.com/jiafufang63-cpu/DesktopDance#readme",
         "readmeError": "",
@@ -494,14 +504,21 @@
           "category": "AI 工具与智能体",
           "categoryEn": "AI Tools & Agents",
           "key": "ai",
-          "candidates": 49,
-          "selected": 0
+          "candidates": 51,
+          "selected": 1
+        },
+        {
+          "category": "实用工具与应用",
+          "categoryEn": "Handy Tools & Apps",
+          "key": "tool",
+          "candidates": 18,
+          "selected": 1
         },
         {
           "category": "硬件与极客",
           "categoryEn": "Hardware & Gadgets",
           "key": "hardware",
-          "candidates": 14,
+          "candidates": 13,
           "selected": 0
         },
         {
@@ -512,17 +529,10 @@
           "selected": 0
         },
         {
-          "category": "实用工具与应用",
-          "categoryEn": "Handy Tools & Apps",
-          "key": "tool",
+          "category": "AI 生成与创意网页",
+          "categoryEn": "AI-Generated & Creative Web",
+          "key": "creative",
           "candidates": 10,
-          "selected": 1
-        },
-        {
-          "category": "书籍与阅读",
-          "categoryEn": "Books & Reading",
-          "key": "books",
-          "candidates": 9,
           "selected": 1
         },
         {
@@ -533,17 +543,17 @@
           "selected": 1
         },
         {
-          "category": "AI 生成与创意网页",
-          "categoryEn": "AI-Generated & Creative Web",
-          "key": "creative",
-          "candidates": 9,
-          "selected": 0
-        },
-        {
           "category": "其他开源项目",
           "categoryEn": "Other Open Source",
           "key": "other",
-          "candidates": 8,
+          "candidates": 7,
+          "selected": 0
+        },
+        {
+          "category": "书籍与阅读",
+          "categoryEn": "Books & Reading",
+          "key": "books",
+          "candidates": 6,
           "selected": 1
         },
         {
@@ -551,7 +561,7 @@
           "categoryEn": "Papers & Research",
           "key": "paper",
           "candidates": 6,
-          "selected": 1
+          "selected": 0
         }
       ],
       "commitTrend": {
@@ -571,80 +581,80 @@
         ],
         "series": [
           {
-            "fullName": "morluto/rea",
-            "shortName": "rea",
+            "fullName": "mattpocock/skills",
+            "shortName": "skills",
             "values": [
-              2005,
-              1474,
-              1114,
-              481,
-              1196,
-              2058,
-              1483,
-              1781,
-              1929,
-              3532,
-              3518,
-              1810
+              0,
+              1,
+              7,
+              0,
+              1,
+              2,
+              6,
+              23,
+              13,
+              15,
+              2,
+              6
             ],
-            "color": "#6d7078"
+            "color": "#1f5a4a"
           },
           {
-            "fullName": "LadybirdBrowser/ladybird",
-            "shortName": "ladybird",
+            "fullName": "Gathin23/cleanyourtv",
+            "shortName": "cleanyourtv",
             "values": [
-              852,
-              1090,
-              1715,
-              1253,
-              1057,
-              1008,
-              948,
-              1731,
-              2360,
-              2830,
-              2760,
-              1928
+              11,
+              1533,
+              1274,
+              597,
+              384,
+              362,
+              257,
+              164,
+              154,
+              119,
+              122,
+              80
+            ],
+            "color": "#3d7a67"
+          },
+          {
+            "fullName": "openai/codex",
+            "shortName": "codex",
+            "values": [
+              190,
+              258,
+              304,
+              352,
+              304,
+              392,
+              335,
+              394,
+              399,
+              388,
+              212,
+              101
             ],
             "color": "#4f6b78"
           },
           {
-            "fullName": "EthanYoQ/Pagekin",
-            "shortName": "Pagekin",
+            "fullName": "lintsinghua/claude-code-book",
+            "shortName": "claude-code-book",
             "values": [
-              810,
-              471,
-              402,
-              352,
-              663,
-              901,
-              552,
-              489,
-              385,
-              909,
-              180,
-              422
-            ],
-            "color": "#5d6b58"
-          },
-          {
-            "fullName": "hugo2046/QuantsPlaybook",
-            "shortName": "QuantsPlaybook",
-            "values": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
+              1,
               0,
               0,
               1,
-              3,
-              0
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
             ],
-            "color": "#5c7a99"
+            "color": "#5d6b58"
           }
         ],
         "partialLastWeek": true,
@@ -656,19 +666,19 @@
         "index": "01",
         "kind": "leader",
         "tag": "领跑",
-        "title": "morluto/rea 今日新增 1,416 星",
-        "titleEn": "morluto/rea added 1,416 stars today",
-        "body": "综合热度分 97.2，归类为「其他开源项目」。累计 518,584 星、122,436 次复刻。",
-        "bodyEn": "Composite heat score 97.2, classified as Other Open Source. It now has 518,584 stars and 122,436 forks."
+        "title": "mattpocock/skills 今日新增 1,051 星",
+        "titleEn": "mattpocock/skills added 1,051 stars today",
+        "body": "综合热度分 95.4，归类为「AI 工具与智能体」。累计 365,145 星、30,864 次复刻。",
+        "bodyEn": "Composite heat score 95.4, classified as AI Tools & Agents. It now has 365,145 stars and 30,864 forks."
       },
       {
         "index": "02",
         "kind": "fresh",
         "tag": "新发现",
-        "title": "LadybirdBrowser/ladybird：实用工具与应用方向的今日新发现",
-        "titleEn": "LadybirdBrowser/ladybird: today's pick in Handy Tools & Apps",
-        "body": "Truly independent web browser 自创建以来日均约 77.5 星。",
-        "bodyEn": "Truly independent web browser Averaging about 77.5 stars/day since creation."
+        "title": "Gathin23/cleanyourtv：AI 生成与创意网页方向的今日新发现",
+        "titleEn": "Gathin23/cleanyourtv: today's pick in AI-Generated & Creative Web",
+        "body": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. 自创建以来日均约 885.5 星。",
+        "bodyEn": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. Averaging about 885.5 stars/day since creation."
       },
       {
         "index": "03",
@@ -676,27 +686,27 @@
         "tag": "拼图",
         "title": "5 个主题拼成今日 Top 5",
         "titleEn": "Five picks across 5 themes",
-        "body": "本期从 125 个日榜与精选候选中按主题多样性选出：其他开源项目、实用工具与应用、书籍与阅读、论文与研究、趣闻与社区。",
-        "bodyEn": "Selected for theme diversity from 125 trending and curated candidates: 其他开源项目, 实用工具与应用, 书籍与阅读, 论文与研究, 趣闻与社区."
+        "body": "本期从 131 个日榜与精选候选中按主题多样性选出：AI 工具与智能体、AI 生成与创意网页、实用工具与应用、书籍与阅读、趣闻与社区。",
+        "bodyEn": "Selected for theme diversity from 131 trending and curated candidates: AI 工具与智能体, AI 生成与创意网页, 实用工具与应用, 书籍与阅读, 趣闻与社区."
       }
     ],
     "stats": {
       "gainMode": "daily",
-      "totalGain": 1843,
-      "topGain": 1416,
-      "topRepo": "morluto/rea",
-      "totalWeeklyGain": 122,
-      "topWeeklyGain": 0,
-      "topWeeklyGainRepo": "morluto/rea",
-      "totalDailyGain": 1835,
-      "topDailyGain": 1416,
-      "totalStars": 603645,
-      "avgAgeDays": 765,
-      "topLanguage": "TypeScript",
-      "topCategory": "实用工具与应用",
-      "topCategoryEn": "Handy Tools & Apps",
+      "totalGain": 2103,
+      "topGain": 1051,
+      "topRepo": "mattpocock/skills",
+      "totalWeeklyGain": 7615,
+      "topWeeklyGain": 7615,
+      "topWeeklyGainRepo": "mattpocock/skills",
+      "totalDailyGain": 1194,
+      "topDailyGain": 1051,
+      "totalStars": 579167,
+      "avgAgeDays": 273,
+      "topLanguage": "Python",
+      "topCategory": "AI 工具与智能体",
+      "topCategoryEn": "AI Tools & Agents",
       "themeCount": 5,
-      "fastestRiser": "EthanYoQ/Pagekin",
+      "fastestRiser": "jiafufang63-cpu/DesktopDance",
       "sourcesFetched": 25,
       "sourcesTotal": 25,
       "dailySourcesFetched": 8,
@@ -709,28 +719,28 @@
         "timeZone": "Asia/Shanghai",
         "utcOffsetMinutes": 480,
         "label": "每天 08:17（北京时间）",
-        "nextRefreshAt": "2027-01-02T00:17:00.000Z"
+        "nextRefreshAt": "2027-01-03T00:17:00.000Z"
       },
       "sources": [
         {
           "label": "GitHub Trending 日榜（综合 / Overall）",
           "url": "https://github.com/trending?since=daily",
-          "count": 11
+          "count": 15
         },
         {
           "label": "GitHub Trending 日榜（Python）",
           "url": "https://github.com/trending/python?since=daily",
-          "count": 16
+          "count": 15
         },
         {
           "label": "GitHub Trending 日榜（TypeScript）",
           "url": "https://github.com/trending/typescript?since=daily",
-          "count": 15
+          "count": 18
         },
         {
           "label": "GitHub Trending 日榜（Rust）",
           "url": "https://github.com/trending/rust?since=daily",
-          "count": 9
+          "count": 16
         },
         {
           "label": "GitHub Trending 日榜（Go）",
@@ -745,12 +755,12 @@
         {
           "label": "GitHub Trending 日榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=daily",
-          "count": 12
+          "count": 10
         },
         {
           "label": "GitHub Trending 日榜（Shell）",
           "url": "https://github.com/trending/shell?since=daily",
-          "count": 14
+          "count": 15
         },
         {
           "label": "GitHub Trending 周榜（综合 / Overall）",
@@ -775,22 +785,22 @@
         {
           "label": "GitHub Trending 周榜（Go）",
           "url": "https://github.com/trending/go?since=weekly",
-          "count": 20
+          "count": 19
         },
         {
           "label": "GitHub Trending 周榜（Jupyter Notebook）",
           "url": "https://github.com/trending/jupyter-notebook?since=weekly",
-          "count": 21
+          "count": 22
         },
         {
           "label": "GitHub Trending 周榜（C++）",
           "url": "https://github.com/trending/c%2B%2B?since=weekly",
-          "count": 17
+          "count": 16
         },
         {
           "label": "GitHub Trending 周榜（Shell）",
           "url": "https://github.com/trending/shell?since=weekly",
-          "count": 12
+          "count": 11
         },
         {
           "label": "GitHub Search · AI 生成 / AI-generated",
@@ -835,7 +845,7 @@
           "reason": "commit_activity_failed"
         }
       ],
-      "candidateCount": 125,
+      "candidateCount": 131,
       "shortlistCount": 5,
       "scoring": {
         "formula": "热度分 = 100 × (0.60 × 增星 + 0.15 × 周增星 + 0.17 × 累计星标 + 0.08 × 复刻数)",
@@ -853,10 +863,22 @@
         "项目定位与核心能力取自仓库描述与 README；提交活跃度来自 GitHub 仓库公开的周提交统计。"
       ]
     },
-    "id": "0680607f-9475-4f92-a8c8-643889552045",
+    "id": "16ebdcee-141c-44af-9979-8f59dccbf16a",
     "trigger": "scheduled"
   },
   "history": [
+    {
+      "id": "16ebdcee-141c-44af-9979-8f59dccbf16a",
+      "fetchedAt": "2027-01-02T05:59:20.553Z",
+      "refreshDate": "2027-01-02",
+      "trigger": "scheduled",
+      "poolSize": 131,
+      "topRepo": "mattpocock/skills",
+      "totalGain": 2103,
+      "gainMode": "daily",
+      "totalWeeklyGain": 7615,
+      "totalStars": 579167
+    },
     {
       "id": "0680607f-9475-4f92-a8c8-643889552045",
       "fetchedAt": "2027-01-01T06:44:08.328Z",
@@ -990,6 +1012,15 @@
   ],
   "runs": [
     {
+      "id": "25150b27-4aae-4c09-aace-25ece147e5e1",
+      "startedAt": "2027-01-02T05:59:20.553Z",
+      "finishedAt": "2027-01-02T05:59:49.851Z",
+      "status": "succeeded",
+      "trigger": "scheduled",
+      "projectCount": 5,
+      "message": "已更新 5 个项目"
+    },
+    {
       "id": "afb56c8c-1a52-42de-84bb-bd0da9b5a54c",
       "startedAt": "2027-01-01T06:44:08.328Z",
       "finishedAt": "2027-01-01T06:44:41.480Z",
@@ -1067,15 +1098,6 @@
       "finishedAt": "2026-12-24T05:57:48.203Z",
       "status": "succeeded",
       "trigger": "scheduled",
-      "projectCount": 5,
-      "message": "已更新 5 个项目"
-    },
-    {
-      "id": "c84402db-309e-483e-b936-58f1bb01151d",
-      "startedAt": "2026-12-23T02:46:15.615Z",
-      "finishedAt": "2026-12-23T02:46:49.713Z",
-      "status": "succeeded",
-      "trigger": "manual",
       "projectCount": 5,
       "message": "已更新 5 个项目"
     }
